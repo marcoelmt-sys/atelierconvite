@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AtelierConvite — New Year's Eve 5×7" Invitation Suite</title>
+
+  <!-- Google Fonts: Expressive Calligraphy + Editorial Serifs + Clean UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS for Editor Chrome & Responsive Layout -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- html2canvas for 300 DPI HD PNG Export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <style>
+    :root {
+      --paper-bg: #FAF6F0;
+      --ink-dark: #1C1B19;
+      --ink-muted: #524C44;
+      --gold-primary: #C9A24B;
+      --gold-light: #E7CF8B;
+      --gold-deep: #A8812D;
+      --gold-pale: #F5E6B8;
+      --shimmer-opacity: 0.75;
+      --script-scale: 1;
+      --body-scale: 1;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #EFECE6;
+      color: #1C1B19;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    /* Editorial Typography Classes */
+    .font-script {
+      font-family: 'Pinyon Script', cursive;
+    }
+    .font-serif-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .font-serif-caps {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+
+    /* Metallic Gold Text Effect */
+    .gold-foil-text {
+      background: linear-gradient(135deg, #9C7523 0%, #D9B763 32%, #F3E2AC 50%, #C59B3E 72%, #8F691C 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: #B89038;
+    }
+
+    /* Fixed-proportion 5x7" Card Canvas (500px x 700px native coordinate system) */
+    .card-5x7 {
+      width: 500px;
+      height: 700px;
+      background-color: var(--paper-bg);
+      color: var(--ink-dark);
+      position: relative;
+      overflow: hidden;
+      box-shadow:
+        0 20px 50px -12px rgba(28, 27, 25, 0.18),
+        0 4px 16px -2px rgba(28, 27, 25, 0.08),
+        inset 0 0 0 1px rgba(201, 162, 75, 0.14);
+      transition: background-color 0.35s ease;
+      user-select: text;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle Organic Cotton Paper Grain Overlay */
+    .paper-texture {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.32;
+      background-image: radial-gradient(rgba(168, 129, 45, 0.07) 1px, transparent 0),
+                        radial-gradient(rgba(28, 27, 25, 0.035) 1px, transparent 0);
+      background-size: 22px 22px, 13px 13px;
+      background-position: 0 0, 6px 6px;
+      z-index: 1;
+    }
+
+    /* Warm Ambient Paper Vignette */
+    .paper-vignette {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.45) 0%, rgba(235, 224, 206, 0.22) 100%);
+      z-index: 1;
+    }
+
+    /* Hairline Gold Inner Border Frame */
+    .gold-frame-outer {
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(201, 162, 75, 0.55);
+      pointer-events: none;
+      z-index: 3;
+      transition: opacity 0.25s ease;
+    }
+    .gold-frame-inner {
+      position: absolute;
+      inset: 23px;
+      border: 0.5px solid rgba(201, 162, 75, 0.32);
+      pointer-events: none;
+      z-index: 3;
+      transition: opacity 0.25s ease;
+    }
+
+    /* Gold Foil Sparkles Layer */
+    .sparkles-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      opacity: var(--shimmer-opacity);
+      transition: opacity 0.2s ease;
+    }
+
+    /* Content Layer */
+    .card-content {
+      position: relative;
+      z-index: 4;
+      width: 100%;
+      height: 100%;
+      padding: 36px 44px 34px 44px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+    }
+
+    /* Direct Editable Hover/Focus Indicators */
+    [contenteditable="true"] {
+      outline: none;
+      border-radius: 4px;
+      transition: background-color 0.15s ease, box-shadow 0.15s ease;
+      cursor: text;
+    }
+    [contenteditable="true"]:hover {
+      background-color: rgba(201, 162, 75, 0.1);
+    }
+    [contenteditable="true"]:focus {
+      background-color: rgba(201, 162, 75, 0.16);
+      box-shadow: 0 0 0 1.5px rgba(201, 162, 75, 0.55);
+    }
+
+    /* Scaled Stage Wrapper */
+    .card-scaler-outer {
+      position: relative;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .card-scaler-inner {
+      transform-origin: top left;
+    }
+
+    /* Hairline Dividers */
+    .hairline-gold {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(201, 162, 75, 0.7) 25%, rgba(201, 162, 75, 0.7) 75%, transparent 100%);
+    }
+    .hairline-solid {
+      height: 1px;
+      background-color: rgba(201, 162, 75, 0.55);
+    }
+
+    /* Realistic Smartphone Mockup */
+    .phone-frame {
+      width: 340px;
+      max-width: 92vw;
+      background: #141413;
+      border-radius: 44px;
+      padding: 12px;
+      box-shadow:
+        0 28px 65px -12px rgba(20, 20, 19, 0.35),
+        inset 0 0 0 2px #343330;
+      position: relative;
+    }
+    .phone-screen {
+      background: #ECE5DD;
+      border-radius: 34px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .phone-notch {
+      width: 108px;
+      height: 24px;
+      background: #141413;
+      border-radius: 999px;
+      margin: 8px auto 0 auto;
+    }
+
+    /* Custom Range Sliders */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 4px;
+      border-radius: 999px;
+      background: #DED8CE;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #B89038;
+      border: 2px solid #FAF6F0;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+      cursor: pointer;
+    }
+
+    /* Scrollbar Styling */
+    .sidebar-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .sidebar-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .sidebar-scroll::-webkit-scrollbar-thumb {
+      background: rgba(28, 27, 25, 0.16);
+      border-radius: 999px;
+    }
+
+    /* Toast Notification */
+    #toast {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+    }
+
+    /* Dedicated Print Stage (Hidden on Screen) */
+    #print-stage {
+      display: none;
+    }
+
+    /* Print Media Rules */
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      body {
+        background: #FFFFFF !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      #app-shell,
+      #toast {
+        display: none !important;
+      }
+      #print-stage {
+        display: block !important;
+      }
+      .print-page-native {
+        width: 5in;
+        height: 7in;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        page-break-after: always;
+        break-after: page;
+        position: relative;
+      }
+      .print-page-native:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      .print-page-native .card-5x7 {
+        width: 5in !important;
+        height: 7in !important;
+        box-shadow: none !important;
+        transform: scale(0.96);
+        transform-origin: center center;
+      }
+      .print-page-a4 {
+        width: 210mm;
+        height: 297mm;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #FFFFFF;
+        page-break-after: always;
+        break-after: page;
+        position: relative;
+      }
+      .print-page-a4:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      .a4-crop-wrapper {
+        position: relative;
+        width: 5in;
+        height: 7in;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .a4-crop-wrapper .card-5x7 {
+        width: 500px;
+        height: 700px;
+        transform: scale(0.96);
+        transform-origin: center center;
+        box-shadow: none !important;
+      }
+      /* Crisp Corner Trim Marks for A4 Printing */
+      .crop-mark {
+        position: absolute;
+        width: 14px;
+        height: 14px;
+        border-color: #6E6A63;
+        border-style: solid;
+        border-width: 0;
+      }
+      .crop-tl { top: -18px; left: -18px; border-right-width: 0.75px; border-bottom-width: 0.75px; }
+      .crop-tr { top: -18px; right: -18px; border-left-width: 0.75px; border-bottom-width: 0.75px; }
+      .crop-bl { bottom: -18px; left: -18px; border-right-width: 0.75px; border-top-width: 0.75px; }
+      .crop-br { bottom: -18px; right: -18px; border-left-width: 0.75px; border-top-width: 0.75px; }
+    }
+  </style>
+
+  <!-- Dynamic @page style block updated before printing -->
+  <style id="dynamic-print-page">
+    @page { size: 5in 7in; margin: 0; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Main Application Shell -->
+  <div id="app-shell" class="min-h-screen flex flex-col">
+
+    <!-- Top Studio Header -->
+    <header class="sticky top-0 z-30 bg-[#FAF8F4]/95 backdrop-blur border-b border-[#E2DDD4] px-3 sm:px-5 py-2.5">
+      <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-2.5">
+
+        <!-- Brand & Mobile Drawer Toggle -->
+        <div class="flex items-center gap-2.5">
+          <button id="btn-mobile-drawer" type="button" class="lg:hidden inline-flex items-center justify-center p-2 rounded-lg border border-[#DCD6CB] bg-white text-[#1C1B19] hover:bg-[#F4F0E8]" aria-label="Toggle Editor">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10" />
+            </svg>
+          </button>
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full border border-[#C9A24B] bg-[#FAF6F0] flex items-center justify-center font-serif-caps text-xs font-semibold text-[#8F691C]">
+              AC
+            </div>
+            <div class="leading-tight">
+              <div class="font-serif-caps text-sm font-semibold tracking-wider text-[#1C1B19]">AtelierConvite</div>
+              <div class="text-[11px] text-[#6E675E]" data-i18n="subtitle">New Year's Eve · 5×7" Suite</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- View Mode Tabs -->
+        <nav class="flex items-center bg-[#EFECE6] p-1 rounded-xl border border-[#E2DDD4] overflow-x-auto max-w-full" aria-label="Preview Modes">
+          <button type="button" data-view="invite" class="view-tab px-3 py-1.5 rounded-lg text-xs font-medium transition-all whitespace-nowrap">
+            <span data-i18n="tabInvite">Invitation</span>
+          </button>
+          <button type="button" data-view="companion" class="view-tab px-3 py-1.5 rounded-lg text-xs font-medium transition-all whitespace-nowrap">
+            <span data-i18n="tabCompanion">Thank You / Details</span>
+          </button>
+          <button type="button" data-view="suite" class="view-tab px-3 py-1.5 rounded-lg text-xs font-medium transition-all whitespace-nowrap">
+            <span data-i18n="tabSuite">Full Suite</span>
+          </button>
+          <button type="button" data-view="mobile" class="view-tab px-3 py-1.5 rounded-lg text-xs font-medium transition-all whitespace-nowrap">
+            <span data-i18n="tabMobile">Mobile Preview</span>
+          </button>
+        </nav>
+
+        <!-- Right Action Controls -->
+        <div class="flex items-center gap-2">
+          <!-- Language Switcher -->
+          <div class="inline-flex items-center rounded-lg border border-[#DCD6CB] bg-white p-0.5 text-xs font-medium">
+            <button type="button" id="lang-en" class="px-2.5 py-1 rounded-md transition-colors">EN</button>
+            <button type="button" id="lang-pt" class="px-2.5 py-1 rounded-md transition-colors">PT</button>
+          </div>
+
+          <button type="button" id="btn-copy-link" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#DCD6CB] bg-white hover:bg-[#F5F1E9] text-xs font-medium text-[#1C1B19] transition-colors">
+            <svg class="w-3.5 h-3.5 text-[#A8812D]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+            </svg>
+            <span data-i18n="copyLink">Copy Saved Link</span>
+          </button>
+
+          <button type="button" id="btn-export-png" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#B89038] hover:bg-[#A17C2B] text-white text-xs font-medium shadow-sm transition-colors">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            <span data-i18n="exportPng">PNG HD</span>
+          </button>
+
+          <button type="button" id="btn-print-pdf" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1C1B19] hover:bg-[#33312D] text-white text-xs font-medium shadow-sm transition-colors">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span data-i18n="printPdf">Print / PDF</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workspace: Sidebar + Canvas -->
+    <div class="flex-1 flex relative max-w-[1600px] w-full mx-auto">
+
+      <!-- Mobile Backdrop -->
+      <div id="mobile-backdrop" class="fixed inset-0 bg-black/40 z-30 hidden lg:hidden"></div>
+
+      <!-- Left Editorial Sidebar -->
+      <aside id="editor-sidebar" class="fixed lg:sticky top-0 lg:top-[57px] left-0 z-40 lg:z-10 h-screen lg:h-[calc(100vh-57px)] w-[330px] sm:w-[360px] bg-[#FAF8F4] border-r border-[#E2DDD4] transform -translate-x-full lg:translate-x-0 transition-transform duration-300 flex flex-col">
+
+        <!-- Mobile Drawer Header -->
+        <div class="lg:hidden flex items-center justify-between px-4 py-3 border-b border-[#E2DDD4]">
+          <span class="font-serif-caps text-xs font-semibold tracking-wider text-[#1C1B19]" data-i18n="editorTitle">Template Editor</span>
+          <button type="button" id="btn-close-drawer" class="p-1.5 rounded-lg hover:bg-[#EFECE6] text-[#1C1B19]">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Scrollable Controls -->
+        <div class="flex-1 overflow-y-auto sidebar-scroll p-4 space-y-5">
+
+          <!-- Language Content Preset Banner -->
+          <div class="bg-white rounded-xl border border-[#E5DFD5] p-3">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-[#7A7267]" data-i18n="sampleTextTitle">Card Text Preset</span>
+              <span class="text-[10px] text-[#A8812D] font-medium">PT / EN</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" id="btn-preset-en" class="px-2.5 py-1.5 rounded-lg border border-[#DCD6CB] hover:border-[#C9A24B] bg-[#FAF8F4] text-xs font-medium text-[#1C1B19] transition-colors">
+                Apply English
+              </button>
+              <button type="button" id="btn-preset-pt" class="px-2.5 py-1.5 rounded-lg border border-[#DCD6CB] hover:border-[#C9A24B] bg-[#FAF8F4] text-xs font-medium text-[#1C1B19] transition-colors">
+                Aplicar Português
+              </button>
+            </div>
+          </div>
+
+          <!-- Design & Styling Section -->
+          <section class="bg-white rounded-xl border border-[#E5DFD5] p-3.5 space-y-4">
+            <h2 class="text-[11px] font-semibold uppercase tracking-wider text-[#7A7267]" data-i18n="designStyle">Design &amp; Paper</h2>
+
+            <!-- Paper Tone Selector -->
+            <div>
+              <label class="block text-xs font-medium text-[#3A3631] mb-2" data-i18n="paperTone">Paper Tone</label>
+              <div class="grid grid-cols-3 gap-2">
+                <button type="button" data-paper="#FAF6F0" class="paper-btn flex flex-col items-center gap-1.5 p-2 rounded-lg border text-[11px] font-medium transition-all">
+                  <span class="w-6 h-6 rounded-full border border-[#D4CBBF] shadow-inner" style="background:#FAF6F0"></span>
+                  <span data-i18n="paperIvory">Ivory</span>
+                </button>
+                <button type="button" data-paper="#F5EFE6" class="paper-btn flex flex-col items-center gap-1.5 p-2 rounded-lg border text-[11px] font-medium transition-all">
+                  <span class="w-6 h-6 rounded-full border border-[#D4CBBF] shadow-inner" style="background:#F5EFE6"></span>
+                  <span data-i18n="paperChampagne">Champagne</span>
+                </button>
+                <button type="button" data-paper="#FCFBF8" class="paper-btn flex flex-col items-center gap-1.5 p-2 rounded-lg border text-[11px] font-medium transition-all">
+                  <span class="w-6 h-6 rounded-full border border-[#D4CBBF] shadow-inner" style="background:#FCFBF8"></span>
+                  <span data-i18n="paperAlabaster">Alabaster</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Motif Layout -->
+            <div>
+              <label class="block text-xs font-medium text-[#3A3631] mb-2" data-i18n="motifLayout">Motif Layout</label>
+              <div class="grid grid-cols-3 gap-1.5">
+                <button type="button" data-motif="both" class="motif-btn px-2 py-1.5 rounded-lg border text-[11px] font-medium transition-all" data-i18n="motifBoth">Bow + Disco</button>
+                <button type="button" data-motif="bow" class="motif-btn px-2 py-1.5 rounded-lg border text-[11px] font-medium transition-all" data-i18n="motifBow">Bow Only</button>
+                <button type="button" data-motif="disco" class="motif-btn px-2 py-1.5 rounded-lg border text-[11px] font-medium transition-all" data-i18n="motifDisco">Disco Only</button>
+              </div>
+            </div>
+
+            <!-- Gold Shimmer Slider -->
+            <div>
+              <div class="flex items-center justify-between text-xs mb-1.5">
+                <label for="range-shimmer" class="font-medium text-[#3A3631]" data-i18n="goldShimmer">Gold Foil Sparkles</label>
+                <span id="val-shimmer" class="text-[11px] text-[#8F691C] font-semibold">75%</span>
+              </div>
+              <input id="range-shimmer" type="range" min="0" max="100" value="75" class="w-full" />
+            </div>
+
+            <!-- Typography Fine-Tuning Sliders -->
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <div class="flex items-center justify-between text-[11px] mb-1">
+                  <label for="range-script" class="font-medium text-[#3A3631]" data-i18n="scriptSize">Script Size</label>
+                  <span id="val-script" class="text-[#8F691C] font-semibold">100%</span>
+                </div>
+                <input id="range-script" type="range" min="80" max="120" value="100" class="w-full" />
+              </div>
+              <div>
+                <div class="flex items-center justify-between text-[11px] mb-1">
+                  <label for="range-body" class="font-medium text-[#3A3631]" data-i18n="bodySize">Body Size</label>
+                  <span id="val-body" class="text-[#8F691C] font-semibold">100%</span>
+                </div>
+                <input id="range-body" type="range" min="85" max="115" value="100" class="w-full" />
+              </div>
+            </div>
+
+            <!-- Hairline Gold Frame Toggle -->
+            <label class="flex items-center justify-between cursor-pointer pt-1">
+              <span class="text-xs font-medium text-[#3A3631]" data-i18n="goldFrame">Hairline Gold Border Frame</span>
+              <input id="toggle-frame" type="checkbox" checked class="w-4 h-4 accent-[#B89038] rounded cursor-pointer" />
+            </label>
+          </section>
+
+          <!-- Card 1: Main Invitation Inputs -->
+          <section class="bg-white rounded-xl border border-[#E5DFD5] p-3.5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h2 class="text-[11px] font-semibold uppercase tracking-wider text-[#7A7267]" data-i18n="card1Heading">Card 1 · Main Invitation</h2>
+              <span class="text-[10px] text-[#8F691C]" data-i18n="clickToEdit">Or click card text</span>
+            </div>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblEyebrow">Eyebrow Line</label>
+              <input type="text" data-field="invEyebrow" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+            </div>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblHeadline">Script Headline</label>
+              <input type="text" data-field="invHeadline" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblDayNum">Date Numeral</label>
+                <input type="text" data-field="invDateNum" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblMonth">Month</label>
+                <input type="text" data-field="invDateMonth" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblWeekday">Day &amp; Year</label>
+                <input type="text" data-field="invDayYear" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+              </div>
+              <div>
+                <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblTime">Time</label>
+                <input type="text" data-field="invTime" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblHost">Host Line</label>
+              <input type="text" data-field="invHost" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+            </div>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblVenue">Venue / Address</label>
+              <input type="text" data-field="invVenue" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+            </div>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblRsvp">Dress Code &amp; RSVP</label>
+              <input type="text" data-field="invRsvp" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+            </div>
+          </section>
+
+          <!-- Card 2: Companion Thank You / Details Inputs -->
+          <section class="bg-white rounded-xl border border-[#E5DFD5] p-3.5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-[11px] font-semibold uppercase tracking-wider text-[#7A7267]" data-i18n="card2Heading">Card 2 · Companion</h2>
+              <div class="inline-flex rounded-lg border border-[#E0D9CE] p-0.5 bg-[#FAF8F4] text-[10px] font-medium">
+                <button type="button" data-c2mode="thankyou" class="c2-mode-btn px-2 py-0.5 rounded-md transition-colors" data-i18n="modeThankYou">Thank You</button>
+                <button type="button" data-c2mode="details" class="c2-mode-btn px-2 py-0.5 rounded-md transition-colors" data-i18n="modeDetails">Details</button>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblC2Eyebrow">Eyebrow Line</label>
+              <input type="text" data-field="c2Eyebrow" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+            </div>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblC2Headline">Script Headline</label>
+              <input type="text" data-field="c2Headline" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+            </div>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblC2Body">Message / Schedule</label>
+              <textarea rows="4" data-field="c2Body" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7] resize-y"></textarea>
+            </div>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1" data-i18n="lblC2Footer">Signature / Closing Note</label>
+              <input type="text" data-field="c2Footer" class="editor-input w-full px-2.5 py-1.5 text-xs rounded-lg border border-[#E0D9CE] focus:border-[#C9A24B] focus:outline-none bg-[#FDFBF7]" />
+            </div>
+          </section>
+
+          <!-- Print & Export Preferences -->
+          <section class="bg-white rounded-xl border border-[#E5DFD5] p-3.5 space-y-3">
+            <h2 class="text-[11px] font-semibold uppercase tracking-wider text-[#7A7267]" data-i18n="printExportTitle">Print &amp; Export Options</h2>
+
+            <div>
+              <label class="block text-[11px] font-medium text-[#5A534A] mb-1.5" data-i18n="printModeLbl">PDF / Print Format</label>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" data-print="native" class="print-mode-btn p-2 rounded-lg border text-left transition-all">
+                  <div class="text-xs font-semibold text-[#1C1B19]">5×7 in</div>
+                  <div class="text-[10px] text-[#6E675E]" data-i18n="printNativeDesc">Borderless / Print Shop</div>
+                </button>
+                <button type="button" data-print="a4" class="print-mode-btn p-2 rounded-lg border text-left transition-all">
+                  <div class="text-xs font-semibold text-[#1C1B19]">A4 Sheet</div>
+                  <div class="text-[10px] text-[#6E675E]" data-i18n="printA4Desc">Centered + Trim Marks</div>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 pt-1">
+              <button type="button" id="btn-copy-link-mobile" class="sm:hidden flex-1 px-3 py-2 rounded-lg border border-[#DCD6CB] bg-[#FAF8F4] text-xs font-medium text-[#1C1B19]" data-i18n="copyLink">Copy Saved Link</button>
+              <button type="button" id="btn-reset" class="flex-1 px-3 py-2 rounded-lg border border-[#E5DFD5] hover:border-red-300 hover:text-red-700 bg-white text-xs font-medium text-[#6E675E] transition-colors" data-i18n="resetBtn">Reset Defaults</button>
+            </div>
+          </section>
+
+        </div>
+      </aside>
+
+      <!-- Right Studio Canvas -->
+      <main class="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 flex flex-col items-center justify-start">
+
+        <!-- Canvas Helper Bar -->
+        <div class="w-full max-w-4xl flex flex-wrap items-center justify-between gap-2 mb-5 text-xs text-[#6E675E]">
+          <div class="flex items-center gap-2">
+            <span class="inline-block w-2 h-2 rounded-full bg-[#C9A24B]"></span>
+            <span data-i18n="canvasHint">5×7" Vertical Editorial Format · Click any text on the card to edit directly</span>
+          </div>
+          <div id="active-export-hint" class="text-[11px] font-medium text-[#8F691C]"></div>
+        </div>
+
+        <!-- Preview Stage -->
+        <div id="preview-stage" class="w-full flex flex-wrap items-start justify-center gap-8 pb-12">
+
+          <!-- CARD 1: MAIN INVITATION -->
+          <div id="wrap-card-1" class="flex flex-col items-center gap-3">
+            <div class="text-[11px] font-semibold uppercase tracking-widest text-[#7A7267]" data-i18n="labelCard1">Main Invitation · 5×7"</div>
+            <div class="card-scaler-outer" data-card-scaler="1">
+              <div class="card-scaler-inner">
+                <article id="card-1" class="card-5x7">
+                  <div class="paper-texture"></div>
+                  <div class="paper-vignette"></div>
+                  <div class="gold-frame-outer"></div>
+                  <div class="gold-frame-inner"></div>
+                  <div class="sparkles-layer" data-sparkles></div>
+
+                  <div class="card-content">
+                    <!-- Top Black Satin Bow Motif -->
+                    <div class="motif-bow-slot w-full flex justify-center -mt-1" data-bow-slot></div>
+
+                    <!-- Eyebrow & Calligraphy Headline -->
+                    <div class="w-full flex flex-col items-center mt-1">
+                      <p
+                        class="font-serif-caps tracking-[0.22em] uppercase text-[#524C44] leading-relaxed max-w-[380px]"
+                        style="font-size: calc(10px * var(--body-scale));"
+                        contenteditable="true"
+                        spellcheck="false"
+                        data-bind="invEyebrow"
+                      ></p>
+
+                      <h1
+                        class="font-script gold-foil-text leading-[1.08] mt-1.5 px-2"
+                        style="font-size: calc(68px * var(--script-scale));"
+                        contenteditable="true"
+                        spellcheck="false"
+                        data-bind="invHeadline"
+                      ></h1>
+                    </div>
+
+                    <!-- Glowing Metallic Gold Disco Ball Motif -->
+                    <div class="motif-disco-slot w-full flex justify-center my-0.5" data-disco-slot></div>
+
+                    <!-- Structured Editorial Date Block -->
+                    <div class="w-full max-w-[390px] my-1">
+                      <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-3.5">
+                        <!-- Left: Day & Year -->
+                        <div class="flex flex-col items-center">
+                          <div class="hairline-solid w-full mb-2"></div>
+                          <span
+                            class="font-serif-caps tracking-[0.16em] uppercase text-[#1C1B19] leading-snug"
+                            style="font-size: calc(10px * var(--body-scale));"
+                            contenteditable="true"
+                            spellcheck="false"
+                            data-bind="invDayYear"
+                          ></span>
+                          <div class="hairline-solid w-full mt-2"></div>
+                        </div>
+
+                        <!-- Center: Large Date Numeral + Month -->
+                        <div class="flex flex-col items-center px-2">
+                          <span
+                            class="font-serif-editorial font-medium leading-[0.88] text-[#1C1B19] tracking-tight"
+                            style="font-size: calc(52px * var(--body-scale));"
+                            contenteditable="true"
+                            spellcheck="false"
+                            data-bind="invDateNum"
+                          ></span>
+                          <span
+                            class="font-serif-caps tracking-[0.26em] uppercase text-[#A8812D] font-semibold mt-1"
+                            style="font-size: calc(12px * var(--body-scale));"
+                            contenteditable="true"
+                            spellcheck="false"
+                            data-bind="invDateMonth"
+                          ></span>
+                        </div>
+
+                        <!-- Right: Time -->
+                        <div class="flex flex-col items-center">
+                          <div class="hairline-solid w-full mb-2"></div>
+                          <span
+                            class="font-serif-caps tracking-[0.14em] uppercase text-[#1C1B19] leading-snug"
+                            style="font-size: calc(10px * var(--body-scale));"
+                            contenteditable="true"
+                            spellcheck="false"
+                            data-bind="invTime"
+                          ></span>
+                          <div class="hairline-solid w-full mt-2"></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Host & Venue Block -->
+                    <div class="w-full flex flex-col items-center gap-1 mt-1">
+                      <p
+                        class="font-serif-caps tracking-[0.2em] uppercase text-[#8F691C] font-medium"
+                        style="font-size: calc(10.5px * var(--body-scale));"
+                        contenteditable="true"
+                        spellcheck="false"
+                        data-bind="invHost"
+                      ></p>
+                      <p
+                        class="font-serif-editorial italic text-[#1C1B19] leading-snug"
+                        style="font-size: calc(20px * var(--body-scale));"
+                        contenteditable="true"
+                        spellcheck="false"
+                        data-bind="invVenue"
+                      ></p>
+                    </div>
+
+                    <!-- Footer: Dress Code & RSVP -->
+                    <div class="w-full flex flex-col items-center gap-2 mt-1">
+                      <div class="hairline-gold w-36"></div>
+                      <p
+                        class="font-serif-editorial tracking-[0.06em] text-[#524C44]"
+                        style="font-size: calc(13px * var(--body-scale));"
+                        contenteditable="true"
+                        spellcheck="false"
+                        data-bind="invRsvp"
+                      ></p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2: COMPANION THANK YOU / DETAILS CARD -->
+          <div id="wrap-card-2" class="flex flex-col items-center gap-3">
+            <div class="text-[11px] font-semibold uppercase tracking-widest text-[#7A7267]" id="label-card-2">Thank You / Details · 5×7"</div>
+            <div class="card-scaler-outer" data-card-scaler="2">
+              <div class="card-scaler-inner">
+                <article id="card-2" class="card-5x7">
+                  <div class="paper-texture"></div>
+                  <div class="paper-vignette"></div>
+                  <div class="gold-frame-outer"></div>
+                  <div class="gold-frame-inner"></div>
+                  <div class="sparkles-layer" data-sparkles></div>
+
+                  <div class="card-content">
+                    <!-- Top Motif -->
+                    <div class="motif-bow-slot w-full flex justify-center -mt-1" data-bow-slot></div>
+
+                    <!-- Eyebrow & Script Headline -->
+                    <div class="w-full flex flex-col items-center mt-2">
+                      <p
+                        class="font-serif-caps tracking-[0.22em] uppercase text-[#524C44]"
+                        style="font-size: calc(10px * var(--body-scale));"
+                        contenteditable="true"
+                        spellcheck="false"
+                        data-bind="c2Eyebrow"
+                      ></p>
+                      <h2
+                        class="font-script gold-foil-text leading-[1.1] mt-2 px-2"
+                        style="font-size: calc(68px * var(--script-scale));"
+                        contenteditable="true"
+                        spellcheck="false"
+                        data-bind="c2Headline"
+                      ></h2>
+                    </div>
+
+                    <!-- Small Disco Ball Accent -->
+                    <div class="motif-disco-slot w-full flex justify-center my-1" data-disco-slot-small></div>
+
+                    <!-- Main Message / Details Body -->
+                    <div class="w-full max-w-[360px] flex-1 flex flex-col items-center justify-center my-2">
+                      <div class="hairline-gold w-24 mb-4"></div>
+                      <p
+                        class="font-serif-editorial text-[#2B2825] leading-[1.68] whitespace-pre-line"
+                        style="font-size: calc(17px * var(--body-scale));"
+                        contenteditable="true"
+                        spellcheck="false"
+                        data-bind="c2Body"
+                      ></p>
+                      <div class="hairline-gold w-24 mt-4"></div>
+                    </div>
+
+                    <!-- Closing Signature / Note -->
+                    <div class="w-full pb-1">
+                      <p
+                        class="font-serif-caps tracking-[0.18em] uppercase text-[#8F691C] font-medium"
+                        style="font-size: calc(11px * var(--body-scale));"
+                        contenteditable="true"
+                        spellcheck="false"
+                        data-bind="c2Footer"
+                      ></p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- MOBILE SHARE PREVIEW -->
+          <div id="wrap-mobile-preview" class="hidden flex-col items-center gap-3">
+            <div class="flex items-center gap-2 text-xs">
+              <span class="font-semibold uppercase tracking-widest text-[11px] text-[#7A7267]" data-i18n="mobilePreviewLabel">Mobile Share Preview</span>
+              <div class="inline-flex rounded-lg border border-[#DCD6CB] bg-white p-0.5 text-[11px]">
+                <button type="button" data-mobile-card="1" class="mobile-card-switch px-2 py-0.5 rounded-md font-medium">Card 1</button>
+                <button type="button" data-mobile-card="2" class="mobile-card-switch px-2 py-0.5 rounded-md font-medium">Card 2</button>
+              </div>
+            </div>
+
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <!-- Phone Status & Chat Header -->
+                <div class="bg-[#075E54] text-white px-4 pt-2 pb-3">
+                  <div class="phone-notch mb-2"></div>
+                  <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-full bg-[#FAF6F0] text-[#8F691C] flex items-center justify-center font-serif-caps text-xs font-semibold">
+                      AC
+                    </div>
+                    <div class="leading-tight">
+                      <div class="text-xs font-semibold">Clara &amp; Miguel</div>
+                      <div class="text-[10px] text-white/75" data-i18n="mobileStatus">Online · WhatsApp / Messages</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Chat Bubble with Live Card Clone -->
+                <div class="p-3.5 space-y-2.5">
+                  <div class="bg-white rounded-2xl rounded-tl-sm p-2 shadow-sm">
+                    <div id="mobile-card-mount" class="w-full overflow-hidden rounded-xl border border-[#E6DFD3]"></div>
+                    <div class="mt-2 px-1 flex items-center justify-between text-[11px] text-[#3B3834]">
+                      <span data-i18n="mobileCaption">You're invited to celebrate New Year's Eve! ✨</span>
+                      <span class="text-[9px] text-[#8C867E] ml-2">21:00</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Dedicated Print Stage -->
+  <div id="print-stage"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 translate-y-16 opacity-0 pointer-events-none bg-[#1C1B19] text-[#FAF6F0] px-4 py-2.5 rounded-xl shadow-lg text-xs font-medium flex items-center gap-2">
+    <span class="w-2 h-2 rounded-full bg-[#E7CF8B]"></span>
+    <span id="toast-msg"></span>
+  </div>
+
+  <script>
+    /**
+     * AtelierConvite — New Year's Eve 5x7" Digital Invitation Suite
+     * Self-contained interactive editor with bilingual PT/EN support,
+     * #data= URL persistence, HD PNG export, and native 5x7 / A4 print modes.
+     */
+
+    (function () {
+      'use strict';
+
+      // =========================================================================
+      // 1. CUSTOM HAND-CRAFTED LUXURY SVG MOTIFS
+      // =========================================================================
+
+      // Refined Black Satin Bow with Brushed Metallic Gold Center Clasp
+      function createBlackSatinBowSVG() {
+        return `
+          <svg viewBox="0 0 220 92" width="166" height="70" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="satinDark" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2D2B29"/>
+                <stop offset="35%" stop-color="#111010"/>
+                <stop offset="65%" stop-color="#3B3835"/>
+                <stop offset="100%" stop-color="#0B0A0A"/>
+              </linearGradient>
+              <linearGradient id="satinLoopL" x1="0%" y1="15%" x2="100%" y2="85%">
+                <stop offset="0%" stop-color="#171615"/>
+                <stop offset="38%" stop-color="#4A4642"/>
+                <stop offset="55%" stop-color="#1D1C1A"/>
+                <stop offset="85%" stop-color="#0C0B0B"/>
+                <stop offset="100%" stop-color="#282624"/>
+              </linearGradient>
+              <linearGradient id="satinLoopR" x1="100%" y1="15%" x2="0%" y2="85%">
+                <stop offset="0%" stop-color="#171615"/>
+                <stop offset="38%" stop-color="#4A4642"/>
+                <stop offset="55%" stop-color="#1D1C1A"/>
+                <stop offset="85%" stop-color="#0C0B0B"/>
+                <stop offset="100%" stop-color="#282624"/>
+              </linearGradient>
+              <linearGradient id="satinTail" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#121110"/>
+                <stop offset="45%" stop-color="#363330"/>
+                <stop offset="100%" stop-color="#100F0E"/>
+              </linearGradient>
+              <linearGradient id="goldClasp" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#8F691C"/>
+                <stop offset="30%" stop-color="#E7CF8B"/>
+                <stop offset="55%" stop-color="#F7E9BE"/>
+                <stop offset="80%" stop-color="#C9A24B"/>
+                <stop offset="100%" stop-color="#7D5A15"/>
+              </linearGradient>
+              <filter id="bowShadow" x="-10%" y="-10%" width="120%" height="130%">
+                <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#1C1B19" flood-opacity="0.18"/>
+              </filter>
+            </defs>
+
+            <g filter="url(#bowShadow)">
+              <!-- Draped Left Ribbon Tail -->
+              <path d="M104 42 C92 54, 72 70, 52 86 L67 84 L74 89 C88 73, 100 58, 109 45 Z" fill="url(#satinTail)"/>
+              <!-- Draped Right Ribbon Tail -->
+              <path d="M116 42 C128 54, 148 70, 168 86 L153 84 L146 89 C132 73, 120 58, 111 45 Z" fill="url(#satinTail)"/>
+
+              <!-- Left Sculpted Satin Loop (Back fold) -->
+              <path d="M106 36 C82 14, 34 8, 28 31 C24 47, 56 54, 105 42 Z" fill="#0E0D0D"/>
+              <!-- Left Sculpted Satin Loop (Front sheen) -->
+              <path d="M106 36 C84 16, 40 12, 34 31 C30 43, 62 49, 105 40 Z" fill="url(#satinLoopL)"/>
+              <!-- Left Loop Crease Highlight -->
+              <path d="M98 37 C78 27, 54 25, 43 32" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round"/>
+
+              <!-- Right Sculpted Satin Loop (Back fold) -->
+              <path d="M114 36 C138 14, 186 8, 192 31 C196 47, 164 54, 115 42 Z" fill="#0E0D0D"/>
+              <!-- Right Sculpted Satin Loop (Front sheen) -->
+              <path d="M114 36 C136 16, 180 12, 186 31 C190 43, 158 49, 115 40 Z" fill="url(#satinLoopR)"/>
+              <!-- Right Loop Crease Highlight -->
+              <path d="M122 37 C142 27, 166 25, 177 32" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round"/>
+
+              <!-- Brushed Metallic Gold Center Clasp -->
+              <rect x="102" y="29" width="16" height="17" rx="4.5" fill="url(#goldClasp)" stroke="#7D5A15" stroke-width="0.6"/>
+              <line x1="106" y1="31" x2="106" y2="44" stroke="rgba(255,255,255,0.5)" stroke-width="0.9"/>
+              <line x1="114" y1="31" x2="114" y2="44" stroke="rgba(125,90,21,0.4)" stroke-width="0.8"/>
+            </g>
+          </svg>
+        `;
+      }
+
+      // Glowing Metallic Gold Disco Ball with Faceted Mosaic Tiles & Star Sparkles
+      function createGoldDiscoBallSVG(size = 96) {
+        const height = Math.round(size * 1.18);
+        return `
+          <svg viewBox="0 0 140 165" width="${size}" height="${height}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <radialGradient id="discoHalo" cx="50%" cy="56%" r="48%">
+                <stop offset="0%" stop-color="#F5E6B8" stop-opacity="0.72"/>
+                <stop offset="55%" stop-color="#E7CF8B" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="discoBase" cx="38%" cy="32%" r="68%">
+                <stop offset="0%" stop-color="#FFF9E6"/>
+                <stop offset="28%" stop-color="#E7CF8B"/>
+                <stop offset="62%" stop-color="#C9A24B"/>
+                <stop offset="100%" stop-color="#8A641A"/>
+              </radialGradient>
+              <clipPath id="ballClip">
+                <circle cx="70" cy="92" r="44"/>
+              </clipPath>
+            </defs>
+
+            <!-- Soft Warm Radial Halo Glow -->
+            <circle cx="70" cy="92" r="66" fill="url(#discoHalo)"/>
+
+            <!-- Hairline Gold Hanging Thread & Cap -->
+            <line x1="70" y1="0" x2="70" y2="44" stroke="#C9A24B" stroke-width="1"/>
+            <rect x="64" y="43" width="12" height="6" rx="2" fill="#B89038"/>
+
+            <!-- Base Metallic Sphere -->
+            <circle cx="70" cy="92" r="44" fill="url(#discoBase)" stroke="#A8812D" stroke-width="0.8"/>
+
+            <!-- Faceted Mosaic Tiles inside Clipped Sphere -->
+            <g clip-path="url(#ballClip)">
+              <!-- Highlight & Shadow Facets -->
+              <rect x="26" y="54" width="14" height="10" fill="#D4B059" opacity="0.75"/>
+              <rect x="41" y="54" width="14" height="10" fill="#FFF7DF" opacity="0.9"/>
+              <rect x="56" y="54" width="14" height="10" fill="#E7CF8B" opacity="0.85"/>
+              <rect x="71" y="54" width="14" height="10" fill="#B88E35" opacity="0.8"/>
+              <rect x="86" y="54" width="14" height="10" fill="#F4E3B0" opacity="0.8"/>
+              <rect x="101" y="54" width="14" height="10" fill="#9A7222" opacity="0.85"/>
+
+              <rect x="24" y="65" width="14" height="11" fill="#F2E0A8" opacity="0.8"/>
+              <rect x="39" y="65" width="14" height="11" fill="#C9A24B" opacity="0.75"/>
+              <rect x="54" y="65" width="15" height="11" fill="#FFFDF5" opacity="0.95"/>
+              <rect x="70" y="65" width="15" height="11" fill="#E5CA80" opacity="0.85"/>
+              <rect x="86" y="65" width="14" height="11" fill="#B38A30" opacity="0.8"/>
+              <rect x="101" y="65" width="14" height="11" fill="#E8D294" opacity="0.7"/>
+
+              <rect x="24" y="77" width="14" height="11" fill="#B99038" opacity="0.8"/>
+              <rect x="39" y="77" width="14" height="11" fill="#FFF8E3" opacity="0.92"/>
+              <rect x="54" y="77" width="15" height="11" fill="#D9B660" opacity="0.8"/>
+              <rect x="70" y="77" width="15" height="11" fill="#F9ECC5" opacity="0.9"/>
+              <rect x="86" y="77" width="14" height="11" fill="#9E7624" opacity="0.85"/>
+              <rect x="101" y="77" width="14" height="11" fill="#CFA850" opacity="0.75"/>
+
+              <rect x="24" y="89" width="14" height="11" fill="#E7CF8B" opacity="0.75"/>
+              <rect x="39" y="89" width="14" height="11" fill="#C29940" opacity="0.82"/>
+              <rect x="54" y="89" width="15" height="11" fill="#F5E5B5" opacity="0.88"/>
+              <rect x="70" y="89" width="15" height="11" fill="#B0872E" opacity="0.85"/>
+              <rect x="86" y="89" width="14" height="11" fill="#E9D396" opacity="0.8"/>
+              <rect x="101" y="89" width="14" height="11" fill="#8C661A" opacity="0.88"/>
+
+              <rect x="24" y="101" width="14" height="11" fill="#9E7624" opacity="0.82"/>
+              <rect x="39" y="101" width="14" height="11" fill="#E4C97E" opacity="0.8"/>
+              <rect x="54" y="101" width="15" height="11" fill="#BD933B" opacity="0.82"/>
+              <rect x="70" y="101" width="15" height="11" fill="#F0DDA4" opacity="0.85"/>
+              <rect x="86" y="101" width="14" height="11" fill="#946D1E" opacity="0.88"/>
+              <rect x="101" y="101" width="14" height="11" fill="#C9A24B" opacity="0.75"/>
+
+              <rect x="26" y="113" width="15" height="11" fill="#8D671B" opacity="0.85"/>
+              <rect x="42" y="113" width="15" height="11" fill="#CFA850" opacity="0.8"/>
+              <rect x="58" y="113" width="15" height="11" fill="#9A7222" opacity="0.85"/>
+              <rect x="74" y="113" width="15" height="11" fill="#E2C77A" opacity="0.8"/>
+              <rect x="90" y="113" width="16" height="11" fill="#845F16" opacity="0.9"/>
+
+              <!-- Curved Latitude & Longitude Grid Lines -->
+              <ellipse cx="70" cy="92" rx="44" ry="12" stroke="#8A641A" stroke-width="0.65" opacity="0.5"/>
+              <ellipse cx="70" cy="92" rx="44" ry="26" stroke="#8A641A" stroke-width="0.65" opacity="0.5"/>
+              <ellipse cx="70" cy="92" rx="44" ry="37" stroke="#8A641A" stroke-width="0.65" opacity="0.45"/>
+              <ellipse cx="70" cy="92" rx="14" ry="44" stroke="#8A641A" stroke-width="0.65" opacity="0.5"/>
+              <ellipse cx="70" cy="92" rx="29" ry="44" stroke="#8A641A" stroke-width="0.65" opacity="0.5"/>
+              <line x1="70" y1="48" x2="70" y2="136" stroke="#8A641A" stroke-width="0.65" opacity="0.55"/>
+              <line x1="26" y1="92" x2="114" y2="92" stroke="#8A641A" stroke-width="0.65" opacity="0.55"/>
+
+              <!-- Specular Sheen -->
+              <ellipse cx="56" cy="74" rx="12" ry="8" fill="#FFFFFF" opacity="0.38" transform="rotate(-22 56 74)"/>
+            </g>
+
+            <!-- Crisp 4-Point Star Sparkles Radiating Around Disco Ball -->
+            <path d="M22 66 L24 72 L30 74 L24 76 L22 82 L20 76 L14 74 L20 72 Z" fill="#C9A24B"/>
+            <path d="M119 72 L120.8 77.2 L126 79 L120.8 80.8 L119 86 L117.2 80.8 L112 79 L117.2 77.2 Z" fill="#D9B763"/>
+            <path d="M31 122 L32.4 126 L36.4 127.4 L32.4 128.8 L31 132.8 L29.6 128.8 L25.6 127.4 L29.6 126 Z" fill="#C9A24B"/>
+            <path d="M111 118 L112.2 121.5 L115.7 122.7 L112.2 123.9 L111 127.4 L109.8 123.9 L106.3 122.7 L109.8 121.5 Z" fill="#B89038"/>
+            <circle cx="105" cy="54" r="1.8" fill="#D9B763"/>
+            <circle cx="35" cy="52" r="1.5" fill="#C9A24B"/>
+            <circle cx="123" cy="103" r="1.4" fill="#E7CF8B"/>
+          </svg>
+        `;
+      }
+
+      // Delicate Gold Foil Sparkles & Stardust Margin Accents
+      function createSparklesOverlaySVG() {
+        return `
+          <svg viewBox="0 0 500 700" width="500" height="700" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Top Left Stardust -->
+            <path d="M58 64 L59.8 69.2 L65 71 L59.8 72.8 L58 78 L56.2 72.8 L51 71 L56.2 69.2 Z" fill="#C9A24B" opacity="0.85"/>
+            <circle cx="82" cy="54" r="1.6" fill="#D9B763" opacity="0.7"/>
+            <circle cx="46" cy="96" r="1.3" fill="#C9A24B" opacity="0.6"/>
+            <circle cx="94" cy="84" r="1.1" fill="#E7CF8B" opacity="0.8"/>
+
+            <!-- Top Right Stardust -->
+            <path d="M442 68 L443.8 73.2 L449 75 L443.8 76.8 L442 82 L440.2 76.8 L435 75 L440.2 73.2 Z" fill="#C9A24B" opacity="0.85"/>
+            <circle cx="418" cy="56" r="1.5" fill="#D9B763" opacity="0.75"/>
+            <circle cx="454" cy="102" r="1.2" fill="#C9A24B" opacity="0.6"/>
+            <circle cx="408" cy="88" r="1.1" fill="#E7CF8B" opacity="0.75"/>
+
+            <!-- Mid Margins Micro-Glitter -->
+            <circle cx="44" cy="276" r="1.4" fill="#C9A24B" opacity="0.55"/>
+            <circle cx="456" cy="264" r="1.5" fill="#D9B763" opacity="0.6"/>
+            <path d="M450 326 L451.2 329.5 L454.7 330.7 L451.2 331.9 L450 335.4 L448.8 331.9 L445.3 330.7 L448.8 329.5 Z" fill="#C9A24B" opacity="0.65"/>
+            <path d="M50 340 L51.2 343.5 L54.7 344.7 L51.2 345.9 L50 349.4 L48.8 345.9 L45.3 344.7 L48.8 343.5 Z" fill="#D9B763" opacity="0.65"/>
+
+            <!-- Bottom Left & Right Stardust -->
+            <path d="M62 618 L63.6 622.6 L68.2 624.2 L63.6 625.8 L62 630.4 L60.4 625.8 L55.8 624.2 L60.4 622.6 Z" fill="#C9A24B" opacity="0.75"/>
+            <circle cx="88" cy="642" r="1.5" fill="#D9B763" opacity="0.65"/>
+            <circle cx="48" cy="596" r="1.2" fill="#E7CF8B" opacity="0.7"/>
+
+            <path d="M438 616 L439.6 620.6 L444.2 622.2 L439.6 623.8 L438 628.4 L436.4 623.8 L431.8 622.2 L436.4 620.6 Z" fill="#C9A24B" opacity="0.75"/>
+            <circle cx="412" cy="642" r="1.5" fill="#D9B763" opacity="0.65"/>
+            <circle cx="452" cy="592" r="1.2" fill="#E7CF8B" opacity="0.7"/>
+          </svg>
+        `;
+      }
+
+      // =========================================================================
+      // 2. BILINGUAL UI DICTIONARY & CARD PRESETS (EN / PT)
+      // =========================================================================
+
+      const I18N = {
+        en: {
+          subtitle: "New Year's Eve · 5×7\" Suite",
+          tabInvite: 'Invitation',
+          tabCompanion: 'Thank You / Details',
+          tabSuite: 'Full Suite',
+          tabMobile: 'Mobile Preview',
+          copyLink: 'Copy Saved Link',
+          exportPng: 'PNG HD',
+          printPdf: 'Print / PDF',
+          editorTitle: 'Template Editor',
+          sampleTextTitle: 'Card Text Preset',
+          designStyle: 'Design & Paper',
+          paperTone: 'Paper Tone',
+          paperIvory: 'Ivory',
+          paperChampagne: 'Champagne',
+          paperAlabaster: 'Alabaster',
+          motifLayout: 'Motif Layout',
+          motifBoth: 'Bow + Disco',
+          motifBow: 'Bow Only',
+          motifDisco: 'Disco Only',
+          goldShimmer: 'Gold Foil Sparkles',
+          scriptSize: 'Script Size',
+          bodySize: 'Body Size',
+          goldFrame: 'Hairline Gold Border Frame',
+          card1Heading: 'Card 1 · Main Invitation',
+          card2Heading: 'Card 2 · Companion',
+          clickToEdit: 'Or click card text',
+          lblEyebrow: 'Eyebrow Line',
+          lblHeadline: 'Script Headline',
+          lblDayNum: 'Date Numeral',
+          lblMonth: 'Month',
+          lblWeekday: 'Day & Year',
+          lblTime: 'Time',
+          lblHost: 'Host Line',
+          lblVenue: 'Venue / Address',
+          lblRsvp: 'Dress Code & RSVP',
+          modeThankYou: 'Thank You',
+          modeDetails: 'Details',
+          lblC2Eyebrow: 'Eyebrow Line',
+          lblC2Headline: 'Script Headline',
+          lblC2Body: 'Message / Schedule',
+          lblC2Footer: 'Signature / Closing Note',
+          printExportTitle: 'Print & Export Options',
+          printModeLbl: 'PDF / Print Format',
+          printNativeDesc: 'Borderless / Print Shop',
+          printA4Desc: 'Centered + Trim Marks',
+          resetBtn: 'Reset Defaults',
+          resetConfirm: 'Click again to confirm reset',
+          canvasHint: '5×7" Vertical Editorial Format · Click any text on the card to edit directly',
+          labelCard1: 'Main Invitation · 5×7"',
+          mobilePreviewLabel: 'Mobile Share Preview',
+          mobileStatus: 'Online · WhatsApp / Messages',
+          mobileCaption: "You're invited to celebrate New Year's Eve! ✨",
+          toastCopied: 'Editable link copied to clipboard!',
+          toastPresetEn: 'English sample text applied.',
+          toastPresetPt: 'Portuguese sample text applied.',
+          toastExporting: 'Generating 300 DPI HD PNG…',
+          toastExported: 'HD PNG downloaded successfully!',
+          toastReset: 'Template restored to defaults.'
+        },
+        pt: {
+          subtitle: 'Fim de Ano · Suite 5×7"',
+          tabInvite: 'Convite',
+          tabCompanion: 'Obrigado / Detalhes',
+          tabSuite: 'Suite Completa',
+          tabMobile: 'Pré-visualização',
+          copyLink: 'Copiar Link Editável',
+          exportPng: 'PNG HD',
+          printPdf: 'Imprimir / PDF',
+          editorTitle: 'Editor do Convite',
+          sampleTextTitle: 'Texto de Exemplo',
+          designStyle: 'Design & Papel',
+          paperTone: 'Tom do Papel',
+          paperIvory: 'Marfim',
+          paperChampagne: 'Champanhe',
+          paperAlabaster: 'Alabastro',
+          motifLayout: 'Motivos',
+          motifBoth: 'Laço + Globo',
+          motifBow: 'Só Laço',
+          motifDisco: 'Só Globo',
+          goldShimmer: 'Brilho Dourado',
+          scriptSize: 'Tamanho Título',
+          bodySize: 'Tamanho Texto',
+          goldFrame: 'Moldura Dourada Fina',
+          card1Heading: 'Cartão 1 · Convite Principal',
+          card2Heading: 'Cartão 2 · Complementar',
+          clickToEdit: 'Ou clique no texto',
+          lblEyebrow: 'Frase de Entrada',
+          lblHeadline: 'Título Caligráfico',
+          lblDayNum: 'Dia',
+          lblMonth: 'Mês',
+          lblWeekday: 'Dia da Semana & Ano',
+          lblTime: 'Horário',
+          lblHost: 'Anfitriões',
+          lblVenue: 'Local / Morada',
+          lblRsvp: 'Traje & Confirmação',
+          modeThankYou: 'Obrigado',
+          modeDetails: 'Detalhes',
+          lblC2Eyebrow: 'Frase de Entrada',
+          lblC2Headline: 'Título Caligráfico',
+          lblC2Body: 'Mensagem / Programa',
+          lblC2Footer: 'Assinatura / Nota Final',
+          printExportTitle: 'Impressão & Exportação',
+          printModeLbl: 'Formato PDF / Impressão',
+          printNativeDesc: 'Sem margens / Gráfica',
+          printA4Desc: 'Centrado + Marcas de Corte',
+          resetBtn: 'Repor Originais',
+          resetConfirm: 'Clique novamente para repor',
+          canvasHint: 'Formato Editorial Vertical 5×7" · Clique em qualquer texto para editar',
+          labelCard1: 'Convite Principal · 5×7"',
+          mobilePreviewLabel: 'Pré-visualização Telemóvel',
+          mobileStatus: 'Online · WhatsApp / Mensagens',
+          mobileCaption: 'Estás convidado para celebrar o Fim de Ano! ✨',
+          toastCopied: 'Link editável copiado!',
+          toastPresetEn: 'Textos em Inglês aplicados.',
+          toastPresetPt: 'Textos em Português aplicados.',
+          toastExporting: 'A gerar PNG HD (300 DPI)…',
+          toastExported: 'PNG HD transferido com sucesso!',
+          toastReset: 'Modelo reposto para os valores originais.'
+        }
+      };
+
+      const CARD_PRESETS = {
+        en: {
+          invEyebrow: 'YOU ARE CORDIALLY INVITED TO CELEBRATE',
+          invHeadline: 'New Years Eve',
+          invDateNum: '31',
+          invDateMonth: 'DEC',
+          invDayYear: 'THURSDAY · 2026',
+          invTime: '21:00 — LATE',
+          invHost: 'HOSTED BY CLARA & MIGUEL',
+          invVenue: 'Palácio Chiado, Lisboa',
+          invRsvp: 'Black Tie & Gold · RSVP by Dec 20',
+          thankyou: {
+            c2Eyebrow: 'WITH WARMEST GRATITUDE',
+            c2Headline: 'Thank You',
+            c2Body: 'Thank you for ringing in 2027 with us and filling the night with laughter, champagne, and unforgettable memories.\n\nWishing you a radiant New Year.',
+            c2Footer: 'CLARA & MIGUEL · LISBOA'
+          },
+          details: {
+            c2Eyebrow: 'EVENING SCHEDULE & NOTES',
+            c2Headline: 'The Details',
+            c2Body: '21:00 — Welcome Cocktails & Canapés\n22:00 — Seated New Year’s Dinner\n00:00 — Midnight Champagne Toast\n\nDress Code: Black Tie & Gold Accents\nValet Parking Available at Main Gate',
+            c2Footer: 'RSVP · +351 912 345 678'
+          }
+        },
+        pt: {
+          invEyebrow: 'CONVIDAMOS-TE A CELEBRAR',
+          invHeadline: 'Fim de Ano',
+          invDateNum: '31',
+          invDateMonth: 'DEZ',
+          invDayYear: 'QUINTA-FEIRA · 2026',
+          invTime: '21H00 — MADRUGADA',
+          invHost: 'COM CLARA & MIGUEL',
+          invVenue: 'Palácio Chiado, Lisboa',
+          invRsvp: 'Traje Formal & Dourado · Confirmar até 20 Dez',
+          thankyou: {
+            c2Eyebrow: 'COM TODO O CARINHO',
+            c2Headline: 'Obrigado',
+            c2Body: 'Obrigado por celebrares connosco a chegada de 2027 e por tornares esta noite repleta de brindes, alegria e memórias inesquecíveis.\n\nUm luminoso Ano Novo.',
+            c2Footer: 'CLARA & MIGUEL · LISBOA'
+          },
+          details: {
+            c2Eyebrow: 'PROGRAMA & INFORMAÇÕES',
+            c2Headline: 'Detalhes',
+            c2Body: '21h00 — Cocktail de Boas-Vindas\n22h00 — Jantar de Réveillon\n00h00 — Brinde da Meia-Noite\n\nTraje: Formal com apontamentos dourados\nEstacionamento disponível junto ao local',
+            c2Footer: 'CONFIRMAÇÃO · +351 912 345 678'
+          }
+        }
+      };
+
+      // =========================================================================
+      // 3. APPLICATION STATE & URL #data= PERSISTENCE
+      // =========================================================================
+
+      function getDefaultState(lang = 'en') {
+        const p = CARD_PRESETS[lang] || CARD_PRESETS.en;
+        return {
+          uiLang: lang,
+          view: 'invite',        // 'invite' | 'companion' | 'suite' | 'mobile'
+          mobileCard: '1',       // '1' | '2'
+          c2Mode: 'thankyou',    // 'thankyou' | 'details'
+          paper: '#FAF6F0',      // '#FAF6F0' | '#F5EFE6' | '#FCFBF8'
+          motif: 'both',         // 'both' | 'bow' | 'disco'
+          shimmer: 75,           // 0..100
+          scriptScale: 100,      // 80..120
+          bodyScale: 100,        // 85..115
+          frame: true,
+          printMode: 'native',   // 'native' | 'a4'
+          invEyebrow: p.invEyebrow,
+          invHeadline: p.invHeadline,
+          invDateNum: p.invDateNum,
+          invDateMonth: p.invDateMonth,
+          invDayYear: p.invDayYear,
+          invTime: p.invTime,
+          invHost: p.invHost,
+          invVenue: p.invVenue,
+          invRsvp: p.invRsvp,
+          c2Eyebrow: p.thankyou.c2Eyebrow,
+          c2Headline: p.thankyou.c2Headline,
+          c2Body: p.thankyou.c2Body,
+          c2Footer: p.thankyou.c2Footer
+        };
+      }
+
+      let state = getDefaultState('en');
+      let hashSaveTimer = null;
+      let resetConfirmPending = false;
+
+      // UTF-8 safe Base64 encode/decode for #data=
+      function encodeState(obj) {
+        try {
+          const json = JSON.stringify(obj);
+          return btoa(unescape(encodeURIComponent(json)));
+        } catch (e) {
+          return '';
+        }
+      }
+
+      function decodeState(str) {
+        try {
+          const json = decodeURIComponent(escape(atob(str)));
+          return JSON.parse(json);
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function loadStateFromHash() {
+        const hash = window.location.hash || '';
+        const match = hash.match(/#data=([^&]+)/);
+        if (match && match[1]) {
+          const parsed = decodeState(match[1]);
+          if (parsed && typeof parsed === 'object') {
+            state = Object.assign(getDefaultState(parsed.uiLang || 'en'), parsed);
+          }
+        }
+      }
+
+      function scheduleHashSave() {
+        clearTimeout(hashSaveTimer);
+        hashSaveTimer = setTimeout(() => {
+          const encoded = encodeState(state);
+          if (encoded) {
+            try {
+              history.replaceState(null, '', '#data=' + encoded);
+            } catch (e) {
+              window.location.hash = 'data=' + encoded;
+            }
+          }
+        }, 250);
+      }
+
+      // =========================================================================
+      // 4. RENDERING & DOM SYNCHRONIZATION
+      // =========================================================================
+
+      function showToast(message) {
+        const toast = document.getElementById('toast');
+        const msgEl = document.getElementById('toast-msg');
+        msgEl.textContent = message;
+        toast.classList.remove('translate-y-16', 'opacity-0');
+        toast.classList.add('translate-y-0', 'opacity-100');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => {
+          toast.classList.add('translate-y-16', 'opacity-0');
+          toast.classList.remove('translate-y-0', 'opacity-100');
+        }, 2600);
+      }
+
+      function injectMotifs() {
+        document.querySelectorAll('[data-bow-slot]').forEach((el) => {
+          el.innerHTML = createBlackSatinBowSVG();
+        });
+        document.querySelectorAll('[data-disco-slot]').forEach((el) => {
+          el.innerHTML = createGoldDiscoBallSVG(92);
+        });
+        document.querySelectorAll('[data-disco-slot-small]').forEach((el) => {
+          el.innerHTML = createGoldDiscoBallSVG(68);
+        });
+        document.querySelectorAll('[data-sparkles]').forEach((el) => {
+          el.innerHTML = createSparklesOverlaySVG();
+        });
+      }
+
+      function applyDesignStyles() {
+        const root = document.documentElement;
+        root.style.setProperty('--paper-bg', state.paper);
+        root.style.setProperty('--shimmer-opacity', (state.shimmer / 100).toFixed(2));
+        root.style.setProperty('--script-scale', (state.scriptScale / 100).toFixed(2));
+        root.style.setProperty('--body-scale', (state.bodyScale / 100).toFixed(2));
+
+        // Hairline Gold Frame Visibility
+        document.querySelectorAll('.gold-frame-outer, .gold-frame-inner').forEach((el) => {
+          el.style.opacity = state.frame ? '1' : '0';
+        });
+
+        // Motif Layout Visibility
+        const showBow = state.motif === 'both' || state.motif === 'bow';
+        const showDisco = state.motif === 'both' || state.motif === 'disco';
+        document.querySelectorAll('.motif-bow-slot').forEach((el) => {
+          el.style.display = showBow ? 'flex' : 'none';
+        });
+        document.querySelectorAll('.motif-disco-slot').forEach((el) => {
+          el.style.display = showDisco ? 'flex' : 'none';
+        });
+
+        // Update Sidebar Active Buttons
+        document.querySelectorAll('.paper-btn').forEach((btn) => {
+          const active = btn.dataset.paper === state.paper;
+          btn.classList.toggle('border-[#B89038]', active);
+          btn.classList.toggle('bg-[#FAF6F0]', active);
+          btn.classList.toggle('border-[#E5DFD5]', !active);
+        });
+
+        document.querySelectorAll('.motif-btn').forEach((btn) => {
+          const active = btn.dataset.motif === state.motif;
+          btn.classList.toggle('border-[#B89038]', active);
+          btn.classList.toggle('bg-[#FAF6F0]', active);
+          btn.classList.toggle('text-[#8F691C]', active);
+          btn.classList.toggle('border-[#E5DFD5]', !active);
+        });
+
+        document.querySelectorAll('.c2-mode-btn').forEach((btn) => {
+          const active = btn.dataset.c2mode === state.c2Mode;
+          btn.classList.toggle('bg-white', active);
+          btn.classList.toggle('text-[#1C1B19]', active);
+          btn.classList.toggle('shadow-sm', active);
+          btn.classList.toggle('text-[#7A7267]', !active);
+        });
+
+        document.querySelectorAll('.print-mode-btn').forEach((btn) => {
+          const active = btn.dataset.print === state.printMode;
+          btn.classList.toggle('border-[#B89038]', active);
+          btn.classList.toggle('bg-[#FAF6F0]', active);
+          btn.classList.toggle('border-[#E5DFD5]', !active);
+        });
+
+        // Sliders & Labels
+        document.getElementById('range-shimmer').value = state.shimmer;
+        document.getElementById('val-shimmer').textContent = state.shimmer + '%';
+        document.getElementById('range-script').value = state.scriptScale;
+        document.getElementById('val-script').textContent = state.scriptScale + '%';
+        document.getElementById('range-body').value = state.bodyScale;
+        document.getElementById('val-body').textContent = state.bodyScale + '%';
+        document.getElementById('toggle-frame').checked = !!state.frame;
+      }
+
+      function syncFieldsToDOM(skipElement = null) {
+        // Sync sidebar inputs
+        document.querySelectorAll('[data-field]').forEach((input) => {
+          const key = input.dataset.field;
+          if (input !== skipElement && state[key] !== undefined) {
+            input.value = state[key];
+          }
+        });
+
+        // Sync card contenteditable nodes
+        document.querySelectorAll('[data-bind]').forEach((el) => {
+          const key = el.dataset.bind;
+          if (el !== skipElement && state[key] !== undefined) {
+            el.textContent = state[key];
+          }
+        });
+
+        // Refresh mobile preview if visible
+        if (state.view === 'mobile') {
+          renderMobilePreview();
+        }
+      }
+
+      function applyUILanguage() {
+        const dict = I18N[state.uiLang] || I18N.en;
+        document.documentElement.lang = state.uiLang === 'pt' ? 'pt-PT' : 'en';
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.dataset.i18n;
+          if (dict[key]) el.textContent = dict[key];
+        });
+
+        // Language toggle active state
+        const btnEn = document.getElementById('lang-en');
+        const btnPt = document.getElementById('lang-pt');
+        btnEn.className = state.uiLang === 'en'
+          ? 'px-2.5 py-1 rounded-md bg-[#1C1B19] text-white transition-colors'
+          : 'px-2.5 py-1 rounded-md text-[#6E675E] hover:text-[#1C1B19] transition-colors';
+        btnPt.className = state.uiLang === 'pt'
+          ? 'px-2.5 py-1 rounded-md bg-[#1C1B19] text-white transition-colors'
+          : 'px-2.5 py-1 rounded-md text-[#6E675E] hover:text-[#1C1B19] transition-colors';
+
+        // Card 2 label
+        const c2Lbl = document.getElementById('label-card-2');
+        if (c2Lbl) {
+          c2Lbl.textContent = state.c2Mode === 'thankyou'
+            ? (state.uiLang === 'pt' ? 'Cartão Obrigado · 5×7"' : 'Thank You Card · 5×7"')
+            : (state.uiLang === 'pt' ? 'Cartão Detalhes · 5×7"' : 'Event Details Card · 5×7"');
+        }
+      }
+
+      function updateViewMode() {
+        const w1 = document.getElementById('wrap-card-1');
+        const w2 = document.getElementById('wrap-card-2');
+        const wm = document.getElementById('wrap-mobile-preview');
+
+        w1.style.display = (state.view === 'invite' || state.view === 'suite') ? 'flex' : 'none';
+        w2.style.display = (state.view === 'companion' || state.view === 'suite') ? 'flex' : 'none';
+        wm.style.display = (state.view === 'mobile') ? 'flex' : 'none';
+
+        document.querySelectorAll('.view-tab').forEach((tab) => {
+          const active = tab.dataset.view === state.view;
+          tab.classList.toggle('bg-white', active);
+          tab.classList.toggle('text-[#1C1B19]', active);
+          tab.classList.toggle('shadow-sm', active);
+          tab.classList.toggle('text-[#6E675E]', !active);
+        });
+
+        document.querySelectorAll('.mobile-card-switch').forEach((btn) => {
+          const active = btn.dataset.mobileCard === state.mobileCard;
+          btn.classList.toggle('bg-[#1C1B19]', active);
+          btn.classList.toggle('text-white', active);
+          btn.classList.toggle('text-[#6E675E]', !active);
+        });
+
+        if (state.view === 'mobile') {
+          renderMobilePreview();
+        }
+        scaleCardsToFit();
+      }
+
+      // Responsive 5x7 Card Scaler (maintains exact 500x700 editorial proportions)
+      function scaleCardsToFit() {
+        const stage = document.getElementById('preview-stage');
+        if (!stage) return;
+        const availableW = stage.clientWidth;
+        const isSuite = state.view === 'suite';
+        const maxCardW = isSuite
+          ? Math.min(440, (availableW - 40) / (availableW >= 820 ? 2 : 1))
+          : Math.min(500, availableW - 8);
+        const scale = Math.max(0.45, Math.min(1, maxCardW / 500));
+
+        document.querySelectorAll('.card-scaler-outer').forEach((outer) => {
+          const inner = outer.querySelector('.card-scaler-inner');
+          outer.style.width = Math.round(500 * scale) + 'px';
+          outer.style.height = Math.round(700 * scale) + 'px';
+          inner.style.transform = `scale(${scale})`;
+        });
+      }
+
+      // Render Live Cloned Card Inside Smartphone Mockup
+      function renderMobilePreview() {
+        const mount = document.getElementById('mobile-card-mount');
+        const sourceId = state.mobileCard === '2' ? 'card-2' : 'card-1';
+        const source = document.getElementById(sourceId);
+        if (!mount || !source) return;
+
+        const clone = source.cloneNode(true);
+        clone.removeAttribute('id');
+        clone.querySelectorAll('[contenteditable]').forEach((el) => el.removeAttribute('contenteditable'));
+        clone.style.boxShadow = 'none';
+
+        const targetW = mount.clientWidth || 272;
+        const s = targetW / 500;
+        mount.style.height = Math.round(700 * s) + 'px';
+        mount.innerHTML = '';
+
+        const wrapper = document.createElement('div');
+        wrapper.style.width = '500px';
+        wrapper.style.height = '700px';
+        wrapper.style.transformOrigin = 'top left';
+        wrapper.style.transform = `scale(${s})`;
+        wrapper.appendChild(clone);
+        mount.appendChild(wrapper);
+      }
+
+      // =========================================================================
+      // 5. EXPORT HD PNG (5x7" @ 300 DPI) & PRINT / PDF
+      // =========================================================================
+
+      async function exportCardToPNG(cardId, filename) {
+        const source = document.getElementById(cardId);
+        if (!source || typeof html2canvas === 'undefined') return;
+
+        if (document.fonts && document.fonts.ready) {
+          await document.fonts.ready;
+        }
+
+        // Clone off-screen at unscaled 500x700 so scale:3 yields exact 1500x2100px (5x7" @ 300 DPI)
+        const stage = document.createElement('div');
+        stage.style.cssText = 'position:fixed;left:-9999px;top:0;width:500px;height:700px;z-index:-1;';
+        const clone = source.cloneNode(true);
+        clone.style.boxShadow = 'none';
+        clone.querySelectorAll('[contenteditable]').forEach((el) => el.removeAttribute('contenteditable'));
+        stage.appendChild(clone);
+        document.body.appendChild(stage);
+
+        try {
+          const canvas = await html2canvas(clone, {
+            scale: 3,
+            useCORS: true,
+            backgroundColor: state.paper,
+            width: 500,
+            height: 700,
+            logging: false
+          });
+          const link = document.createElement('a');
+          link.download = filename;
+          link.href = canvas.toDataURL('image/png', 1.0);
+          link.click();
+        } finally {
+          stage.remove();
+        }
+      }
+
+      async function handleExportPNG() {
+        const dict = I18N[state.uiLang] || I18N.en;
+        showToast(dict.toastExporting);
+
+        try {
+          if (state.view === 'suite') {
+            await exportCardToPNG('card-1', 'AtelierConvite-NYE-Invitation-5x7.png');
+            await exportCardToPNG('card-2', 'AtelierConvite-NYE-Companion-5x7.png');
+          } else if (state.view === 'companion' || (state.view === 'mobile' && state.mobileCard === '2')) {
+            await exportCardToPNG('card-2', 'AtelierConvite-NYE-Companion-5x7.png');
+          } else {
+            await exportCardToPNG('card-1', 'AtelierConvite-NYE-Invitation-5x7.png');
+          }
+          showToast(dict.toastExported);
+        } catch (err) {
+          showToast('Export error. Please try Print / PDF.');
+        }
+      }
+
+      function handlePrintPDF() {
+        const printStage = document.getElementById('print-stage');
+        const dynamicStyle = document.getElementById('dynamic-print-page');
+        printStage.innerHTML = '';
+
+        const isA4 = state.printMode === 'a4';
+        dynamicStyle.textContent = isA4
+          ? '@page { size: 210mm 297mm; margin: 0; }'
+          : '@page { size: 5in 7in; margin: 0; }';
+
+        const cardsToPrint = [];
+        if (state.view === 'suite') {
+          cardsToPrint.push('card-1', 'card-2');
+        } else if (state.view === 'companion' || (state.view === 'mobile' && state.mobileCard === '2')) {
+          cardsToPrint.push('card-2');
+        } else {
+          cardsToPrint.push('card-1');
+        }
+
+        cardsToPrint.forEach((id) => {
+          const clone = document.getElementById(id).cloneNode(true);
+          clone.removeAttribute('id');
+          clone.querySelectorAll('[contenteditable]').forEach((el) => el.removeAttribute('contenteditable'));
+
+          if (isA4) {
+            const page = document.createElement('div');
+            page.className = 'print-page-a4';
+            const crop = document.createElement('div');
+            crop.className = 'a4-crop-wrapper';
+            crop.innerHTML = `
+              <span class="crop-mark crop-tl"></span>
+              <span class="crop-mark crop-tr"></span>
+              <span class="crop-mark crop-bl"></span>
+              <span class="crop-mark crop-br"></span>
+            `;
+            crop.appendChild(clone);
+            page.appendChild(crop);
+            printStage.appendChild(page);
+          } else {
+            const page = document.createElement('div');
+            page.className = 'print-page-native';
+            page.appendChild(clone);
+            printStage.appendChild(page);
+          }
+        });
+
+        window.print();
+      }
+
+      // Safe Clipboard Copy (works inside iFrames too)
+      function copyCurrentLink() {
+        const encoded = encodeState(state);
+        const url = window.location.origin + window.location.pathname + '#data=' + encoded;
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+        } catch (e) {
+          if (navigator.clipboard) navigator.clipboard.writeText(url).catch(() => {});
+        }
+        ta.remove();
+        showToast((I18N[state.uiLang] || I18N.en).toastCopied);
+      }
+
+      // =========================================================================
+      // 6. EVENT LISTENERS & INITIALIZATION
+      // =========================================================================
+
+      function bindEvents() {
+        // View Tabs
+        document.querySelectorAll('.view-tab').forEach((tab) => {
+          tab.addEventListener('click', () => {
+            state.view = tab.dataset.view;
+            updateViewMode();
+            scheduleHashSave();
+          });
+        });
+
+        // Mobile Preview Card Switch
+        document.querySelectorAll('.mobile-card-switch').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.mobileCard = btn.dataset.mobileCard;
+            updateViewMode();
+          });
+        });
+
+        // UI Language Switcher
+        document.getElementById('lang-en').addEventListener('click', () => {
+          state.uiLang = 'en';
+          applyUILanguage();
+          scheduleHashSave();
+        });
+        document.getElementById('lang-pt').addEventListener('click', () => {
+          state.uiLang = 'pt';
+          applyUILanguage();
+          scheduleHashSave();
+        });
+
+        // One-Click Card Text Presets (EN / PT)
+        document.getElementById('btn-preset-en').addEventListener('click', () => {
+          const p = CARD_PRESETS.en;
+          const c2 = p[state.c2Mode];
+          Object.assign(state, {
+            invEyebrow: p.invEyebrow, invHeadline: p.invHeadline,
+            invDateNum: p.invDateNum, invDateMonth: p.invDateMonth,
+            invDayYear: p.invDayYear, invTime: p.invTime,
+            invHost: p.invHost, invVenue: p.invVenue, invRsvp: p.invRsvp,
+            c2Eyebrow: c2.c2Eyebrow, c2Headline: c2.c2Headline,
+            c2Body: c2.c2Body, c2Footer: c2.c2Footer
+          });
+          syncFieldsToDOM();
+          scheduleHashSave();
+          showToast((I18N[state.uiLang] || I18N.en).toastPresetEn);
+        });
+
+        document.getElementById('btn-preset-pt').addEventListener('click', () => {
+          const p = CARD_PRESETS.pt;
+          const c2 = p[state.c2Mode];
+          Object.assign(state, {
+            invEyebrow: p.invEyebrow, invHeadline: p.invHeadline,
+            invDateNum: p.invDateNum, invDateMonth: p.invDateMonth,
+            invDayYear: p.invDayYear, invTime: p.invTime,
+            invHost: p.invHost, invVenue: p.invVenue, invRsvp: p.invRsvp,
+            c2Eyebrow: c2.c2Eyebrow, c2Headline: c2.c2Headline,
+            c2Body: c2.c2Body, c2Footer: c2.c2Footer
+          });
+          syncFieldsToDOM();
+          scheduleHashSave();
+          showToast((I18N[state.uiLang] || I18N.en).toastPresetPt);
+        });
+
+        // Paper Tone Buttons
+        document.querySelectorAll('.paper-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.paper = btn.dataset.paper;
+            applyDesignStyles();
+            scheduleHashSave();
+          });
+        });
+
+        // Motif Layout Buttons
+        document.querySelectorAll('.motif-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.motif = btn.dataset.motif;
+            applyDesignStyles();
+            if (state.view === 'mobile') renderMobilePreview();
+            scheduleHashSave();
+          });
+        });
+
+        // Companion Card Mode (Thank You vs Details)
+        document.querySelectorAll('.c2-mode-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const newMode = btn.dataset.c2mode;
+            if (newMode === state.c2Mode) return;
+            state.c2Mode = newMode;
+            const preset = (CARD_PRESETS[state.uiLang] || CARD_PRESETS.en)[newMode];
+            state.c2Eyebrow = preset.c2Eyebrow;
+            state.c2Headline = preset.c2Headline;
+            state.c2Body = preset.c2Body;
+            state.c2Footer = preset.c2Footer;
+            applyDesignStyles();
+            applyUILanguage();
+            syncFieldsToDOM();
+            scheduleHashSave();
+          });
+        });
+
+        // Print Mode Selector
+        document.querySelectorAll('.print-mode-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.printMode = btn.dataset.print;
+            applyDesignStyles();
+            scheduleHashSave();
+          });
+        });
+
+        // Sliders & Checkbox
+        document.getElementById('range-shimmer').addEventListener('input', (e) => {
+          state.shimmer = Number(e.target.value);
+          applyDesignStyles();
+          scheduleHashSave();
+        });
+        document.getElementById('range-script').addEventListener('input', (e) => {
+          state.scriptScale = Number(e.target.value);
+          applyDesignStyles();
+          scheduleHashSave();
+        });
+        document.getElementById('range-body').addEventListener('input', (e) => {
+          state.bodyScale = Number(e.target.value);
+          applyDesignStyles();
+          scheduleHashSave();
+        });
+        document.getElementById('toggle-frame').addEventListener('change', (e) => {
+          state.frame = e.target.checked;
+          applyDesignStyles();
+          if (state.view === 'mobile') renderMobilePreview();
+          scheduleHashSave();
+        });
+
+        // Two-way Sync: Sidebar Inputs -> State -> Card
+        document.querySelectorAll('[data-field]').forEach((input) => {
+          input.addEventListener('input', (e) => {
+            const key = e.target.dataset.field;
+            state[key] = e.target.value;
+            syncFieldsToDOM(e.target);
+            scheduleHashSave();
+          });
+        });
+
+        // Two-way Sync: Direct Card Contenteditable -> State -> Sidebar
+        document.querySelectorAll('[data-bind]').forEach((el) => {
+          el.addEventListener('input', (e) => {
+            const key = e.target.dataset.bind;
+            state[key] = e.target.innerText;
+            syncFieldsToDOM(e.target);
+            scheduleHashSave();
+          });
+        });
+
+        // Actions
+        document.getElementById('btn-copy-link').addEventListener('click', copyCurrentLink);
+        document.getElementById('btn-copy-link-mobile').addEventListener('click', copyCurrentLink);
+        document.getElementById('btn-export-png').addEventListener('click', handleExportPNG);
+        document.getElementById('btn-print-pdf').addEventListener('click', handlePrintPDF);
+
+        // Inline Double-Click Reset Confirmation (no confirm() dialog)
+        const resetBtn = document.getElementById('btn-reset');
+        resetBtn.addEventListener('click', () => {
+          const dict = I18N[state.uiLang] || I18N.en;
+          if (!resetConfirmPending) {
+            resetConfirmPending = true;
+            resetBtn.textContent = dict.resetConfirm;
+            resetBtn.classList.add('border-red-400', 'text-red-700');
+            setTimeout(() => {
+              resetConfirmPending = false;
+              resetBtn.textContent = (I18N[state.uiLang] || I18N.en).resetBtn;
+              resetBtn.classList.remove('border-red-400', 'text-red-700');
+            }, 3000);
+            return;
+          }
+          resetConfirmPending = false;
+          state = getDefaultState(state.uiLang);
+          applyDesignStyles();
+          applyUILanguage();
+          syncFieldsToDOM();
+          updateViewMode();
+          scheduleHashSave();
+          resetBtn.textContent = dict.resetBtn;
+          resetBtn.classList.remove('border-red-400', 'text-red-700');
+          showToast(dict.toastReset);
+        });
+
+        // Mobile Drawer Toggle
+        const sidebar = document.getElementById('editor-sidebar');
+        const backdrop = document.getElementById('mobile-backdrop');
+        const openDrawer = () => {
+          sidebar.classList.remove('-translate-x-full');
+          backdrop.classList.remove('hidden');
+        };
+        const closeDrawer = () => {
+          sidebar.classList.add('-translate-x-full');
+          backdrop.classList.add('hidden');
+        };
+        document.getElementById('btn-mobile-drawer').addEventListener('click', openDrawer);
+        document.getElementById('btn-close-drawer').addEventListener('click', closeDrawer);
+        backdrop.addEventListener('click', closeDrawer);
+
+        // Responsive Resize
+        window.addEventListener('resize', () => {
+          scaleCardsToFit();
+          if (state.view === 'mobile') renderMobilePreview();
+        });
+      }
+
+      // Initialize Application
+      window.addEventListener('DOMContentLoaded', () => {
+        injectMotifs();
+        loadStateFromHash();
+        applyDesignStyles();
+        applyUILanguage();
+        syncFieldsToDOM();
+        updateViewMode();
+        bindEvents();
+      });
+    })();
+  </script>
+</body>
+</html>
