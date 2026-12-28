@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Convite — Chá de Bebé / Baby Shower de Luxo (Editável)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================
+       BOUTIQUE DESIGN TOKENS & 4 CURATED LUXURY PALETTES
+       ========================================================= */
+    :root {
+      --studio-bg: #EFECE6;
+      --paper: #FCF9F3;
+      --ink: #332E28;
+      --muted: #6E655A;
+      --gold-1: #B38728;
+      --gold-2: #E6C77A;
+      --gold-3: #C59B43;
+      --wash-1: rgba(151, 173, 149, 0.24);
+      --wash-2: rgba(214, 189, 134, 0.22);
+      --foliage: #8BA188;
+      --foliage-dark: #637961;
+      --petal-1: #F2DFD3;
+      --petal-2: #DFBFB0;
+      --balloon-1: #C8D6C5;
+      --balloon-2: #EFE4CE;
+      --accent-text: #7A6331;
+      --text-scale: 1;
+    }
+
+    body[data-palette="sage"] {
+      --paper: #FCF9F3;
+      --wash-1: rgba(145, 168, 142, 0.24);
+      --wash-2: rgba(217, 192, 136, 0.22);
+      --foliage: #89A086;
+      --foliage-dark: #5E755C;
+      --petal-1: #F4E3D7;
+      --petal-2: #E2C4B2;
+      --balloon-1: #C5D4C2;
+      --balloon-2: #EFE5D1;
+      --accent-text: #7A622E;
+      --gold-1: #B38728;
+      --gold-2: #E6C77A;
+      --gold-3: #C59B43;
+    }
+
+    body[data-palette="blush"] {
+      --paper: #FDF9F7;
+      --wash-1: rgba(226, 175, 173, 0.25);
+      --wash-2: rgba(235, 207, 184, 0.24);
+      --foliage: #9EAD9B;
+      --foliage-dark: #748472;
+      --petal-1: #F7D8DC;
+      --petal-2: #DDA5AE;
+      --balloon-1: #ECC5CB;
+      --balloon-2: #F7E8DF;
+      --accent-text: #94616A;
+      --gold-1: #B8866B;
+      --gold-2: #EAC6B2;
+      --gold-3: #CE9C82;
+    }
+
+    body[data-palette="sky"] {
+      --paper: #FBF9F5;
+      --wash-1: rgba(154, 184, 206, 0.25);
+      --wash-2: rgba(217, 200, 173, 0.22);
+      --foliage: #8BA3A0;
+      --foliage-dark: #5F7775;
+      --petal-1: #DCE8F0;
+      --petal-2: #B0C9DC;
+      --balloon-1: #B9CFE0;
+      --balloon-2: #EFE6D8;
+      --accent-text: #567085;
+      --gold-1: #B5924B;
+      --gold-2: #E8CF92;
+      --gold-3: #C8A55C;
+    }
+
+    body[data-palette="lavender"] {
+      --paper: #FCF9FB;
+      --wash-1: rgba(188, 170, 204, 0.24);
+      --wash-2: rgba(234, 214, 168, 0.22);
+      --foliage: #94A493;
+      --foliage-dark: #697968;
+      --petal-1: #E9DFF2;
+      --petal-2: #C8B4DC;
+      --balloon-1: #D4C5E2;
+      --balloon-2: #F5EBD4;
+      --accent-text: #6E5882;
+      --gold-1: #B38A3B;
+      --gold-2: #E6CA82;
+      --gold-3: #C79F4D;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+      background-color: var(--studio-bg);
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .font-script { font-family: 'Great Vibes', cursive; }
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-meta { font-family: 'Montserrat', sans-serif; }
+
+    /* =========================================================
+       NATIVE 100mm x 150mm CARD & RESPONSIVE VIEWPORT SCALER
+       ========================================================= */
+    .card-viewport {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      margin: 0 auto;
+    }
+
+    .card-scaler {
+      position: relative;
+      width: 100mm;
+      height: 150mm;
+      transform-origin: top left;
+      transition: transform 0.2s ease;
+    }
+
+    .invitation-card {
+      position: relative;
+      width: 100mm;
+      height: 150mm;
+      box-sizing: border-box;
+      overflow: hidden;
+      background-color: var(--paper);
+      border-radius: 6px;
+      box-shadow:
+        0 24px 54px -18px rgba(45, 38, 28, 0.28),
+        0 6px 16px -6px rgba(45, 38, 28, 0.12),
+        inset 0 0 0 1px rgba(197, 155, 67, 0.22);
+      transition: background-color 0.35s ease;
+    }
+
+    /* Organic watercolor corner blooms */
+    .watercolor-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 52% 36% at 10% 8%, var(--wash-1) 0%, transparent 72%),
+        radial-gradient(ellipse 48% 34% at 92% 10%, var(--wash-2) 0%, transparent 72%),
+        radial-gradient(ellipse 58% 34% at 14% 94%, var(--wash-2) 0%, transparent 72%),
+        radial-gradient(ellipse 56% 36% at 88% 92%, var(--wash-1) 0%, transparent 74%);
+    }
+
+    /* Gold foil shimmer text */
+    .gold-foil-text {
+      background: linear-gradient(135deg, var(--gold-1) 0%, var(--gold-2) 40%, var(--gold-3) 70%, var(--gold-1) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: var(--gold-1);
+    }
+
+    /* Proportional typography inside 100mm x 150mm with safe inner margins (8mm) */
+    .card-content {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      height: 100%;
+      padding: 21mm 8.5mm 31mm 8.5mm;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+    }
+
+    .t-kicker { font-size: calc(6.2pt * var(--text-scale)); letter-spacing: 0.18em; line-height: 1.35; }
+    .t-title  { font-size: calc(32pt * var(--text-scale)); line-height: 1.05; }
+    .t-sub    { font-size: calc(6.8pt * var(--text-scale)); letter-spacing: 0.28em; }
+    .t-intro  { font-size: calc(9.5pt * var(--text-scale)); }
+    .t-name   { font-size: calc(16.5pt * var(--text-scale)); letter-spacing: 0.04em; line-height: 1.15; }
+    .t-date   { font-size: calc(8.2pt * var(--text-scale)); letter-spacing: 0.08em; line-height: 1.35; }
+    .t-time   { font-size: calc(7.8pt * var(--text-scale)); letter-spacing: 0.14em; }
+    .t-venue  { font-size: calc(10.5pt * var(--text-scale)); line-height: 1.25; }
+    .t-rsvp   { font-size: calc(6.8pt * var(--text-scale)); letter-spacing: 0.06em; line-height: 1.35; }
+    .t-footer { font-size: calc(8.2pt * var(--text-scale)); line-height: 1.25; }
+
+    /* Editable inline cues */
+    .editable-slot {
+      cursor: text;
+      border-radius: 3px;
+      max-width: 100%;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      transition: background-color 0.15s ease, outline-color 0.15s ease;
+    }
+    .editable-slot:hover {
+      background-color: rgba(197, 155, 67, 0.10);
+    }
+    .editable-slot:focus {
+      outline: 1.2px dashed rgba(179, 135, 40, 0.85);
+      background-color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* Clean export state */
+    .exporting .editable-slot {
+      outline: none !important;
+      background: transparent !important;
+    }
+
+    /* Guest read-only mode */
+    body.guest-mode {
+      background: radial-gradient(circle at top, #F7F3EB 0%, #E7E1D6 100%);
+    }
+    body.guest-mode .editable-slot {
+      cursor: default;
+      pointer-events: none;
+    }
+
+    input[type="range"] {
+      accent-color: #8D6B24;
+    }
+
+    @keyframes softTwinkle {
+      0%, 100% { opacity: 0.85; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.92); }
+    }
+    .twinkle {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: softTwinkle 4.5s ease-in-out infinite;
+    }
+
+    /* Crop marks container (hidden on screen, shown only in A4 print mode) */
+    .a4-crop-marks {
+      display: none;
+    }
+
+    /* =========================================================
+       BASE PRINT RULES (Exact Color & Zero-Cutoff Safety)
+       ========================================================= */
+    @media print {
+      *, html, body, .invitation-card {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .editable-slot {
+        outline: none !important;
+        background: transparent !important;
+      }
+      main, #workspaceGrid, #previewStage, .card-viewport, .card-scaler {
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        max-width: none !important;
+        transform: none !important;
+        display: block !important;
+        position: static !important;
+        width: auto !important;
+        height: auto !important;
+      }
+    }
+  </style>
+  <!-- Dynamic Print Page Style (updated by JS for 10x15cm vs A4 w/ crop marks) -->
+  <style id="print-page-style"></style>
+</head>
+<body data-palette="sage" class="min-h-screen antialiased">
+
+  <!-- =========================================================
+       STUDIO TOP BAR
+       ========================================================= -->
+  <header id="studioHeader" class="no-print sticky top-0 z-30 border-b border-[#DED5C3] bg-[#FAF7F1]/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2.5 px-4 py-2.5 sm:px-6">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#C59B43]/60 bg-[#F4EEE1] font-editorial text-lg italic text-[#8D6B24] shadow-sm">A</span>
+        <div>
+          <p class="font-editorial text-base font-semibold leading-none tracking-wide text-[#2F2A24] sm:text-lg">Atelier Convite</p>
+          <p class="mt-0.5 text-[10px] font-medium tracking-wider text-[#7A7164]">BABY SHOWER • 100×150 MM (10×15 CM)</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <button id="btnToggleSidebar" type="button" class="rounded-full border border-[#D4C7AE] bg-white px-3 py-1.5 text-xs font-medium text-[#332E28] transition hover:bg-[#F3EDE0]">
+          Painel Editor
+        </button>
+        <button id="btnCopyEditLink" type="button" class="rounded-full border border-[#D4C7AE] bg-white px-3 py-1.5 text-xs font-medium text-[#332E28] transition hover:bg-[#F3EDE0]">
+          Copiar Link de Edição
+        </button>
+        <button id="btnCopyGuestLink" type="button" class="rounded-full border border-[#C59B43]/70 bg-[#FBF6EA] px-3 py-1.5 text-xs font-medium text-[#7A5D1E] transition hover:bg-[#F3E8CE]">
+          Link p/ Convidados
+        </button>
+        <button id="btnOpenEmbed" type="button" class="rounded-full border border-[#D4C7AE] bg-white px-3 py-1.5 text-xs font-medium text-[#332E28] transition hover:bg-[#F3EDE0]">
+          Etsy / Partilha
+        </button>
+        <button id="btnExportPng" type="button" class="rounded-full bg-[#8D6B24] px-3.5 py-1.5 text-xs font-medium text-white shadow-sm transition hover:bg-[#73551A]">
+          PNG HD
+        </button>
+        <button id="btnPrintPdf" type="button" class="rounded-full bg-[#2F2A24] px-3.5 py-1.5 text-xs font-medium text-white shadow-sm transition hover:bg-[#474038]">
+          Imprimir / PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       GUEST MODE BAR (#view=1)
+       ========================================================= -->
+  <div id="guestBar" class="no-print hidden border-b border-[#DED5C3]/70 bg-[#FAF7F1]/90 backdrop-blur">
+    <div class="mx-auto flex max-w-2xl flex-wrap items-center justify-between gap-2 px-4 py-2.5">
+      <div class="flex items-center gap-2">
+        <span class="font-editorial text-base italic text-[#8D6B24]">Atelier Convite</span>
+        <span class="text-xs text-[#8A8072]">• Convite Digital</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="btnGuestPng" type="button" class="rounded-full bg-[#8D6B24] px-3.5 py-1.5 text-xs font-medium text-white shadow-sm hover:bg-[#73551A]">
+          Guardar PNG
+        </button>
+        <button id="btnGuestPrint" type="button" class="rounded-full border border-[#D4C7AE] bg-white px-3.5 py-1.5 text-xs font-medium text-[#332E28] hover:bg-[#F3EDE0]">
+          Imprimir
+        </button>
+        <button id="btnGuestOpenEditor" type="button" class="rounded-full border border-[#DFD5C3] bg-transparent px-3 py-1.5 text-[11px] text-[#6E655A] hover:bg-white">
+          Abrir Editor
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MAIN WORKSPACE
+       ========================================================= -->
+  <main class="mx-auto max-w-7xl px-3 py-6 sm:px-6 sm:py-8">
+    <div id="workspaceGrid" class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
+
+      <!-- INVITATION PREVIEW STAGE -->
+      <section id="previewStage" class="flex flex-col items-center lg:col-span-7">
+        <div id="cardViewport" class="card-viewport">
+          <div id="cardScaler" class="card-scaler">
+
+            <!-- A4 Crop Marks (visible ONLY when printing in A4 mode) -->
+            <svg class="a4-crop-marks" viewBox="0 0 116 166" width="116mm" height="166mm" aria-hidden="true">
+              <!-- Top-Left -->
+              <line x1="0" y1="8" x2="5" y2="8" stroke="#999999" stroke-width="0.25" />
+              <line x1="8" y1="0" x2="8" y2="5" stroke="#999999" stroke-width="0.25" />
+              <!-- Top-Right -->
+              <line x1="111" y1="8" x2="116" y2="8" stroke="#999999" stroke-width="0.25" />
+              <line x1="108" y1="0" x2="108" y2="5" stroke="#999999" stroke-width="0.25" />
+              <!-- Bottom-Left -->
+              <line x1="0" y1="158" x2="5" y2="158" stroke="#999999" stroke-width="0.25" />
+              <line x1="8" y1="161" x2="8" y2="166" stroke="#999999" stroke-width="0.25" />
+              <!-- Bottom-Right -->
+              <line x1="111" y1="158" x2="116" y2="158" stroke="#999999" stroke-width="0.25" />
+              <line x1="108" y1="161" x2="108" y2="166" stroke="#999999" stroke-width="0.25" />
+            </svg>
+
+            <!-- NATIVE 100mm x 150mm INVITATION CARD -->
+            <div id="invitationCard" class="invitation-card">
+              <!-- 1. Watercolor Wash Layer -->
+              <div class="watercolor-layer"></div>
+
+              <!-- 2. Cotton Paper Grain Texture -->
+              <svg class="pointer-events-none absolute inset-0 h-full w-full opacity-[0.20] mix-blend-multiply" aria-hidden="true">
+                <filter id="cottonPaperGrain">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="4" stitchTiles="stitch" />
+                  <feColorMatrix type="saturate" values="0" />
+                </filter>
+                <rect width="100%" height="100%" filter="url(#cottonPaperGrain)" />
+              </svg>
+
+              <!-- 3. Gold Shimmer / Sparkles Layer -->
+              <svg id="sparkleLayer" class="pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-300" viewBox="0 0 400 600" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="goldFoilGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#B38728" />
+                    <stop offset="35%" stop-color="#F3DC9B" />
+                    <stop offset="65%" stop-color="#C59B43" />
+                    <stop offset="100%" stop-color="#9A721E" />
+                  </linearGradient>
+                </defs>
+                <path class="twinkle" d="M62 106 L64 112 L70 114 L64 116 L62 122 L60 116 L54 114 L60 112 Z" fill="url(#goldFoilGrad)" />
+                <path class="twinkle" style="animation-delay:1.1s" d="M338 118 L340 123 L345 125 L340 127 L338 132 L336 127 L331 125 L336 123 Z" fill="url(#goldFoilGrad)" />
+                <path class="twinkle" style="animation-delay:2.0s" d="M74 422 L75.5 426.5 L80 428 L75.5 429.5 L74 434 L72.5 429.5 L68 428 L72.5 426.5 Z" fill="url(#goldFoilGrad)" />
+                <path class="twinkle" style="animation-delay:0.6s" d="M326 408 L328 413 L333 415 L328 417 L326 422 L324 417 L319 415 L324 413 Z" fill="url(#goldFoilGrad)" />
+                <circle cx="96" cy="92" r="1.4" fill="url(#goldFoilGrad)" opacity="0.7" />
+                <circle cx="304" cy="98" r="1.6" fill="url(#goldFoilGrad)" opacity="0.65" />
+                <circle cx="52" cy="210" r="1.3" fill="url(#goldFoilGrad)" opacity="0.55" />
+                <circle cx="350" cy="238" r="1.4" fill="url(#goldFoilGrad)" opacity="0.55" />
+                <circle cx="110" cy="452" r="1.4" fill="url(#goldFoilGrad)" opacity="0.7" />
+                <circle cx="296" cy="448" r="1.3" fill="url(#goldFoilGrad)" opacity="0.7" />
+              </svg>
+
+              <!-- 4. THREE ORNATE GOLD FRAMES -->
+              <!-- Frame A: Arco Real -->
+              <svg id="frame-arch" class="frame-svg pointer-events-none absolute inset-0 h-full w-full" viewBox="0 0 400 600" fill="none" aria-hidden="true">
+                <path d="M18 582 L18 196 C18 82 100 18 200 18 C300 18 382 82 382 196 L382 582 Z" stroke="url(#goldFoilGrad)" stroke-width="1.3" opacity="0.9" />
+                <path d="M25 575 L25 198 C25 90 104 26 200 26 C296 26 375 90 375 198 L375 575 Z" stroke="url(#goldFoilGrad)" stroke-width="0.7" opacity="0.65" />
+                <polygon points="200,12 204.5,18 200,24 195.5,18" fill="url(#goldFoilGrad)" />
+                <polygon points="18,582 24,576 30,582 24,588" fill="url(#goldFoilGrad)" opacity="0.75" />
+                <polygon points="382,582 376,576 370,582 376,588" fill="url(#goldFoilGrad)" opacity="0.75" />
+              </svg>
+
+              <!-- Frame B: Clássica -->
+              <svg id="frame-classic" class="frame-svg pointer-events-none absolute inset-0 hidden h-full w-full" viewBox="0 0 400 600" fill="none" aria-hidden="true">
+                <rect x="16" y="16" width="368" height="568" stroke="url(#goldFoilGrad)" stroke-width="1.25" opacity="0.88" />
+                <path d="M36 23 L364 23 A13 13 0 0 0 377 36 L377 564 A13 13 0 0 0 364 577 L36 577 A13 13 0 0 0 23 564 L23 36 A13 13 0 0 0 36 23 Z" stroke="url(#goldFoilGrad)" stroke-width="0.85" opacity="0.75" />
+                <circle cx="28" cy="28" r="2.2" fill="url(#goldFoilGrad)" />
+                <circle cx="372" cy="28" r="2.2" fill="url(#goldFoilGrad)" />
+                <circle cx="28" cy="572" r="2.2" fill="url(#goldFoilGrad)" />
+                <circle cx="372" cy="572" r="2.2" fill="url(#goldFoilGrad)" />
+              </svg>
+
+              <!-- Frame C: Orgânica -->
+              <svg id="frame-organic" class="frame-svg pointer-events-none absolute inset-0 hidden h-full w-full" viewBox="0 0 400 600" fill="none" aria-hidden="true">
+                <rect x="20" y="20" width="360" height="560" rx="34" stroke="url(#goldFoilGrad)" stroke-width="1.1" opacity="0.8" />
+                <rect x="26" y="26" width="348" height="548" rx="30" stroke="url(#goldFoilGrad)" stroke-width="0.6" stroke-dasharray="3 3" opacity="0.55" />
+              </svg>
+
+              <!-- 5. TOP BOTANICAL WREATH & GOLDEN CRESCENT MOON -->
+              <svg class="pointer-events-none absolute inset-x-0 top-0 h-[33mm] w-full" viewBox="0 0 400 132" fill="none" aria-hidden="true">
+                <!-- Thread & Crescent Moon -->
+                <line x1="200" y1="18" x2="200" y2="44" stroke="url(#goldFoilGrad)" stroke-width="0.85" opacity="0.85" />
+                <path d="M204 43 C195 43 189 51 189 59 C189 68 197 75 206 75 C200 72 197 66 197 59 C197 52 200 46 204 43 Z" fill="url(#goldFoilGrad)" />
+                <path d="M208 55 L209.5 58.5 L213 60 L209.5 61.5 L208 65 L206.5 61.5 L203 60 L206.5 58.5 Z" fill="url(#goldFoilGrad)" />
+
+                <!-- Left Eucalyptus & Peony -->
+                <path d="M16 96 C42 54 94 28 164 30" stroke="var(--foliage-dark)" stroke-width="1.2" opacity="0.72" />
+                <ellipse cx="44" cy="66" rx="11" ry="5.5" transform="rotate(-48 44 66)" fill="var(--foliage)" opacity="0.78" />
+                <ellipse cx="66" cy="49" rx="12" ry="6" transform="rotate(-32 66 49)" fill="var(--foliage)" opacity="0.86" />
+                <ellipse cx="94" cy="37" rx="11" ry="5.5" transform="rotate(-18 94 37)" fill="var(--foliage-dark)" opacity="0.65" />
+                <ellipse cx="122" cy="32" rx="10" ry="5" transform="rotate(-8 122 32)" fill="var(--foliage)" opacity="0.8" />
+                <ellipse cx="148" cy="30" rx="8.5" ry="4.2" transform="rotate(4 148 30)" fill="var(--foliage)" opacity="0.72" />
+                <g transform="translate(74 54)">
+                  <circle cx="-6" cy="-3.5" r="9.2" fill="var(--petal-1)" opacity="0.92" />
+                  <circle cx="6" cy="-4" r="8.5" fill="var(--petal-2)" opacity="0.84" />
+                  <circle cx="0" cy="5" r="9.2" fill="var(--petal-1)" opacity="0.92" />
+                  <circle cx="0" cy="0" r="6.2" fill="var(--petal-2)" opacity="0.78" />
+                  <circle cx="0" cy="0" r="2.5" fill="url(#goldFoilGrad)" />
+                </g>
+                <circle cx="108" cy="44" r="2" fill="url(#goldFoilGrad)" />
+                <circle cx="115" cy="48" r="1.5" fill="url(#goldFoilGrad)" />
+
+                <!-- Right Eucalyptus & Peony (Mirrored) -->
+                <path d="M384 96 C358 54 306 28 236 30" stroke="var(--foliage-dark)" stroke-width="1.2" opacity="0.72" />
+                <ellipse cx="356" cy="66" rx="11" ry="5.5" transform="rotate(48 356 66)" fill="var(--foliage)" opacity="0.78" />
+                <ellipse cx="334" cy="49" rx="12" ry="6" transform="rotate(32 334 49)" fill="var(--foliage)" opacity="0.86" />
+                <ellipse cx="306" cy="37" rx="11" ry="5.5" transform="rotate(18 306 37)" fill="var(--foliage-dark)" opacity="0.65" />
+                <ellipse cx="278" cy="32" rx="10" ry="5" transform="rotate(8 278 32)" fill="var(--foliage)" opacity="0.8" />
+                <ellipse cx="252" cy="30" rx="8.5" ry="4.2" transform="rotate(-4 252 30)" fill="var(--foliage)" opacity="0.72" />
+                <g transform="translate(326 54)">
+                  <circle cx="6" cy="-3.5" r="9.2" fill="var(--petal-1)" opacity="0.92" />
+                  <circle cx="-6" cy="-4" r="8.5" fill="var(--petal-2)" opacity="0.84" />
+                  <circle cx="0" cy="5" r="9.2" fill="var(--petal-1)" opacity="0.92" />
+                  <circle cx="0" cy="0" r="6.2" fill="var(--petal-2)" opacity="0.78" />
+                  <circle cx="0" cy="0" r="2.5" fill="url(#goldFoilGrad)" />
+                </g>
+                <circle cx="292" cy="44" r="2" fill="url(#goldFoilGrad)" />
+                <circle cx="285" cy="48" r="1.5" fill="url(#goldFoilGrad)" />
+              </svg>
+
+              <!-- 6. EDITORIAL TYPOGRAPHY CONTENT (Safe 8.5mm Side Margins) -->
+              <div class="card-content">
+                <!-- Header & Honoree -->
+                <div class="flex w-full flex-col items-center">
+                  <p id="pKicker" contenteditable="true" spellcheck="false" class="editable-slot t-kicker px-1 font-meta font-medium uppercase text-[#7A7164]">
+                    VEM AÍ UM PEQUENO MILAGRE • A LITTLE MIRACLE IS ON THE WAY
+                  </p>
+
+                  <h1 id="pTitle" contenteditable="true" spellcheck="false" class="editable-slot gold-foil-text t-title mt-1 px-2 font-script">
+                    Chá de Bebé
+                  </h1>
+
+                  <p id="pSubtitle" contenteditable="true" spellcheck="false" class="editable-slot t-sub -mt-0.5 px-1 font-meta font-semibold uppercase" style="color: var(--accent-text);">
+                    BABY SHOWER
+                  </p>
+
+                  <!-- Gold Star Divider -->
+                  <div class="my-1.5 flex w-28 items-center justify-center gap-1.5 opacity-80">
+                    <span class="h-[0.7px] flex-1 bg-gradient-to-r from-transparent to-[#C59B43]"></span>
+                    <svg class="h-2.5 w-2.5" viewBox="0 0 16 16" fill="none"><path d="M8 1 L9.5 6.5 L15 8 L9.5 9.5 L8 15 L6.5 9.5 L1 8 L6.5 6.5 Z" fill="#C59B43" /></svg>
+                    <span class="h-[0.7px] flex-1 bg-gradient-to-l from-transparent to-[#C59B43]"></span>
+                  </div>
+
+                  <p id="pHonoreeIntro" contenteditable="true" spellcheck="false" class="editable-slot t-intro px-1 font-editorial italic text-[#6E655A]">
+                    Em honra de / In honor of
+                  </p>
+
+                  <p id="pHonoreeName" contenteditable="true" spellcheck="false" class="editable-slot t-name mt-0.5 px-1 font-editorial font-semibold text-[#2F2A24]">
+                    Sofia &amp; Bebé Tomás
+                  </p>
+                </div>
+
+                <!-- Date & Time Framed Centerpiece -->
+                <div class="my-1 flex w-full flex-col items-center border-y border-[#C59B43]/40 py-2">
+                  <p id="pDate" contenteditable="true" spellcheck="false" class="editable-slot t-date px-1 font-meta font-semibold uppercase text-[#4B443B]">
+                    Sábado, 18 de Outubro de 2026 • Saturday, Oct 18
+                  </p>
+                  <p id="pTime" contenteditable="true" spellcheck="false" class="editable-slot t-time mt-0.5 px-1 font-meta font-medium uppercase" style="color: var(--accent-text);">
+                    15h30 • 3:30 PM
+                  </p>
+                </div>
+
+                <!-- Venue, RSVP & Footer Note -->
+                <div class="flex w-full flex-col items-center space-y-1">
+                  <p id="pVenue" contenteditable="true" spellcheck="false" class="editable-slot t-venue px-1 font-editorial font-semibold text-[#2F2A24]">
+                    Quinta das Flores, Sintra • Sala Jardim
+                  </p>
+
+                  <p id="pRsvp" contenteditable="true" spellcheck="false" class="editable-slot t-rsvp px-1 font-meta font-medium text-[#5B5349]">
+                    Confirmar até 10 Out • RSVP by Oct 10 | +351 912 345 678
+                  </p>
+
+                  <p id="pFooterNote" contenteditable="true" spellcheck="false" class="editable-slot t-footer pt-0.5 px-1 font-editorial italic text-[#7A6A53]">
+                    A tua presença é o nosso maior presente • Your presence is our greatest gift
+                  </p>
+                </div>
+              </div>
+
+              <!-- 7. BOTTOM STORYBOOK SCENE (Teddy Bear in Hot-Air Balloon + Clouds + Wildflowers) -->
+              <svg class="pointer-events-none absolute inset-x-0 bottom-0 h-[34mm] w-full" viewBox="0 0 400 136" fill="none" aria-label="Ursinho em balão de ar quente entre nuvens">
+                <!-- Fluffy Clouds -->
+                <g opacity="0.92">
+                  <ellipse cx="94" cy="108" rx="40" ry="14" fill="#FFFFFF" opacity="0.88" />
+                  <circle cx="80" cy="100" r="15" fill="#FFFFFF" opacity="0.92" />
+                  <circle cx="102" cy="98" r="17" fill="#FFFFFF" opacity="0.92" />
+                  <ellipse cx="306" cy="110" rx="42" ry="14" fill="#FFFFFF" opacity="0.88" />
+                  <circle cx="292" cy="102" r="15" fill="#FFFFFF" opacity="0.92" />
+                  <circle cx="316" cy="100" r="16" fill="#FFFFFF" opacity="0.92" />
+                  <ellipse cx="200" cy="120" rx="56" ry="15" fill="#FFFFFF" opacity="0.92" />
+                </g>
+
+                <!-- Floating Mini Balloons -->
+                <g opacity="0.85">
+                  <path d="M124 66 Q128 84 132 98" stroke="#C59B43" stroke-width="0.75" />
+                  <ellipse cx="123" cy="56" rx="8.5" ry="10.5" fill="var(--petal-2)" />
+                  <path d="M278 68 Q274 86 270 98" stroke="#C59B43" stroke-width="0.75" />
+                  <ellipse cx="279" cy="58" rx="8" ry="10" fill="var(--balloon-1)" />
+                </g>
+
+                <!-- Striped Hot-Air Balloon & Teddy Bear in Woven Basket -->
+                <g transform="translate(200, 8)">
+                  <path d="M0 0 C-25 0 -35 18 -32 37 C-29 52 -17 63 -11 69 L11 69 C17 63 29 52 32 37 C35 18 25 0 0 0 Z" fill="var(--balloon-2)" stroke="#C59B43" stroke-width="0.85" />
+                  <path d="M0 0 C-12 0 -16 18 -14 37 C-12 52 -7 63 -5 69 L5 69 C7 63 12 52 14 37 C16 18 12 0 0 0 Z" fill="var(--balloon-1)" opacity="0.92" />
+                  <path d="M-30 38 Q-22.5 44 -15 38 Q-7.5 44 0 38 Q7.5 44 15 38 Q22.5 44 30 38" stroke="url(#goldFoilGrad)" stroke-width="1.15" fill="none" />
+                  <circle cx="0" cy="20" r="1.7" fill="url(#goldFoilGrad)" />
+                  <circle cx="-18" cy="26" r="1.3" fill="url(#goldFoilGrad)" />
+                  <circle cx="18" cy="26" r="1.3" fill="url(#goldFoilGrad)" />
+
+                  <!-- Basket Ropes -->
+                  <line x1="-10" y1="69" x2="-12.5" y2="88" stroke="#B69468" stroke-width="0.95" />
+                  <line x1="10" y1="69" x2="12.5" y2="88" stroke="#B69468" stroke-width="0.95" />
+
+                  <!-- Teddy Bear -->
+                  <circle cx="-7.5" cy="71" r="4" fill="#B98E64" />
+                  <circle cx="7.5" cy="71" r="4" fill="#B98E64" />
+                  <circle cx="-7.5" cy="71" r="2" fill="#DFC3A5" />
+                  <circle cx="7.5" cy="71" r="2" fill="#DFC3A5" />
+                  <circle cx="0" cy="78" r="10" fill="#C79F76" />
+                  <ellipse cx="0" cy="80.5" rx="4.5" ry="3.5" fill="#EAD5BE" />
+                  <circle cx="-3.3" cy="76.5" r="1" fill="#3B3026" />
+                  <circle cx="3.3" cy="76.5" r="1" fill="#3B3026" />
+                  <ellipse cx="0" cy="79.2" rx="1.7" ry="1.1" fill="#4D3A2A" />
+                  <polygon points="0,87 -4.2,84.5 -4.2,89.5" fill="var(--petal-2)" />
+                  <polygon points="0,87 4.2,84.5 4.2,89.5" fill="var(--petal-2)" />
+                  <circle cx="0" cy="87" r="1.2" fill="url(#goldFoilGrad)" />
+
+                  <!-- Woven Basket -->
+                  <rect x="-15" y="88" width="30" height="20" rx="4" fill="#D9BC94" stroke="#A68458" stroke-width="0.95" />
+                  <line x1="-14" y1="94.5" x2="14" y2="94.5" stroke="#A68458" stroke-width="0.7" opacity="0.65" />
+                  <line x1="-14" y1="101" x2="14" y2="101" stroke="#A68458" stroke-width="0.7" opacity="0.65" />
+                  <line x1="-5" y1="89" x2="-5" y2="107" stroke="#A68458" stroke-width="0.7" opacity="0.65" />
+                  <line x1="5" y1="89" x2="5" y2="107" stroke="#A68458" stroke-width="0.7" opacity="0.65" />
+                </g>
+
+                <!-- Bottom Wildflowers -->
+                <g>
+                  <path d="M16 126 Q52 98 106 116" stroke="var(--foliage-dark)" stroke-width="1.2" opacity="0.7" />
+                  <ellipse cx="36" cy="112" rx="9" ry="4.2" transform="rotate(-30 36 112)" fill="var(--foliage)" opacity="0.75" />
+                  <ellipse cx="60" cy="107" rx="8.5" ry="4" transform="rotate(-14 60 107)" fill="var(--foliage)" opacity="0.7" />
+                  <circle cx="48" cy="116" r="5.5" fill="var(--petal-1)" />
+                  <circle cx="48" cy="116" r="1.8" fill="url(#goldFoilGrad)" />
+
+                  <path d="M384 126 Q348 98 294 116" stroke="var(--foliage-dark)" stroke-width="1.2" opacity="0.7" />
+                  <ellipse cx="364" cy="112" rx="9" ry="4.2" transform="rotate(30 364 112)" fill="var(--foliage)" opacity="0.75" />
+                  <ellipse cx="340" cy="107" rx="8.5" ry="4" transform="rotate(14 340 107)" fill="var(--foliage)" opacity="0.7" />
+                  <circle cx="352" cy="116" r="5.5" fill="var(--petal-1)" />
+                  <circle cx="352" cy="116" r="1.8" fill="url(#goldFoilGrad)" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <p class="no-print mt-3 text-center text-[11px] text-[#7A7164]">
+          Formato nativo exato: <strong>100 × 150 mm (10 × 15 cm)</strong>. Clique em qualquer texto para editar diretamente.
+        </p>
+      </section>
+
+      <!-- =========================================================
+           BOUTIQUE STUDIO SIDEBAR EDITOR
+           ========================================================= -->
+      <aside id="editorSidebar" class="no-print space-y-5 lg:col-span-5">
+        <div class="rounded-2xl border border-[#DFD5C3] bg-[#FAF7F1] p-5 shadow-sm">
+
+          <!-- 1. Paletas de Cores -->
+          <div class="mb-4">
+            <span class="mb-2 block text-xs font-semibold uppercase tracking-wider text-[#5B5349]">Paleta de Cores</span>
+            <div class="grid grid-cols-2 gap-2">
+              <button data-palette="sage" type="button" class="palette-btn flex items-center gap-2 rounded-xl border border-[#C59B43] bg-white px-3 py-2 text-left text-xs font-medium text-[#2F2A24] shadow-sm">
+                <span class="h-4 w-4 shrink-0 rounded-full bg-gradient-to-br from-[#89A086] to-[#C59B43]"></span>
+                <span>Botânico &amp; Ouro</span>
+              </button>
+              <button data-palette="blush" type="button" class="palette-btn flex items-center gap-2 rounded-xl border border-[#DFD5C3] bg-white px-3 py-2 text-left text-xs font-medium text-[#5B5349] hover:border-[#C59B43]/60">
+                <span class="h-4 w-4 shrink-0 rounded-full bg-gradient-to-br from-[#DDA5AE] to-[#EAC6B2]"></span>
+                <span>Nuvem Rosa</span>
+              </button>
+              <button data-palette="sky" type="button" class="palette-btn flex items-center gap-2 rounded-xl border border-[#DFD5C3] bg-white px-3 py-2 text-left text-xs font-medium text-[#5B5349] hover:border-[#C59B43]/60">
+                <span class="h-4 w-4 shrink-0 rounded-full bg-gradient-to-br from-[#9AB8CE] to-[#D9C8AD]"></span>
+                <span>Céu Azul &amp; Areia</span>
+              </button>
+              <button data-palette="lavender" type="button" class="palette-btn flex items-center gap-2 rounded-xl border border-[#DFD5C3] bg-white px-3 py-2 text-left text-xs font-medium text-[#5B5349] hover:border-[#C59B43]/60">
+                <span class="h-4 w-4 shrink-0 rounded-full bg-gradient-to-br from-[#C8B4DC] to-[#E6CA82]"></span>
+                <span>Lavanda &amp; Mel</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Moldura, Brilho & Escala de Texto -->
+          <div class="mb-4 space-y-3 border-b border-[#E7DEC9] pb-4">
+            <div>
+              <span class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-[#5B5349]">Moldura Dourada</span>
+              <div class="grid grid-cols-3 gap-1.5">
+                <button data-frame="arch" type="button" class="frame-btn rounded-xl border border-[#C59B43] bg-[#FBF6EA] py-1.5 text-[11px] font-medium text-[#7A5D1E]">Arco Real</button>
+                <button data-frame="classic" type="button" class="frame-btn rounded-xl border border-[#DFD5C3] bg-white py-1.5 text-[11px] font-medium text-[#5B5349]">Clássica</button>
+                <button data-frame="organic" type="button" class="frame-btn rounded-xl border border-[#DFD5C3] bg-white py-1.5 text-[11px] font-medium text-[#5B5349]">Orgânica</button>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-3">
+              <label class="flex cursor-pointer items-center gap-2 text-xs text-[#5B5349]">
+                <input id="chkSparkles" type="checkbox" checked class="h-4 w-4 rounded accent-[#8D6B24]" />
+                <span>Brilho Dourado</span>
+              </label>
+              <div class="flex flex-1 items-center gap-2 pl-2">
+                <label for="rngTextScale" class="whitespace-nowrap text-[11px] text-[#6E655A]">Texto: <strong id="lblTextScale">100%</strong></label>
+                <input id="rngTextScale" type="range" min="85" max="115" value="100" class="w-full" />
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Modo de Impressão (ZERO CORTE) -->
+          <div class="mb-4 rounded-xl border border-[#DFD5C3] bg-white p-3.5">
+            <span class="mb-2 block text-xs font-semibold uppercase tracking-wider text-[#5B5349]">Modo de Impressão / PDF</span>
+            <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
+              <button data-printmode="10x15" type="button" class="printmode-btn rounded-lg border border-[#C59B43] bg-[#FBF6EA] px-2.5 py-2 text-left text-[11px] font-medium text-[#7A5D1E]">
+                <span class="block font-semibold">10×15 cm (PDF / Gráfica)</span>
+                <span class="block text-[10px] opacity-80">Página exata 100×150 mm</span>
+              </button>
+              <button data-printmode="a4" type="button" class="printmode-btn rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-2 text-left text-[11px] font-medium text-[#5B5349]">
+                <span class="block font-semibold">Folha A4 (Em casa)</span>
+                <span class="block text-[10px] opacity-80">Centrado c/ marcas de corte</span>
+              </button>
+            </div>
+            <div class="mt-2.5 flex gap-2">
+              <button id="btnSidebarPrint" type="button" class="flex-1 rounded-full bg-[#2F2A24] py-2 text-xs font-medium text-white shadow-sm hover:bg-[#474038]">
+                Imprimir / Guardar PDF
+              </button>
+              <button id="btnSidebarPng" type="button" class="flex-1 rounded-full bg-[#8D6B24] py-2 text-xs font-medium text-white shadow-sm hover:bg-[#73551A]">
+                Transferir PNG HD
+              </button>
+            </div>
+            <p class="mt-2 text-[10px] leading-snug text-[#7A7164]">
+              <strong>Dica:</strong> Na janela de impressão, ative <em>"Gráficos de segundo plano"</em> e defina Escala para <em>"100%"</em> ou <em>"Ajustar à página"</em>.
+            </p>
+          </div>
+
+          <!-- 4. Campos de Texto -->
+          <div class="space-y-2.5">
+            <span class="block text-xs font-semibold uppercase tracking-wider text-[#5B5349]">Textos do Convite (PT / EN)</span>
+
+            <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
+              <div class="sm:col-span-2">
+                <label for="inKicker" class="mb-0.5 block text-[11px] text-[#6E655A]">Frase de Entrada</label>
+                <input id="inKicker" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+              <div>
+                <label for="inTitle" class="mb-0.5 block text-[11px] text-[#6E655A]">Título Principal</label>
+                <input id="inTitle" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+              <div>
+                <label for="inSubtitle" class="mb-0.5 block text-[11px] text-[#6E655A]">Subtítulo</label>
+                <input id="inSubtitle" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+              <div>
+                <label for="inHonoreeIntro" class="mb-0.5 block text-[11px] text-[#6E655A]">Em honra de</label>
+                <input id="inHonoreeIntro" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+              <div>
+                <label for="inHonoreeName" class="mb-0.5 block text-[11px] text-[#6E655A]">Nome(s) / Bebé</label>
+                <input id="inHonoreeName" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+              <div class="sm:col-span-2">
+                <label for="inDate" class="mb-0.5 block text-[11px] text-[#6E655A]">Data</label>
+                <input id="inDate" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+              <div>
+                <label for="inTime" class="mb-0.5 block text-[11px] text-[#6E655A]">Hora</label>
+                <input id="inTime" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+              <div>
+                <label for="inVenue" class="mb-0.5 block text-[11px] text-[#6E655A]">Local / Morada</label>
+                <input id="inVenue" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+              <div class="sm:col-span-2">
+                <label for="inRsvp" class="mb-0.5 block text-[11px] text-[#6E655A]">RSVP &amp; Contacto</label>
+                <input id="inRsvp" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+              <div class="sm:col-span-2">
+                <label for="inFooterNote" class="mb-0.5 block text-[11px] text-[#6E655A]">Nota de Rodapé</label>
+                <input id="inFooterNote" type="text" class="w-full rounded-lg border border-[#DFD5C3] bg-white px-2.5 py-1.5 text-xs outline-none focus:border-[#8D6B24]" />
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between border-t border-[#E7DEC9] pt-3">
+              <button id="btnReset" type="button" class="rounded-full border border-[#D4C7AE] bg-white px-4 py-1.5 text-xs font-medium text-[#5B5349] transition hover:bg-[#F3EDE0]">
+                Restaurar Modelo
+              </button>
+              <span class="text-[10px] text-[#8A8072]">Guardado automaticamente no URL</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Etsy / Embed Share Modal -->
+  <div id="embedModal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-black/45 p-4">
+    <div class="w-full max-w-lg rounded-2xl border border-[#DFD5C3] bg-[#FAF7F1] p-6 shadow-xl">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <h3 class="font-editorial text-2xl font-semibold text-[#2F2A24]">Partilha &amp; Link para Etsy</h3>
+          <p class="text-xs text-[#6E655A]">Coloque o link no PDF de entrega da Etsy ou incorpore no seu site.</p>
+        </div>
+        <button id="btnCloseEmbed" type="button" class="rounded-lg px-2 py-1 text-sm text-[#6E655A] hover:bg-[#EFE9DC]">✕</button>
+      </div>
+      <div class="mt-4 space-y-3">
+        <div>
+          <label class="mb-1 block text-xs font-medium text-[#5B5349]">Link de Edição (com personalizações guardadas)</label>
+          <input id="modalEditUrl" type="text" readonly class="w-full rounded-xl border border-[#DFD5C3] bg-white px-3 py-2 font-mono text-[11px] text-[#2F2A24]" />
+        </div>
+        <div>
+          <label class="mb-1 block text-xs font-medium text-[#5B5349]">Link Só de Leitura para Convidados (#view=1)</label>
+          <input id="modalGuestUrl" type="text" readonly class="w-full rounded-xl border border-[#DFD5C3] bg-white px-3 py-2 font-mono text-[11px] text-[#2F2A24]" />
+        </div>
+      </div>
+      <div class="mt-5 flex justify-end gap-2">
+        <button id="btnModalCopyGuest" type="button" class="rounded-full bg-[#8D6B24] px-4 py-2 text-xs font-medium text-white hover:bg-[#73551A]">
+          Copiar Link Convidados
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="no-print pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 translate-y-4 rounded-full bg-[#2F2A24] px-5 py-2.5 text-xs font-medium text-white opacity-0 shadow-lg transition-all duration-300"></div>
+
+  <script>
+    (function () {
+      const DEFAULTS = {
+        palette: 'sage',
+        frame: 'arch',
+        sparkles: true,
+        textScale: 100,
+        printMode: '10x15',
+        kicker: 'VEM AÍ UM PEQUENO MILAGRE • A LITTLE MIRACLE IS ON THE WAY',
+        title: 'Chá de Bebé',
+        subtitle: 'BABY SHOWER',
+        honoreeIntro: 'Em honra de / In honor of',
+        honoreeName: 'Sofia & Bebé Tomás',
+        date: 'Sábado, 18 de Outubro de 2026 • Saturday, Oct 18',
+        time: '15h30 • 3:30 PM',
+        venue: 'Quinta das Flores, Sintra • Sala Jardim',
+        rsvp: 'Confirmar até 10 Out • RSVP by Oct 10 | +351 912 345 678',
+        footerNote: 'A tua presença é o nosso maior presente • Your presence is our greatest gift'
+      };
+
+      const TEXT_KEYS = [
+        'kicker', 'title', 'subtitle', 'honoreeIntro', 'honoreeName',
+        'date', 'time', 'venue', 'rsvp', 'footerNote'
+      ];
+
+      const state = Object.assign({}, DEFAULTS);
+      let isGuestMode = false;
+
+      // DOM Elements
+      const cardViewport = document.getElementById('cardViewport');
+      const cardScaler = document.getElementById('cardScaler');
+      const invitationCard = document.getElementById('invitationCard');
+      const printPageStyle = document.getElementById('print-page-style');
+
+      const pEl = {
+        kicker: document.getElementById('pKicker'),
+        title: document.getElementById('pTitle'),
+        subtitle: document.getElementById('pSubtitle'),
+        honoreeIntro: document.getElementById('pHonoreeIntro'),
+        honoreeName: document.getElementById('pHonoreeName'),
+        date: document.getElementById('pDate'),
+        time: document.getElementById('pTime'),
+        venue: document.getElementById('pVenue'),
+        rsvp: document.getElementById('pRsvp'),
+        footerNote: document.getElementById('pFooterNote')
+      };
+
+      const inEl = {
+        kicker: document.getElementById('inKicker'),
+        title: document.getElementById('inTitle'),
+        subtitle: document.getElementById('inSubtitle'),
+        honoreeIntro: document.getElementById('inHonoreeIntro'),
+        honoreeName: document.getElementById('inHonoreeName'),
+        date: document.getElementById('inDate'),
+        time: document.getElementById('inTime'),
+        venue: document.getElementById('inVenue'),
+        rsvp: document.getElementById('inRsvp'),
+        footerNote: document.getElementById('inFooterNote')
+      };
+
+      // Toast helper
+      const toastEl = document.getElementById('toast');
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.remove('opacity-0', 'translate-y-4');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => {
+          toastEl.classList.add('opacity-0', 'translate-y-4');
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+        }, 3200);
+      }
+
+      // =========================================================
+      // RESPONSIVE SCREEN SCALING FOR NATIVE 100mm x 150mm CARD
+      // =========================================================
+      function updateCardScale() {
+        const stage = document.getElementById('previewStage');
+        const availW = Math.max(260, stage.clientWidth - 16);
+        const cardNativeW = invitationCard.offsetWidth || 378; // 100mm ≈ 378px
+        const cardNativeH = invitationCard.offsetHeight || 567; // 150mm ≈ 567px
+
+        // Comfortable scale: up to 1.22x on large desktop, smoothly shrunk on mobile
+        let scale = availW / cardNativeW;
+        if (window.innerWidth >= 1024) {
+          scale = Math.min(1.22, scale);
+        } else {
+          scale = Math.min(1.08, scale);
+        }
+
+        cardScaler.style.transform = `scale(${scale})`;
+        cardViewport.style.width = `${Math.round(cardNativeW * scale)}px`;
+        cardViewport.style.height = `${Math.round(cardNativeH * scale)}px`;
+      }
+
+      // =========================================================
+      // BULLETPROOF ZERO-CUTOFF DYNAMIC PRINT STYLESHEET
+      // =========================================================
+      function applyPrintModeStyles() {
+        if (state.printMode === 'a4') {
+          printPageStyle.textContent = `
+            @media print {
+              @page { size: A4 portrait; margin: 0; }
+              html, body {
+                width: 210mm !important;
+                height: 297mm !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                background: #FFFFFF !important;
+                overflow: hidden !important;
+                display: block !important;
+              }
+              .a4-crop-marks {
+                display: block !important;
+                position: fixed !important;
+                top: 65.5mm !important;
+                left: 47mm !important;
+                width: 116mm !important;
+                height: 166mm !important;
+                z-index: 10 !important;
+              }
+              .invitation-card {
+                position: fixed !important;
+                top: 73.5mm !important;
+                left: 55mm !important;
+                width: 100mm !important;
+                height: 150mm !important;
+                margin: 0 !important;
+                transform: none !important;
+                box-shadow: none !important;
+                border-radius: 0 !important;
+                z-index: 20 !important;
+              }
+            }
+          `;
+        } else {
+          printPageStyle.textContent = `
+            @media print {
+              @page { size: 100mm 150mm; margin: 0; }
+              html, body {
+                width: 100mm !important;
+                height: 150mm !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                background: #FFFFFF !important;
+                overflow: hidden !important;
+                display: block !important;
+              }
+              .a4-crop-marks {
+                display: none !important;
+              }
+              .invitation-card {
+                position: fixed !important;
+                top: 0 !important;
+                left: 0 !important;
+                width: 100mm !important;
+                height: 150mm !important;
+                margin: 0 !important;
+                transform: none !important;
+                box-shadow: none !important;
+                border-radius: 0 !important;
+              }
+            }
+          `;
+        }
+      }
+
+      function prepareAndPrint() {
+        applyPrintModeStyles();
+        if (document.activeElement && typeof document.activeElement.blur === 'function') {
+          document.activeElement.blur();
+        }
+        if (window.getSelection) {
+          window.getSelection().removeAllRanges();
+        }
+        // Temporarily remove screen transform so print engine sees exact 100mm x 150mm
+        cardScaler.style.transform = 'none';
+        const restore = () => {
+          updateCardScale();
+          window.onafterprint = null;
+        };
+        window.onafterprint = restore;
+        setTimeout(() => {
+          window.print();
+          setTimeout(restore, 800);
+        }, 60);
+      }
+
+      // =========================================================
+      // URL-HASH PERSISTENCE (#data=... & #view=1)
+      // =========================================================
+      function encodeState(viewOnly = false) {
+        try {
+          const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(state))));
+          return (viewOnly ? '#view=1&data=' : '#data=') + encodeURIComponent(b64);
+        } catch (err) {
+          return '';
+        }
+      }
+
+      function syncUrlHash() {
+        if (isGuestMode) return;
+        try {
+          history.replaceState(null, '', encodeState(false));
+        } catch (err) {}
+      }
+
+      function loadFromHash() {
+        const hash = window.location.hash || '';
+        if (hash.includes('view=1')) isGuestMode = true;
+        const match = hash.match(/data=([^&]+)/);
+        if (!match) return;
+        try {
+          const parsed = JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(match[1])))));
+          Object.keys(DEFAULTS).forEach(k => {
+            if (typeof parsed[k] === typeof DEFAULTS[k]) state[k] = parsed[k];
+          });
+        } catch (err) {}
+      }
+
+      // =========================================================
+      // RENDER UI & CARD
+      // =========================================================
+      function render(updateHash = true) {
+        document.body.setAttribute('data-palette', state.palette);
+        document.documentElement.style.setProperty('--text-scale', (state.textScale / 100).toFixed(2));
+        document.getElementById('lblTextScale').textContent = state.textScale + '%';
+        document.getElementById('rngTextScale').value = state.textScale;
+
+        ['arch', 'classic', 'organic'].forEach(f => {
+          document.getElementById('frame-' + f).classList.toggle('hidden', state.frame !== f);
+        });
+
+        document.getElementById('sparkleLayer').style.opacity = state.sparkles ? '1' : '0';
+        document.getElementById('chkSparkles').checked = state.sparkles;
+
+        document.querySelectorAll('.palette-btn').forEach(btn => {
+          const active = btn.dataset.palette === state.palette;
+          btn.classList.toggle('border-[#C59B43]', active);
+          btn.classList.toggle('shadow-sm', active);
+          btn.classList.toggle('border-[#DFD5C3]', !active);
+        });
+
+        document.querySelectorAll('.frame-btn').forEach(btn => {
+          const active = btn.dataset.frame === state.frame;
+          btn.classList.toggle('border-[#C59B43]', active);
+          btn.classList.toggle('bg-[#FBF6EA]', active);
+          btn.classList.toggle('text-[#7A5D1E]', active);
+          btn.classList.toggle('border-[#DFD5C3]', !active);
+          btn.classList.toggle('bg-white', !active);
+        });
+
+        document.querySelectorAll('.printmode-btn').forEach(btn => {
+          const active = btn.dataset.printmode === state.printMode;
+          btn.classList.toggle('border-[#C59B43]', active);
+          btn.classList.toggle('bg-[#FBF6EA]', active);
+          btn.classList.toggle('text-[#7A5D1E]', active);
+          btn.classList.toggle('border-[#DFD5C3]', !active);
+          btn.classList.toggle('bg-white', !active);
+        });
+
+        TEXT_KEYS.forEach(k => {
+          if (document.activeElement !== pEl[k] && pEl[k].textContent !== state[k]) {
+            pEl[k].textContent = state[k];
+          }
+          if (document.activeElement !== inEl[k]) {
+            inEl[k].value = state[k];
+          }
+        });
+
+        applyPrintModeStyles();
+        if (updateHash) syncUrlHash();
+      }
+
+      function applyGuestMode() {
+        if (!isGuestMode) return;
+        document.body.classList.add('guest-mode');
+        document.getElementById('studioHeader').classList.add('hidden');
+        document.getElementById('editorSidebar').classList.add('hidden');
+        document.getElementById('guestBar').classList.remove('hidden');
+        const stage = document.getElementById('previewStage');
+        stage.classList.remove('lg:col-span-7');
+        stage.classList.add('lg:col-span-12');
+        TEXT_KEYS.forEach(k => pEl[k].setAttribute('contenteditable', 'false'));
+      }
+
+      // =========================================================
+      // HIGH-RES PNG EXPORT (UNSCALED 100mm x 150mm @ scale: 4)
+      // =========================================================
+      async function exportHighResPng() {
+        showToast('A gerar imagem PNG HD (10×15 cm)...');
+        if (document.activeElement && typeof document.activeElement.blur === 'function') {
+          document.activeElement.blur();
+        }
+        invitationCard.classList.add('exporting');
+        const prevTransform = cardScaler.style.transform;
+        cardScaler.style.transform = 'none';
+
+        try {
+          const canvas = await html2canvas(invitationCard, {
+            scale: 4,
+            useCORS: true,
+            backgroundColor: null,
+            logging: false
+          });
+          const link = document.createElement('a');
+          link.download = 'convite-baby-shower-10x15-atelier.png';
+          link.href = canvas.toDataURL('image/png', 1.0);
+          link.click();
+          showToast('Imagem PNG HD transferida com sucesso!');
+        } catch (err) {
+          showToast('Erro ao exportar PNG. Utilize Imprimir / PDF.');
+        } finally {
+          cardScaler.style.transform = prevTransform;
+          invitationCard.classList.remove('exporting');
+          updateCardScale();
+        }
+      }
+
+      // =========================================================
+      // EVENT LISTENERS
+      // =========================================================
+      TEXT_KEYS.forEach(k => {
+        pEl[k].addEventListener('input', () => {
+          state[k] = pEl[k].textContent.trim();
+          inEl[k].value = state[k];
+          syncUrlHash();
+        });
+        inEl[k].addEventListener('input', () => {
+          state[k] = inEl[k].value;
+          pEl[k].textContent = state[k];
+          syncUrlHash();
+        });
+      });
+
+      document.querySelectorAll('.palette-btn').forEach(btn => {
+        btn.addEventListener('click', () => { state.palette = btn.dataset.palette; render(true); });
+      });
+
+      document.querySelectorAll('.frame-btn').forEach(btn => {
+        btn.addEventListener('click', () => { state.frame = btn.dataset.frame; render(true); });
+      });
+
+      document.querySelectorAll('.printmode-btn').forEach(btn => {
+        btn.addEventListener('click', () => { state.printMode = btn.dataset.printmode; render(true); });
+      });
+
+      document.getElementById('chkSparkles').addEventListener('change', e => {
+        state.sparkles = e.target.checked; render(true);
+      });
+
+      document.getElementById('rngTextScale').addEventListener('input', e => {
+        state.textScale = parseInt(e.target.value, 10); render(true);
+      });
+
+      document.getElementById('btnToggleSidebar').addEventListener('click', () => {
+        const sidebar = document.getElementById('editorSidebar');
+        const stage = document.getElementById('previewStage');
+        const hidden = sidebar.classList.toggle('hidden');
+        stage.classList.toggle('lg:col-span-12', hidden);
+        stage.classList.toggle('lg:col-span-7', !hidden);
+        setTimeout(updateCardScale, 50);
+      });
+
+      function copyText(text, msg) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast(msg);
+        } catch (err) {
+          showToast('Copie o link a partir da barra de endereço.');
+        }
+      }
+
+      document.getElementById('btnCopyEditLink').addEventListener('click', () => {
+        const base = window.location.href.split('#')[0];
+        copyText(base + encodeState(false), 'Link de edição copiado!');
+      });
+
+      document.getElementById('btnCopyGuestLink').addEventListener('click', () => {
+        const base = window.location.href.split('#')[0];
+        copyText(base + encodeState(true), 'Link só de leitura para convidados copiado!');
+      });
+
+      // Embed / Etsy Modal
+      const embedModal = document.getElementById('embedModal');
+      document.getElementById('btnOpenEmbed').addEventListener('click', () => {
+        const base = window.location.href.split('#')[0];
+        document.getElementById('modalEditUrl').value = base + encodeState(false);
+        document.getElementById('modalGuestUrl').value = base + encodeState(true);
+        embedModal.classList.remove('hidden');
+        embedModal.classList.add('flex');
+      });
+      document.getElementById('btnCloseEmbed').addEventListener('click', () => {
+        embedModal.classList.add('hidden');
+        embedModal.classList.remove('flex');
+      });
+      document.getElementById('btnModalCopyGuest').addEventListener('click', () => {
+        copyText(document.getElementById('modalGuestUrl').value, 'Link de convidados copiado!');
+      });
+
+      // Guest Open Editor button
+      document.getElementById('btnGuestOpenEditor').addEventListener('click', () => {
+        const base = window.location.href.split('#')[0];
+        window.location.href = base + encodeState(false);
+        window.location.reload();
+      });
+
+      // Print & PNG buttons
+      document.getElementById('btnPrintPdf').addEventListener('click', prepareAndPrint);
+      document.getElementById('btnSidebarPrint').addEventListener('click', prepareAndPrint);
+      document.getElementById('btnGuestPrint').addEventListener('click', prepareAndPrint);
+
+      document.getElementById('btnExportPng').addEventListener('click', exportHighResPng);
+      document.getElementById('btnSidebarPng').addEventListener('click', exportHighResPng);
+      document.getElementById('btnGuestPng').addEventListener('click', exportHighResPng);
+
+      // Reset
+      document.getElementById('btnReset').addEventListener('click', () => {
+        Object.assign(state, DEFAULTS);
+        render(true);
+        showToast('Modelo original restaurado.');
+      });
+
+      // Init
+      loadFromHash();
+      applyGuestMode();
+      render(false);
+      window.addEventListener('resize', updateCardScale);
+      window.addEventListener('load', updateCardScale);
+      updateCardScale();
+    })();
+  </script>
+</body>
+</html>
