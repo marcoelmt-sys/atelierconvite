@@ -1,0 +1,2303 @@
+<!DOCTYPE html>
+<html lang="pt-PT" data-theme="bordo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2A060E" id="metaThemeColor">
+  <title>Feliz Dia dos Namorados, meu amor ❤️</title>
+  <style>
+    :root, html[data-theme="bordo"] {
+      --cor-principal: #6B1321; --cor-principal-media: #7D1B2C; --cor-escura: #4A0E1B; --cor-fundo: #2A060E;
+      --cor-fundo-glow: rgba(130, 26, 46, 0.66); --cor-fundo-base: rgba(28, 5, 11, 1);
+      --cor-destaque-suave: #EED5D6; --cor-destaque-palido: #F7ECEC; --creme: #FBF6F0; --creme-papel: #FFFBF7;
+      --dourado: #B89352; --dourado-claro: #DEC38A; --dourado-escuro: #8C6C34; --tinta: #3A2327; --tinta-suave: #6E5156;
+      --barra-bg: rgba(42, 6, 14, 0.88);
+      --envelope-topo: #FDF8F1; --envelope-base: #ECE0D0; --envelope-back-1: #E8D7C5; --envelope-back-2: #D9C3AC;
+      --envelope-forro-1: #4A0E1B; --envelope-forro-2: #6B1321;
+      --selo-brilho: #9D243A; --selo-meio: #6B1321; --selo-borda: #420A15; --selo-profundo: #2E050D;
+      --surpresa-topo: #571020; --surpresa-base: #3A0A15; --ornamento-folha: #EED5D6; --ornamento-flor-bg: #F7ECEC;
+      --overlay-glow: rgba(122, 24, 43, 0.92); --overlay-mid: rgba(56, 10, 21, 0.98); --overlay-deep: rgba(24, 3, 8, 1);
+      --fonte-manuscrita: 'Snell Roundhand', 'Apple Chancery', 'Lucida Calligraphy', 'Segoe Script', 'Monotype Corsiva', 'URW Chancery L', Georgia, serif;
+      --fonte-editorial: 'Didot', 'Bodoni MT', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+      --fonte-texto: 'Avenir Next', 'Segoe UI', 'Optima', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --sombra-carta: 0 28px 75px rgba(14, 2, 6, 0.56), 0 8px 24px rgba(14, 2, 6, 0.36);
+      --raio-carta: 6px;
+    }
+    html[data-theme="blush"] {
+      --cor-principal: #8E4456; --cor-principal-media: #A15568; --cor-escura: #622837; --cor-fundo: #3B1A24;
+      --cor-fundo-glow: rgba(164, 92, 110, 0.62); --cor-fundo-base: rgba(48, 22, 30, 1);
+      --cor-destaque-suave: #F3D9DE; --cor-destaque-palido: #FAF0F2; --creme: #FDF8F5; --creme-papel: #FFFCFA;
+      --dourado: #BE8B73; --dourado-claro: #E6C1AE; --dourado-escuro: #91624C; --tinta: #43282F; --tinta-suave: #75565E;
+      --barra-bg: rgba(59, 26, 36, 0.88);
+      --envelope-topo: #FFF9F7; --envelope-base: #F0DFDB; --envelope-back-1: #EBD4CF; --envelope-back-2: #DCBFB9;
+      --envelope-forro-1: #622837; --envelope-forro-2: #8E4456;
+      --selo-brilho: #BA6D80; --selo-meio: #8E4456; --selo-borda: #5A2433; --selo-profundo: #3B141F;
+      --surpresa-topo: #6E2F40; --surpresa-base: #481D29; --ornamento-folha: #F3D9DE; --ornamento-flor-bg: #FAF0F2;
+      --overlay-glow: rgba(152, 82, 99, 0.9); --overlay-mid: rgba(78, 34, 46, 0.97); --overlay-deep: rgba(40, 16, 23, 1);
+    }
+    html[data-theme="esmeralda"] {
+      --cor-principal: #164B3F; --cor-principal-media: #1F5E50; --cor-escura: #0E332B; --cor-fundo: #071E19;
+      --cor-fundo-glow: rgba(27, 94, 78, 0.6); --cor-fundo-base: rgba(6, 22, 18, 1);
+      --cor-destaque-suave: #D6E6DF; --cor-destaque-palido: #EEF5F2; --creme: #F8F6F0; --creme-papel: #FCFBF7;
+      --dourado: #B89352; --dourado-claro: #E1C88F; --dourado-escuro: #8C6D34; --tinta: #23332F; --tinta-suave: #4F635E;
+      --barra-bg: rgba(7, 30, 25, 0.9);
+      --envelope-topo: #FAF8F2; --envelope-base: #E6E1D5; --envelope-back-1: #DDD8C9; --envelope-back-2: #CDC6B4;
+      --envelope-forro-1: #0E332B; --envelope-forro-2: #164B3F;
+      --selo-brilho: #2D7563; --selo-meio: #164B3F; --selo-borda: #0B2A23; --selo-profundo: #061A15;
+      --surpresa-topo: #144338; --surpresa-base: #0B2721; --ornamento-folha: #D6E6DF; --ornamento-flor-bg: #EEF5F2;
+      --overlay-glow: rgba(24, 82, 68, 0.92); --overlay-mid: rgba(11, 42, 35, 0.98); --overlay-deep: rgba(5, 19, 15, 1);
+    }
+    html[data-theme="noite"] {
+      --cor-principal: #1C3152; --cor-principal-media: #27416B; --cor-escura: #112038; --cor-fundo: #091221;
+      --cor-fundo-glow: rgba(34, 58, 96, 0.68); --cor-fundo-base: rgba(6, 12, 24, 1);
+      --cor-destaque-suave: #DAE3EF; --cor-destaque-palido: #F0F4F9; --creme: #F8F7F3; --creme-papel: #FCFBFA;
+      --dourado: #C09950; --dourado-claro: #E6CB8E; --dourado-escuro: #8E6E30; --tinta: #232C3B; --tinta-suave: #525E70;
+      --barra-bg: rgba(9, 18, 33, 0.9);
+      --envelope-topo: #FAF9F5; --envelope-base: #E5E3DD; --envelope-back-1: #DCD9D0; --envelope-back-2: #CBC7BC;
+      --envelope-forro-1: #112038; --envelope-forro-2: #1C3152;
+      --selo-brilho: #375788; --selo-meio: #1C3152; --selo-borda: #0E1A2E; --selo-profundo: #080F1C;
+      --surpresa-topo: #192C4B; --surpresa-base: #0E192D; --ornamento-folha: #DAE3EF; --ornamento-flor-bg: #F0F4F9;
+      --overlay-glow: rgba(29, 50, 86, 0.93); --overlay-mid: rgba(13, 25, 45, 0.98); --overlay-deep: rgba(6, 12, 24, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      min-height: 100vh; font-family: var(--fonte-texto); color: var(--tinta); line-height: 1.75;
+      background-color: var(--cor-fundo);
+      background-image:
+        radial-gradient(ellipse at 50% 18%, var(--cor-fundo-glow) 0%, var(--cor-escura) 54%, var(--cor-fundo-base) 100%),
+        radial-gradient(circle at 15% 85%, rgba(184, 147, 82, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 85% 20%, rgba(255, 255, 255, 0.06) 0%, transparent 42%);
+      background-attachment: fixed; overflow-x: hidden;
+      -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+      transition: background-color 0.45s ease;
+    }
+    body.envelope-active { overflow: hidden; }
+    .svg-sprite { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none; }
+    .hidden-el { display: none !important; }
+
+    /* Seletor de idioma PT | EN */
+    .lang-pill {
+      display: inline-flex; align-items: center; gap: 2px; padding: 3px; border-radius: 999px;
+      border: 1px solid rgba(222, 195, 138, 0.42); background: rgba(255, 255, 255, 0.08);
+    }
+    .lang-pill-btn {
+      padding: 4px 10px; border: none; border-radius: 999px; background: transparent;
+      color: var(--creme); font-family: var(--fonte-texto); font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.06em; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .lang-pill-btn:hover { background: rgba(255, 255, 255, 0.14); }
+    .lang-pill-btn.is-selected {
+      background: linear-gradient(135deg, var(--dourado-claro) 0%, var(--dourado) 100%);
+      color: var(--cor-fundo);
+    }
+    .envelope-lang-wrap {
+      position: fixed; top: 18px; right: 18px; z-index: 110;
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      border-radius: 999px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+      transition: opacity 0.4s ease;
+    }
+    .envelope-overlay.is-opening .envelope-lang-wrap { opacity: 0; pointer-events: none; }
+
+    /* Corações ambientes e partículas */
+    .ambient-hearts { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+    .floating-heart {
+      position: absolute; bottom: -40px; color: var(--cor-destaque-suave); opacity: 0;
+      animation: flutuarSuave linear infinite; will-change: transform, opacity;
+    }
+    .floating-heart.gold { color: var(--dourado-claro); }
+    @keyframes flutuarSuave {
+      0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(0.9); opacity: 0; }
+      15% { opacity: var(--opacidade-max, 0.18); }
+      50% { transform: translate3d(var(--desvio-x, 22px), -55vh, 0) rotate(12deg) scale(1); }
+      85% { opacity: var(--opacidade-max, 0.18); }
+      100% { transform: translate3d(calc(var(--desvio-x, 22px) * -0.6), -115vh, 0) rotate(-10deg) scale(1.08); opacity: 0; }
+    }
+    .burst-layer { position: fixed; inset: 0; pointer-events: none; z-index: 60; overflow: hidden; }
+    .burst-particle {
+      position: fixed; left: 0; top: 0; pointer-events: none; transform: translate(-50%, -50%);
+      animation: explodirCoracao var(--duracao, 1.3s) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes explodirCoracao {
+      0% { opacity: 0; transform: translate(-50%, -50%) scale(0.4) rotate(0deg); }
+      18% { opacity: 1; }
+      100% { opacity: 0; transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(var(--escala, 1.15)) rotate(var(--rot)); }
+    }
+
+    /* Barra de controlos do editor */
+    .control-bar-wrap {
+      position: sticky; top: 12px; z-index: 40; display: flex; flex-direction: column; align-items: center;
+      gap: 8px; padding: 0 12px; margin-bottom: 24px; transition: opacity 0.35s ease, transform 0.35s ease; width: 100%;
+    }
+    .control-bar {
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 5px;
+      padding: 7px 10px; border-radius: 999px; background: var(--barra-bg);
+      border: 1px solid rgba(222, 195, 138, 0.34); box-shadow: 0 14px 36px rgba(10, 1, 3, 0.48);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    }
+    .ctrl-btn {
+      position: relative; display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px;
+      border-radius: 999px; border: 1px solid transparent; background: transparent; color: var(--creme);
+      font-family: var(--fonte-texto); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.015em;
+      cursor: pointer; white-space: nowrap;
+      transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.18s ease;
+    }
+    .ctrl-btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+    .ctrl-btn:hover { background: rgba(255, 255, 255, 0.12); border-color: rgba(222, 195, 138, 0.28); }
+    .ctrl-btn:active { transform: scale(0.97); }
+    .ctrl-btn.is-active {
+      background: linear-gradient(135deg, var(--dourado-claro) 0%, var(--dourado) 100%);
+      color: var(--cor-fundo); font-weight: 600; border-color: rgba(255, 251, 247, 0.45);
+    }
+    .ctrl-btn.btn-export {
+      background: linear-gradient(135deg, var(--dourado-claro) 0%, var(--dourado) 100%);
+      color: var(--cor-fundo); font-weight: 600; border-color: rgba(255, 251, 247, 0.35);
+      box-shadow: 0 4px 14px rgba(184, 147, 82, 0.28);
+    }
+    .ctrl-btn.btn-export:hover { filter: brightness(1.06); border-color: rgba(255, 251, 247, 0.55); }
+    .ctrl-btn.btn-save.has-unsaved::after {
+      content: ''; position: absolute; top: 5px; right: 6px; width: 7px; height: 7px;
+      border-radius: 50%; background: #F4C97A; box-shadow: 0 0 8px rgba(244, 201, 122, 0.95);
+    }
+    .ctrl-divider { width: 1px; height: 20px; background: rgba(222, 195, 138, 0.25); margin: 0 2px; }
+    .edit-banner {
+      display: none; align-items: center; gap: 8px; padding: 6px 16px; border-radius: 999px;
+      background: rgba(255, 251, 247, 0.96); border: 1px solid rgba(184, 147, 82, 0.55);
+      color: var(--cor-escura); font-size: 0.79rem; text-align: center;
+      box-shadow: 0 8px 20px rgba(10, 1, 3, 0.25);
+    }
+    body.is-editing .edit-banner { display: inline-flex; animation: surgirSuave 0.3s ease; }
+    .preview-exit-btn {
+      position: fixed; right: 18px; bottom: 18px; z-index: 45; display: none; align-items: center; gap: 7px;
+      padding: 10px 18px; border-radius: 999px; border: 1px solid rgba(222, 195, 138, 0.45);
+      background: var(--barra-bg); color: var(--creme); font-family: var(--fonte-texto); font-size: 0.82rem;
+      cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); opacity: 0.76;
+      transition: opacity 0.25s ease, transform 0.2s ease;
+    }
+    .preview-exit-btn svg { width: 15px; height: 15px; }
+    .preview-exit-btn:hover { opacity: 1; transform: translateY(-1px); }
+    body.is-preview .control-bar-wrap { opacity: 0; pointer-events: none; transform: translateY(-14px); height: 0; margin: 0; padding: 0; overflow: hidden; }
+    body.is-preview .preview-exit-btn { display: inline-flex; }
+    .recipient-footer-actions {
+      display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px;
+      margin-top: 22px; opacity: 0.8; transition: opacity 0.25s ease;
+    }
+    .recipient-footer-actions:hover { opacity: 1; }
+    .recipient-pill-btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px;
+      border: 1px solid rgba(222, 195, 138, 0.36); background: rgba(255, 251, 247, 0.1); color: var(--creme);
+      font-family: var(--fonte-texto); font-size: 0.78rem; letter-spacing: 0.03em; cursor: pointer;
+      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
+    }
+    .recipient-pill-btn svg { width: 14px; height: 14px; }
+    .recipient-pill-btn:hover { background: rgba(255, 251, 247, 0.18); border-color: rgba(222, 195, 138, 0.65); transform: translateY(-1px); }
+
+    /* Painel lateral "Estilo & Extras" */
+    .studio-backdrop { position: fixed; inset: 0; z-index: 120; background: rgba(12, 4, 8, 0.42); opacity: 0; pointer-events: none; transition: opacity 0.28s ease; }
+    .studio-backdrop.is-open { opacity: 1; pointer-events: auto; }
+    .studio-drawer {
+      position: fixed; top: 0; right: 0; bottom: 0; z-index: 130; width: min(94vw, 390px);
+      background: var(--creme-papel); border-left: 1px solid rgba(184, 147, 82, 0.55);
+      box-shadow: -18px 0 55px rgba(10, 2, 6, 0.42); display: flex; flex-direction: column;
+      transform: translateX(104%); transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .studio-drawer.is-open { transform: translateX(0); }
+    .studio-header {
+      display: flex; align-items: center; justify-content: space-between; padding: 18px 20px 14px;
+      border-bottom: 1px solid rgba(184, 147, 82, 0.28); background: var(--cor-destaque-palido);
+    }
+    .studio-title { font-family: var(--fonte-manuscrita); font-size: 1.8rem; font-weight: 400; color: var(--cor-principal); line-height: 1.1; }
+    .studio-close {
+      width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(184, 147, 82, 0.45);
+      background: var(--creme-papel); color: var(--tinta); font-size: 1.15rem; line-height: 1;
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .studio-close:hover { background: var(--cor-principal); color: var(--creme-papel); }
+    .studio-body { flex: 1; overflow-y: auto; padding: 18px 20px 28px; display: flex; flex-direction: column; gap: 22px; }
+    .studio-group { padding-bottom: 20px; border-bottom: 1px solid rgba(184, 147, 82, 0.22); }
+    .studio-group:last-child { border-bottom: none; padding-bottom: 4px; }
+    .studio-group-label {
+      display: flex; align-items: center; gap: 7px; font-family: var(--fonte-editorial);
+      font-size: 0.74rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--dourado-escuro); margin-bottom: 11px;
+    }
+    .studio-group-label svg { width: 15px; height: 15px; }
+    .studio-help { font-size: 0.79rem; color: var(--tinta-suave); line-height: 1.5; margin-top: 7px; }
+    .palette-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    .palette-option {
+      display: flex; flex-direction: column; align-items: flex-start; gap: 7px; padding: 10px 11px;
+      border-radius: 8px; border: 1.5px solid rgba(184, 147, 82, 0.3); background: #fff; cursor: pointer;
+      text-align: left; transition: border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+    .palette-option:hover { border-color: var(--dourado); transform: translateY(-1px); }
+    .palette-option.is-selected { border-color: var(--cor-principal); box-shadow: 0 0 0 2px rgba(184, 147, 82, 0.28); background: var(--cor-destaque-palido); }
+    .palette-swatches { display: flex; gap: 4px; }
+    .palette-swatches span { width: 17px; height: 17px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, 0.12); }
+    .palette-name { font-size: 0.8rem; font-weight: 600; color: var(--tinta); }
+    .seal-studio-row { display: flex; align-items: center; gap: 14px; }
+    .seal-mini-preview {
+      position: relative; width: 62px; height: 62px; flex-shrink: 0;
+      border-radius: 52% 48% 51% 49% / 47% 53% 47% 53%;
+      background: radial-gradient(circle at 32% 28%, var(--selo-brilho) 0%, var(--selo-meio) 48%, var(--selo-borda) 88%, var(--selo-profundo) 100%);
+      box-shadow: 0 6px 14px rgba(14, 3, 7, 0.32), inset 0 2px 4px rgba(255, 255, 255, 0.2), inset 0 -2px 5px rgba(0, 0, 0, 0.35);
+      display: flex; align-items: center; justify-content: center; color: var(--dourado-claro);
+    }
+    .seal-mini-preview::before { content: ''; position: absolute; inset: 6px; border-radius: 50%; border: 1px solid rgba(222, 195, 138, 0.45); }
+    .seal-mini-preview svg { width: 24px; height: 24px; }
+    .seal-mini-preview .seal-monogram-text { font-size: 0.92rem; }
+    .segmented-ctrl {
+      display: flex; background: var(--cor-destaque-palido); border: 1px solid rgba(184, 147, 82, 0.35);
+      border-radius: 999px; padding: 3px; gap: 3px; width: 100%;
+    }
+    .segmented-btn {
+      flex: 1; padding: 6px 10px; border: none; border-radius: 999px; background: transparent;
+      color: var(--tinta-suave); font-family: var(--fonte-texto); font-size: 0.78rem; font-weight: 500;
+      cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .segmented-btn.is-selected { background: var(--cor-principal); color: var(--creme-papel); }
+    .studio-field { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+    .studio-field label { font-size: 0.78rem; font-weight: 600; color: var(--tinta); }
+    .studio-input {
+      width: 100%; padding: 9px 12px; border-radius: 6px; border: 1px solid rgba(184, 147, 82, 0.48);
+      background: #fff; color: var(--tinta); font-family: var(--fonte-texto); font-size: 0.85rem;
+      outline: none; transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .studio-input:focus { border-color: var(--cor-principal); box-shadow: 0 0 0 3px rgba(184, 147, 82, 0.2); }
+    .studio-btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .studio-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 14px;
+      border-radius: 999px; border: 1px solid rgba(184, 147, 82, 0.55); background: #fff; color: var(--cor-principal);
+      font-family: var(--fonte-texto); font-size: 0.8rem; font-weight: 600; cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .studio-btn:hover { background: var(--cor-destaque-palido); }
+    .studio-btn.primary { background: var(--cor-principal); border-color: var(--cor-principal); color: var(--creme-papel); }
+    .studio-btn.primary:hover { background: var(--cor-escura); }
+    .studio-btn.danger { color: #8E2430; border-color: rgba(142, 36, 48, 0.35); }
+    .studio-btn.danger:hover { background: #FDECEF; }
+    .studio-btn svg { width: 14px; height: 14px; }
+    .studio-toggle-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; font-size: 0.84rem; color: var(--tinta); }
+    .toggle-switch { position: relative; display: inline-block; width: 42px; height: 24px; flex-shrink: 0; }
+    .toggle-switch input { opacity: 0; width: 0; height: 0; }
+    .toggle-slider { position: absolute; inset: 0; border-radius: 999px; background: #CFC2BA; cursor: pointer; transition: background-color 0.25s ease; }
+    .toggle-slider::before {
+      content: ''; position: absolute; left: 3px; top: 3px; width: 18px; height: 18px; border-radius: 50%;
+      background: #fff; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); transition: transform 0.25s ease;
+    }
+    .toggle-switch input:checked + .toggle-slider { background: var(--cor-principal); }
+    .toggle-switch input:checked + .toggle-slider::before { transform: translateX(18px); }
+    .studio-footer {
+      padding: 13px 20px; border-top: 1px solid rgba(184, 147, 82, 0.28); background: var(--cor-destaque-palido);
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+
+    /* Ecrã de abertura (Envelope 3D) */
+    .envelope-overlay {
+      position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center;
+      justify-content: center; padding: 24px 16px;
+      background: radial-gradient(ellipse at 50% 40%, var(--overlay-glow) 0%, var(--overlay-mid) 56%, var(--overlay-deep) 100%);
+      transition: opacity 0.8s ease;
+    }
+    .envelope-overlay.is-fading { opacity: 0; pointer-events: none; }
+    .envelope-overlay.is-hidden { display: none; }
+    .envelope-intro-top { text-align: center; margin-bottom: clamp(22px, 4vw, 38px); color: var(--creme); transition: opacity 0.5s ease, transform 0.6s ease; }
+    .envelope-overlay.is-opening .envelope-intro-top { opacity: 0; transform: translateY(-12px); }
+    .envelope-eyebrow { font-family: var(--fonte-editorial); font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--dourado-claro); margin-bottom: 8px; }
+    .envelope-heading { font-family: var(--fonte-manuscrita); font-size: clamp(2rem, 5.5vw, 3.1rem); font-weight: 400; color: var(--creme-papel); line-height: 1.2; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35); }
+    .envelope-stage { perspective: 1200px; width: min(90vw, 480px); position: relative; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+    .envelope { position: relative; width: 100%; aspect-ratio: 16 / 10.6; transform-style: preserve-3d; transition: transform 0.45s ease; }
+    .envelope-stage:hover .envelope { transform: translateY(-4px); }
+    .envelope-overlay.is-opening .envelope-stage:hover .envelope { transform: none; }
+    .envelope-back {
+      position: absolute; inset: 0; border-radius: 6px; z-index: 1;
+      background: linear-gradient(160deg, var(--envelope-back-1) 0%, var(--envelope-back-2) 100%);
+      box-shadow: 0 32px 75px rgba(0, 0, 0, 0.58), 0 0 0 1px rgba(184, 147, 82, 0.35);
+    }
+    .envelope-letter-preview {
+      position: absolute; left: 7%; right: 7%; top: 10%; bottom: 8%; z-index: 2;
+      background: linear-gradient(180deg, #FFFDF9 0%, #FBF3E8 100%);
+      border: 1px solid rgba(184, 147, 82, 0.55); border-radius: 3px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+      display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+      padding-top: clamp(18px, 4vw, 30px); text-align: center;
+      transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.42s;
+    }
+    .envelope-letter-preview::before { content: ''; position: absolute; inset: 8px; border: 1px solid rgba(184, 147, 82, 0.28); pointer-events: none; }
+    .letter-peek-title { font-family: var(--fonte-manuscrita); font-size: clamp(1.35rem, 3.8vw, 1.95rem); color: var(--cor-principal); padding: 0 16px; }
+    .letter-peek-sub { font-family: var(--fonte-editorial); font-size: 0.65rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--dourado-escuro); margin-top: 6px; }
+    .envelope-overlay.is-opening .envelope-letter-preview { transform: translateY(-48%); }
+    .envelope-pocket { position: absolute; inset: 0; border-radius: 6px; pointer-events: none; }
+    .envelope-pocket-left { clip-path: polygon(0 0, 52% 52%, 0 100%); background: linear-gradient(135deg, var(--envelope-topo) 0%, var(--envelope-base) 100%); z-index: 3; }
+    .envelope-pocket-right { clip-path: polygon(100% 0, 48% 52%, 100% 100%); background: linear-gradient(225deg, var(--envelope-topo) 0%, var(--envelope-base) 100%); z-index: 3; }
+    .envelope-pocket-bottom { clip-path: polygon(0 100%, 50% 48%, 100% 100%); background: linear-gradient(0deg, var(--envelope-base) 0%, var(--envelope-topo) 100%); z-index: 4; }
+    .envelope-seams { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 4; pointer-events: none; }
+    .envelope-flap {
+      position: absolute; top: 0; left: 0; width: 100%; height: 58%; transform-origin: top center;
+      transform-style: preserve-3d; transform: rotateX(0deg); z-index: 5; pointer-events: none;
+      transition: transform 0.72s cubic-bezier(0.4, 0, 0.2, 1), z-index 0s linear 0.34s;
+    }
+    .flap-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+    .flap-front { background: linear-gradient(180deg, var(--envelope-topo) 0%, var(--envelope-base) 100%); border-top-left-radius: 6px; border-top-right-radius: 6px; }
+    .flap-front svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .flap-back {
+      background:
+        repeating-linear-gradient(45deg, rgba(222, 195, 138, 0.09) 0px, rgba(222, 195, 138, 0.09) 1px, transparent 1px, transparent 12px),
+        linear-gradient(180deg, var(--envelope-forro-1) 0%, var(--envelope-forro-2) 100%);
+      transform: rotateX(180deg);
+    }
+    .envelope-overlay.is-opening .envelope-flap { transform: rotateX(180deg); z-index: 1; }
+    .wax-seal {
+      position: absolute; left: 50%; top: 56%; width: clamp(70px, 17vw, 86px); height: clamp(70px, 17vw, 86px);
+      transform: translate(-50%, -50%); border: none; z-index: 6; cursor: pointer;
+      background: radial-gradient(circle at 32% 28%, var(--selo-brilho) 0%, var(--selo-meio) 48%, var(--selo-borda) 88%, var(--selo-profundo) 100%);
+      border-radius: 52% 48% 51% 49% / 47% 53% 47% 53%;
+      box-shadow: 0 8px 18px rgba(10, 2, 5, 0.48), inset 0 2px 5px rgba(255, 235, 230, 0.25), inset 0 -3px 7px rgba(0, 0, 0, 0.42);
+      display: flex; align-items: center; justify-content: center; color: var(--dourado-claro);
+      transition: transform 0.35s ease, opacity 0.35s ease; animation: pulsarSelo 2.8s ease-in-out infinite;
+    }
+    .wax-seal::before { content: ''; position: absolute; inset: 8px; border-radius: 50%; border: 1.5px solid rgba(222, 195, 138, 0.48); box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.35); }
+    .wax-seal svg { width: 42%; height: 42%; color: var(--dourado-claro); filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.45)); }
+    .seal-monogram-text {
+      position: relative; z-index: 1; font-family: var(--fonte-editorial); font-weight: 600;
+      font-size: clamp(1rem, 2.9vw, 1.28rem); letter-spacing: 0.04em; line-height: 1;
+      color: var(--dourado-claro); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+      text-transform: uppercase; white-space: nowrap; padding: 0 4px;
+    }
+    .seal-monogram-text.is-compact { font-size: clamp(0.84rem, 2.4vw, 1.02rem); letter-spacing: 0.02em; }
+    .envelope-stage:hover .wax-seal { transform: translate(-50%, -50%) scale(1.06); }
+    .envelope-overlay.is-opening .wax-seal { animation: none; opacity: 0; transform: translate(-50%, -50%) scale(0.7); pointer-events: none; }
+    @keyframes pulsarSelo {
+      0%, 100% { box-shadow: 0 8px 18px rgba(10, 2, 5, 0.45), 0 0 0 0 rgba(222, 195, 138, 0.32), inset 0 2px 5px rgba(255, 235, 230, 0.25), inset 0 -3px 7px rgba(0, 0, 0, 0.4); }
+      50% { box-shadow: 0 10px 22px rgba(10, 2, 5, 0.55), 0 0 0 10px rgba(222, 195, 138, 0), inset 0 2px 5px rgba(255, 235, 230, 0.32), inset 0 -3px 7px rgba(0, 0, 0, 0.4); }
+    }
+    .envelope-actions { margin-top: clamp(24px, 4vw, 34px); text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; transition: opacity 0.4s ease; }
+    .envelope-overlay.is-opening .envelope-actions { opacity: 0; pointer-events: none; }
+    .btn-open-envelope {
+      padding: 11px 28px; border-radius: 999px; border: 1px solid rgba(222, 195, 138, 0.65);
+      background: rgba(255, 255, 255, 0.08); color: var(--creme-papel); font-family: var(--fonte-editorial);
+      font-size: 0.92rem; letter-spacing: 0.08em; cursor: pointer;
+      transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+    }
+    .btn-open-envelope:hover { background: var(--cor-principal); box-shadow: 0 8px 24px rgba(184, 147, 82, 0.26); transform: translateY(-1px); }
+    .btn-skip-intro {
+      background: none; border: none; color: rgba(251, 246, 240, 0.68); font-family: var(--fonte-texto);
+      font-size: 0.78rem; letter-spacing: 0.04em; text-decoration: underline; text-underline-offset: 4px;
+      cursor: pointer; transition: color 0.2s ease;
+    }
+    .btn-skip-intro:hover { color: var(--creme); }
+
+    /* Estrutura do postal */
+    .page-shell { position: relative; z-index: 5; min-height: 100vh; padding: 18px 16px 64px; display: flex; flex-direction: column; align-items: center; }
+    body.is-preview .page-shell, body.is-exported-final .page-shell { padding-top: clamp(28px, 5vw, 56px); padding-bottom: clamp(28px, 5vw, 48px); }
+    .postal-card {
+      position: relative; width: 100%; max-width: 790px; background-color: var(--creme-papel);
+      background-image:
+        radial-gradient(ellipse at 50% 0%, var(--cor-destaque-palido) 0%, transparent 56%),
+        radial-gradient(ellipse at 50% 100%, rgba(184, 147, 82, 0.11) 0%, transparent 50%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+      border-radius: var(--raio-carta); border: 1px solid rgba(184, 147, 82, 0.54); box-shadow: var(--sombra-carta);
+      padding: clamp(56px, 8vw, 90px) clamp(26px, 6.5vw, 76px) clamp(48px, 7vw, 78px);
+      overflow: hidden; opacity: 0; transform: translateY(24px) scale(0.985);
+      transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .postal-card.is-visible { opacity: 1; transform: translateY(0) scale(1); }
+    .postal-inner-frame { position: absolute; inset: 13px; border: 1px solid rgba(184, 147, 82, 0.36); border-radius: 3px; pointer-events: none; }
+    .postal-inner-frame::after { content: ''; position: absolute; inset: 4px; border: 1px solid rgba(184, 147, 82, 0.18); border-radius: 2px; }
+    .corner-ornament { position: absolute; width: clamp(54px, 10vw, 88px); height: clamp(54px, 10vw, 88px); color: var(--dourado); pointer-events: none; opacity: 0.82; }
+    .corner-tl { top: 15px; left: 15px; } .corner-tr { top: 15px; right: 15px; transform: scaleX(-1); }
+    .corner-bl { bottom: 15px; left: 15px; transform: scaleY(-1); } .corner-br { bottom: 15px; right: 15px; transform: scale(-1, -1); }
+    .section-divider { display: flex; align-items: center; justify-content: center; gap: 14px; margin: clamp(28px, 4.8vw, 42px) auto; max-width: 340px; color: var(--dourado); }
+    .section-divider::before, .section-divider::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent 0%, rgba(184, 147, 82, 0.65) 100%); }
+    .section-divider::after { background: linear-gradient(270deg, transparent 0%, rgba(184, 147, 82, 0.65) 100%); }
+    .section-divider svg { width: 14px; height: 14px; flex-shrink: 0; }
+    [data-editable-id] { transition: background-color 0.2s ease, outline-color 0.2s ease, box-shadow 0.2s ease; border-radius: 4px; }
+    body.is-editing [data-editable-id] { outline: 1px dashed rgba(184, 147, 82, 0.82); outline-offset: 4px; background-color: var(--cor-destaque-palido); cursor: text; }
+    body.is-editing [data-editable-id]:hover { background-color: var(--cor-destaque-suave); outline-color: var(--cor-principal); }
+    body.is-editing [data-editable-id]:focus { outline: 1.5px solid var(--cor-principal); outline-offset: 5px; background-color: rgba(255, 255, 255, 0.85); box-shadow: 0 0 0 4px rgba(184, 147, 82, 0.16); }
+    body.is-editing [data-editable-id]:empty::before { content: attr(data-placeholder); color: var(--tinta-suave); opacity: 0.65; font-style: italic; }
+
+    /* Secções */
+    .cover-section { text-align: center; padding: 6px 8px 4px; }
+    .cover-badge { display: inline-flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 18px; padding: 0 24px; }
+    .cover-eyebrow { font-family: var(--fonte-editorial); font-size: 0.74rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--dourado-escuro); font-weight: 600; }
+    .cover-title { font-family: var(--fonte-manuscrita); font-size: clamp(2.35rem, 6.2vw, 3.8rem); font-weight: 400; line-height: 1.24; color: var(--cor-principal); margin-bottom: 16px; letter-spacing: 0.01em; }
+    .cover-flourish { width: 140px; height: 16px; margin: 0 auto 18px; color: var(--dourado); display: block; }
+    .cover-subtitle { max-width: 520px; margin: 0 auto; font-family: var(--fonte-editorial); font-style: italic; font-size: clamp(1rem, 2.4vw, 1.16rem); color: var(--tinta-suave); line-height: 1.65; }
+
+    .letter-section { max-width: 610px; margin: 0 auto; }
+    .letter-greeting { font-family: var(--fonte-manuscrita); font-size: clamp(1.75rem, 4.2vw, 2.25rem); font-weight: 400; color: var(--cor-escura); margin-bottom: 16px; line-height: 1.25; }
+    .letter-body { font-family: var(--fonte-texto); font-size: clamp(0.98rem, 2.1vw, 1.05rem); color: var(--tinta); line-height: 1.85; }
+    .letter-body p + p { margin-top: 15px; }
+
+    .photo-section { max-width: 440px; margin: 0 auto; text-align: center; }
+    .photo-frame {
+      position: relative; display: inline-block; max-width: 100%; background: #fff; padding: 14px 14px 18px;
+      border: 1px solid rgba(184, 147, 82, 0.34); border-radius: 3px;
+      box-shadow: 0 14px 32px rgba(24, 12, 16, 0.14), 0 2px 6px rgba(24, 12, 16, 0.08);
+      transform: rotate(-1.2deg); transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .photo-frame:hover { transform: rotate(0deg) translateY(-2px); box-shadow: 0 18px 38px rgba(24, 12, 16, 0.18); }
+    .photo-frame::before {
+      content: ''; position: absolute; top: -11px; left: 50%; transform: translateX(-50%) rotate(1.8deg);
+      width: 82px; height: 22px; background: rgba(222, 195, 138, 0.45);
+      border: 1px solid rgba(184, 147, 82, 0.3); box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+    }
+    .photo-img-wrap { overflow: hidden; width: min(76vw, 350px); background: var(--cor-destaque-palido); border: 1px solid rgba(184, 147, 82, 0.22); }
+    .photo-img-wrap img { display: block; width: 100%; max-height: 360px; object-fit: cover; }
+    .photo-frame.style-oval {
+      transform: none; border-radius: 50% / 50%; padding: 16px; border: 1.5px solid rgba(184, 147, 82, 0.58);
+      background: var(--creme-papel);
+      box-shadow: 0 14px 32px rgba(24, 12, 16, 0.14), inset 0 0 0 5px rgba(255, 251, 247, 0.9), inset 0 0 0 6px rgba(184, 147, 82, 0.3);
+    }
+    .photo-frame.style-oval::before { display: none; }
+    .photo-frame.style-oval .photo-img-wrap { border-radius: 50%; width: min(64vw, 270px); height: min(76vw, 320px); margin: 0 auto; }
+    .photo-frame.style-oval .photo-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .photo-caption { margin-top: 14px; font-family: var(--fonte-manuscrita); font-size: 1.48rem; font-weight: 400; color: var(--cor-escura); line-height: 1.3; max-width: 340px; margin-left: auto; margin-right: auto; }
+    .photo-frame.style-oval .photo-caption { display: none; }
+    .photo-oval-caption { display: none; margin-top: 14px; font-family: var(--fonte-manuscrita); font-size: 1.48rem; color: var(--cor-escura); line-height: 1.3; }
+    .photo-frame.style-oval + .photo-oval-caption { display: block; }
+    .photo-edit-placeholder { display: none; border: 1.5px dashed rgba(184, 147, 82, 0.65); border-radius: 8px; padding: 24px 18px; background: var(--cor-destaque-palido); color: var(--tinta-suave); font-size: 0.88rem; }
+    body.is-editing .photo-section.no-photo .photo-edit-placeholder { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .photo-section.no-photo .photo-display-wrap { display: none; }
+    body:not(.is-editing) .photo-section.no-photo, body:not(.is-editing) .divider-for-photo.is-empty { display: none; }
+    .photo-section.no-photo + .divider-for-photo, .divider-for-photo.is-empty { display: none; }
+    body.is-editing .divider-for-photo.is-empty { display: flex; opacity: 0.55; }
+
+    .invite-section { max-width: 620px; margin: 0 auto; }
+    .invite-card {
+      position: relative; background: linear-gradient(180deg, var(--cor-destaque-palido) 0%, rgba(255, 251, 247, 0.92) 100%);
+      border: 1px solid rgba(184, 147, 82, 0.55); border-radius: 6px; padding: clamp(28px, 4.8vw, 42px) clamp(22px, 4.5vw, 38px);
+      text-align: center; box-shadow: inset 0 0 0 5px rgba(255, 251, 247, 0.85), inset 0 0 0 6px rgba(184, 147, 82, 0.28);
+    }
+    .invite-eyebrow { font-family: var(--fonte-editorial); font-size: 0.7rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--dourado-escuro); margin-bottom: 8px; display: inline-block; }
+    .invite-title { font-family: var(--fonte-manuscrita); font-size: clamp(2rem, 5vw, 2.75rem); font-weight: 400; color: var(--cor-principal); line-height: 1.2; margin-bottom: 10px; }
+    .invite-intro { max-width: 460px; margin: 0 auto 26px; font-size: 0.96rem; color: var(--tinta-suave); }
+    .invite-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; text-align: left; }
+    .invite-item { background: rgba(255, 253, 250, 0.92); border: 1px solid rgba(184, 147, 82, 0.28); border-radius: 5px; padding: 15px 16px; }
+    .invite-item.full-width { grid-column: 1 / -1; }
+    .invite-item-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; color: var(--cor-principal); font-family: var(--fonte-editorial); font-size: 0.74rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+    .invite-item-head svg { width: 15px; height: 15px; color: var(--dourado-escuro); flex-shrink: 0; }
+    .invite-value { font-family: var(--fonte-texto); font-size: 0.96rem; color: var(--tinta); line-height: 1.6; display: block; }
+    .invite-note { margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(184, 147, 82, 0.25); font-family: var(--fonte-editorial); font-style: italic; font-size: 0.92rem; color: var(--tinta-suave); }
+
+    .music-section { max-width: 540px; margin: 0 auto; text-align: center; }
+    .music-card {
+      display: inline-flex; flex-direction: column; align-items: center; gap: 10px; width: 100%; padding: 18px 22px;
+      border-radius: 8px; background: linear-gradient(180deg, rgba(255, 253, 250, 0.95) 0%, var(--cor-destaque-palido) 100%);
+      border: 1px solid rgba(184, 147, 82, 0.4);
+    }
+    .music-note { font-family: var(--fonte-editorial); font-style: italic; font-size: 0.92rem; color: var(--tinta-suave); }
+    .music-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 11px 24px;
+      border-radius: 999px; border: 1px solid rgba(184, 147, 82, 0.6); background: var(--creme-papel);
+      color: var(--cor-principal); font-family: var(--fonte-editorial); font-size: 0.95rem; font-weight: 600;
+      letter-spacing: 0.03em; text-decoration: none; box-shadow: 0 4px 12px rgba(24, 10, 14, 0.08);
+      transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+    }
+    .music-btn svg { width: 16px; height: 16px; color: var(--dourado-escuro); transition: color 0.25s ease; }
+    .music-btn:hover { background: var(--cor-principal); color: var(--creme-papel); border-color: var(--cor-principal); transform: translateY(-1px); box-shadow: 0 8px 20px rgba(24, 10, 14, 0.16); }
+    .music-btn:hover svg { color: var(--dourado-claro); }
+    .music-edit-hint { display: none; font-size: 0.76rem; color: var(--dourado-escuro); font-style: italic; }
+    body.is-editing .music-edit-hint { display: block; }
+    .music-section.is-hidden-music, .divider-for-music.is-empty { display: none; }
+    body.is-editing .music-section.is-hidden-music { display: block; opacity: 0.72; }
+    body.is-editing .divider-for-music.is-empty { display: flex; opacity: 0.45; }
+
+    .surprise-section { max-width: 600px; margin: 0 auto; text-align: center; }
+    .surprise-eyebrow { font-family: var(--fonte-editorial); font-size: 0.7rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--dourado-escuro); margin-bottom: 8px; display: inline-block; }
+    .surprise-teaser { font-size: 0.96rem; color: var(--tinta-suave); margin-bottom: 20px; }
+    .surprise-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 34px;
+      border-radius: 999px; border: 1px solid rgba(222, 195, 138, 0.58);
+      background: linear-gradient(135deg, var(--cor-principal-media) 0%, var(--cor-escura) 100%);
+      color: var(--creme-papel); font-family: var(--fonte-editorial); font-size: 1.02rem; letter-spacing: 0.04em;
+      cursor: pointer; box-shadow: 0 10px 26px rgba(20, 8, 12, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+    }
+    .surprise-btn:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 14px 32px rgba(20, 8, 12, 0.38), 0 0 0 4px rgba(184, 147, 82, 0.16); }
+    .surprise-btn:active { transform: translateY(0) scale(0.99); }
+    .surprise-hint-edit { display: none; margin-top: 10px; font-size: 0.78rem; color: var(--dourado-escuro); font-style: italic; }
+    body.is-editing .surprise-hint-edit { display: block; }
+    .surprise-panel { display: grid; grid-template-rows: 0fr; opacity: 0; margin-top: 0; transition: grid-template-rows 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease, margin-top 0.5s ease; }
+    .surprise-panel.is-revealed { grid-template-rows: 1fr; opacity: 1; margin-top: 24px; }
+    .surprise-panel-inner { overflow: hidden; }
+    .surprise-card {
+      position: relative;
+      background: radial-gradient(circle at 50% 0%, rgba(222, 195, 138, 0.22) 0%, transparent 65%), linear-gradient(155deg, var(--surpresa-topo) 0%, var(--surpresa-base) 100%);
+      color: var(--creme); border: 1px solid rgba(222, 195, 138, 0.58); border-radius: 8px;
+      padding: clamp(26px, 4.5vw, 36px) clamp(20px, 4vw, 34px);
+      box-shadow: 0 18px 40px rgba(16, 6, 10, 0.28), inset 0 0 0 6px rgba(255, 251, 247, 0.05);
+    }
+    .surprise-card-icon { width: 28px; height: 28px; color: var(--dourado-claro); margin-bottom: 10px; }
+    .surprise-card-title { font-family: var(--fonte-manuscrita); font-size: clamp(1.9rem, 4.5vw, 2.45rem); font-weight: 400; color: var(--dourado-claro); margin-bottom: 12px; line-height: 1.25; }
+    .surprise-card-text { font-size: 0.98rem; color: var(--creme-papel); line-height: 1.75; max-width: 480px; margin: 0 auto 18px; }
+    .surprise-voucher { display: inline-block; padding: 8px 18px; border-radius: 999px; border: 1px dashed rgba(222, 195, 138, 0.65); background: rgba(255, 251, 247, 0.08); font-family: var(--fonte-editorial); font-size: 0.85rem; letter-spacing: 0.06em; color: var(--dourado-claro); }
+    body.is-editing .surprise-card [data-editable-id] { background-color: rgba(255, 251, 247, 0.12); outline-color: rgba(222, 195, 138, 0.82); }
+    body.is-editing .surprise-card [data-editable-id]:focus { background-color: rgba(255, 251, 247, 0.22); outline-color: var(--dourado-claro); }
+
+    .signature-section { max-width: 600px; margin: 0 auto; text-align: center; padding-top: 4px; }
+    .signature-closing { font-family: var(--fonte-editorial); font-style: italic; font-size: 1.04rem; color: var(--tinta-suave); margin-bottom: 10px; }
+    .signature-name { font-family: var(--fonte-manuscrita); font-size: clamp(2.2rem, 5.5vw, 3.05rem); font-weight: 400; color: var(--cor-principal); line-height: 1.25; margin-bottom: 18px; }
+    .signature-ps { display: inline-block; padding-top: 14px; border-top: 1px solid rgba(184, 147, 82, 0.35); font-size: 0.9rem; font-style: italic; color: var(--tinta-suave); max-width: 470px; }
+
+    /* Modais & Toast */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 150; display: none; align-items: center; justify-content: center;
+      padding: 18px; background: rgba(14, 4, 8, 0.68); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+    }
+    .modal-overlay.is-open { display: flex; animation: surgirSuave 0.24s ease; }
+    .modal-box {
+      width: 100%; max-width: 440px; background: var(--creme-papel); border: 1px solid rgba(184, 147, 82, 0.62);
+      border-radius: 10px; padding: 26px 24px 22px; text-align: center; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+    .modal-title { font-family: var(--fonte-manuscrita); font-size: 2rem; font-weight: 400; color: var(--cor-principal); margin-bottom: 8px; line-height: 1.2; }
+    .modal-text { font-size: 0.92rem; color: var(--tinta-suave); margin-bottom: 18px; line-height: 1.55; }
+    .modal-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 16px; }
+    .btn-modal { padding: 10px 20px; border-radius: 999px; font-family: var(--fonte-texto); font-size: 0.85rem; font-weight: 500; cursor: pointer; transition: transform 0.18s ease, background-color 0.2s ease; }
+    .btn-modal:active { transform: scale(0.97); }
+    .btn-modal-cancel { background: transparent; border: 1px solid rgba(184, 147, 82, 0.55); color: var(--tinta); }
+    .btn-modal-cancel:hover { background: var(--cor-destaque-palido); }
+    .btn-modal-confirm { background: var(--cor-principal); border: 1px solid var(--cor-principal); color: var(--creme-papel); }
+    .btn-modal-confirm:hover { background: var(--cor-escura); }
+    .print-options { display: flex; flex-direction: column; gap: 9px; text-align: left; margin-top: 8px; }
+    .print-choice { display: flex; align-items: flex-start; gap: 11px; padding: 12px 14px; border-radius: 8px; border: 1.5px solid rgba(184, 147, 82, 0.34); background: #fff; cursor: pointer; transition: border-color 0.2s ease, background-color 0.2s ease; }
+    .print-choice:hover { border-color: var(--dourado); background: var(--cor-destaque-palido); }
+    .print-choice input { margin-top: 3px; accent-color: var(--cor-principal); cursor: pointer; }
+    .print-choice-title { display: block; font-size: 0.88rem; font-weight: 600; color: var(--tinta); margin-bottom: 2px; }
+    .print-choice-desc { display: block; font-size: 0.77rem; color: var(--tinta-suave); line-height: 1.4; }
+    .export-tips { text-align: left; background: var(--cor-destaque-palido); border: 1px solid rgba(184, 147, 82, 0.35); border-radius: 8px; padding: 12px 15px; font-size: 0.81rem; color: var(--tinta); line-height: 1.55; }
+    .export-tips li + li { margin-top: 6px; }
+    .export-tips ul { padding-left: 16px; }
+    .toast {
+      position: fixed; left: 50%; bottom: 24px; z-index: 200; transform: translate(-50%, 16px);
+      opacity: 0; pointer-events: none; padding: 11px 22px; border-radius: 999px;
+      background: var(--barra-bg); border: 1px solid rgba(222, 195, 138, 0.52); color: var(--creme-papel);
+      font-size: 0.85rem; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.44); max-width: 92vw; text-align: center;
+      transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .toast.is-shown { opacity: 1; transform: translate(-50%, 0); }
+    @keyframes surgirSuave { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    @media (max-width: 760px) {
+      .control-bar { border-radius: 18px; padding: 7px 8px; gap: 4px; }
+      .ctrl-btn { padding: 7px 10px; font-size: 0.76rem; gap: 5px; }
+      .ctrl-divider { display: none; }
+      .invite-grid { grid-template-columns: 1fr; }
+      .postal-card { padding: 66px 22px 54px; }
+      .corner-ornament { width: 48px; height: 48px; }
+      .cover-badge { padding: 0 32px; }
+      .preview-exit-btn { right: 12px; bottom: 12px; padding: 9px 14px; font-size: 0.78rem; }
+      .envelope-lang-wrap { top: 12px; right: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.15s !important; }
+      .ambient-hearts { display: none; }
+    }
+
+    @page { size: A4 portrait; margin: 11mm; }
+    @media print {
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      body { background: #fff !important; min-height: auto; }
+      .control-bar-wrap, .preview-exit-btn, .recipient-footer-actions, .studio-drawer, .studio-backdrop,
+      .ambient-hearts, .burst-layer, .envelope-overlay, .modal-overlay, .toast, .surprise-hint-edit,
+      .surprise-btn, .photo-edit-placeholder, .music-section, .divider-for-music { display: none !important; }
+      .page-shell { padding: 0 !important; min-height: auto; }
+      .postal-card {
+        opacity: 1 !important; transform: none !important; box-shadow: none !important; max-width: 100% !important;
+        border: 1.2pt solid var(--dourado) !important; border-radius: 0 !important; padding: 34px 40px 30px !important;
+        background-color: var(--creme-papel) !important; background-image: none !important;
+      }
+      .postal-inner-frame { inset: 10px; }
+      [data-editable-id] { outline: none !important; background: transparent !important; box-shadow: none !important; }
+      .section-divider { margin: 18px auto !important; }
+      .photo-section.no-photo, .divider-for-photo.is-empty { display: none !important; }
+      .photo-frame { transform: none !important; box-shadow: none !important; }
+      .photo-frame::before { display: none !important; }
+      .photo-img-wrap img { max-height: 240px !important; }
+      .invite-card, .surprise-section, .surprise-card, .photo-section, .signature-section { break-inside: avoid; page-break-inside: avoid; }
+      .cover-title { font-size: 2.65rem !important; }
+      body.print-with-surprise .surprise-panel { display: block !important; grid-template-rows: 1fr !important; opacity: 1 !important; margin-top: 8px !important; }
+      body.print-with-surprise .surprise-teaser { display: none !important; }
+      body.print-without-surprise .surprise-section, body.print-without-surprise .divider-before-surprise { display: none !important; }
+      body.print-only-surprise .cover-section, body.print-only-surprise .letter-section, body.print-only-surprise .photo-section,
+      body.print-only-surprise .invite-section, body.print-only-surprise .signature-section,
+      body.print-only-surprise .section-divider, body.print-only-surprise .surprise-teaser { display: none !important; }
+      body.print-only-surprise .postal-card { padding: 46px 42px !important; }
+      body.print-only-surprise .surprise-panel { display: block !important; grid-template-rows: 1fr !important; opacity: 1 !important; margin-top: 14px !important; }
+    }
+  </style>
+</head>
+<body class="envelope-active">
+
+  <!-- Sprite SVG -->
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="ornamento-canto" viewBox="0 0 100 100">
+        <path d="M4,86 L4,16 Q4,4 16,4 L86,4" fill="none" stroke="currentColor" stroke-width="1.15" opacity="0.72"/>
+        <path d="M10,66 Q10,10 66,10" fill="none" stroke="currentColor" stroke-width="0.75" opacity="0.48"/>
+        <path d="M14,52 Q24,24 52,14" fill="none" stroke="currentColor" stroke-width="0.95"/>
+        <path d="M27,29 C32,20 40,21 43,21 C40,27 34,31 27,29 Z" fill="var(--ornamento-folha)" fill-opacity="0.7" stroke="currentColor" stroke-width="0.8"/>
+        <path d="M29,27 C20,32 21,40 21,43 C27,40 31,34 29,27 Z" fill="var(--ornamento-folha)" fill-opacity="0.7" stroke="currentColor" stroke-width="0.8"/>
+        <path d="M43,19 C49,13 55,14 58,15 C54,20 49,22 43,19 Z" fill="none" stroke="currentColor" stroke-width="0.75"/>
+        <path d="M19,43 C13,49 14,55 15,58 C20,54 22,49 19,43 Z" fill="none" stroke="currentColor" stroke-width="0.75"/>
+        <circle cx="20" cy="20" r="6.5" fill="var(--ornamento-flor-bg)" stroke="var(--cor-principal)" stroke-width="0.85" opacity="0.9"/>
+        <path d="M17.5,20.5 C17.5,17.5 22.5,17 22.5,20 C22.5,22.8 18.8,23.2 18.2,21.2 C17.8,19.8 20.5,19 20.7,20.4" fill="none" stroke="var(--cor-principal)" stroke-width="0.85" stroke-linecap="round"/>
+        <circle cx="72" cy="10" r="1.4" fill="currentColor" opacity="0.75"/>
+        <circle cx="10" cy="72" r="1.4" fill="currentColor" opacity="0.75"/>
+      </symbol>
+      <symbol id="florao-titulo" viewBox="0 0 160 18">
+        <path d="M4,9 L66,9" stroke="currentColor" stroke-width="0.9" opacity="0.65"/>
+        <path d="M94,9 L156,9" stroke="currentColor" stroke-width="0.9" opacity="0.65"/>
+        <circle cx="62" cy="9" r="1.5" fill="currentColor" opacity="0.8"/>
+        <circle cx="98" cy="9" r="1.5" fill="currentColor" opacity="0.8"/>
+        <path d="M80,14.5 C80,14.5 72.5,10 72.5,5.8 C72.5,3.5 74.3,2 76.4,2 C78,2 79.3,3 80,4.2 C80.7,3 82,2 83.6,2 C85.7,2 87.5,3.5 87.5,5.8 C87.5,10 80,14.5 80,14.5 Z" fill="var(--cor-principal)" fill-opacity="0.88"/>
+      </symbol>
+      <symbol id="icone-coracao" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.7-9.6-9.1C.8 8 2.8 4.5 6.4 4.5c2 0 3.7 1.1 4.6 2.6.9-1.5 2.6-2.6 4.6-2.6 3.6 0 5.6 3.5 4 6.9-2.1 4.4-7.6 9.1-7.6 9.1z" fill="currentColor"/></symbol>
+      <symbol id="icone-calendario" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 3v4M8 3v4M3 10h18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+      <symbol id="icone-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icone-local" viewBox="0 0 24 24"><path d="M12 21s7-5.9 7-11a7 7 0 1 0-14 0c0 5.1 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+      <symbol id="icone-brilho" viewBox="0 0 24 24"><path d="M12 3l1.9 5.3L19.2 10l-5.3 1.9L12 17.2l-1.9-5.3L4.8 10l5.3-1.7L12 3zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+      <symbol id="icone-musica" viewBox="0 0 24 24"><path d="M9 18V6l11-2v12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="16" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+      <symbol id="icone-foto" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9.5" r="1.5" fill="currentColor"/><path d="M21 15l-5-5L5 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icone-paleta" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18h1.2a2.3 2.3 0 0 0 1.6-3.9 1.6 1.6 0 0 1 1.1-2.7H18a3 3 0 0 0 3-3c0-4.6-4-8.4-9-8.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7.8" cy="10.8" r="1.2" fill="currentColor"/><circle cx="10.5" cy="7.4" r="1.2" fill="currentColor"/><circle cx="14.7" cy="7.8" r="1.2" fill="currentColor"/></symbol>
+      <symbol id="icone-selo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="5.5" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2 2"/></symbol>
+      <symbol id="icone-idioma" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+      <symbol id="icone-editar" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icone-guardar" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M17 21v-8H7v8M7 3v5h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icone-descarregar" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icone-repor" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 3v5h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="icone-olho" viewBox="0 0 24 24"><path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+      <symbol id="icone-imprimir" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="14" width="12" height="7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="icone-envelope" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 6.5l9 6.5 9-6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="ambient-hearts" id="ambientHearts" aria-hidden="true"></div>
+  <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+
+  <!-- Ecrã de abertura (Envelope 3D) -->
+  <div class="envelope-overlay" id="envelopeOverlay" role="region" data-i18n-aria="envRegionAria" aria-label="Envelope de abertura do postal">
+    <!-- Seletor de idioma inicial (removido no ficheiro final exportado) -->
+    <div class="envelope-lang-wrap" id="envelopeLangWrap">
+      <div class="lang-pill" role="group" data-i18n-aria="langGroupAria" aria-label="Escolher idioma">
+        <button type="button" class="lang-pill-btn is-selected" data-lang-choice="pt">PT</button>
+        <button type="button" class="lang-pill-btn" data-lang-choice="en">EN</button>
+      </div>
+    </div>
+
+    <div class="envelope-intro-top">
+      <p class="envelope-eyebrow" data-i18n="envEyebrow">14 de Fevereiro · Uma Carta Especial</p>
+      <h2 class="envelope-heading" data-i18n="envHeading">Para ti, meu amor</h2>
+    </div>
+
+    <div class="envelope-stage" id="envelopeStage" data-i18n-title="envOpenBtn" title="Clica para abrir a carta">
+      <div class="envelope">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter-preview" aria-hidden="true">
+          <div class="letter-peek-title" data-i18n="envPeekTitle">Feliz Dia dos Namorados</div>
+          <div class="letter-peek-sub" data-i18n="envPeekSub">Feito com todo o carinho</div>
+        </div>
+        <div class="envelope-pocket envelope-pocket-left"></div>
+        <div class="envelope-pocket envelope-pocket-right"></div>
+        <div class="envelope-pocket envelope-pocket-bottom"></div>
+        <svg class="envelope-seams" viewBox="0 0 100 66" preserveAspectRatio="none" aria-hidden="true">
+          <polyline points="0,0 50,33 100,0" fill="none" stroke="#B89352" stroke-opacity="0.22" stroke-width="0.35"/>
+          <polyline points="0,66 50,32 100,66" fill="none" stroke="#B89352" stroke-opacity="0.38" stroke-width="0.4"/>
+        </svg>
+        <div class="envelope-flap">
+          <div class="flap-face flap-front">
+            <svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
+              <polyline points="0,0 50,59 100,0" fill="none" stroke="#B89352" stroke-opacity="0.48" stroke-width="0.5"/>
+            </svg>
+          </div>
+          <div class="flap-face flap-back"></div>
+        </div>
+        <button type="button" class="wax-seal" id="waxSeal" data-i18n-aria="envSealAria" aria-label="Abrir selo da carta">
+          <svg id="waxSealHeart" aria-hidden="true"><use href="#icone-coracao"/></svg>
+          <span id="waxSealInitials" class="seal-monogram-text hidden-el" aria-hidden="true">A &amp; M</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="envelope-actions">
+      <button type="button" class="btn-open-envelope" id="btnOpenEnvelope" data-i18n="envOpenBtn">Clica para abrir a carta</button>
+      <button type="button" class="btn-skip-intro" id="btnSkipIntro" data-i18n="envSkipBtn">Saltar animação</button>
+    </div>
+  </div>
+
+  <!-- Painel lateral "Estilo & Extras" -->
+  <div class="studio-backdrop" id="studioBackdrop" aria-hidden="true"></div>
+  <aside class="studio-drawer" id="studioDrawer" role="dialog" aria-modal="true" data-i18n-aria="studioAria" aria-label="Personalizar estilo, selo, foto e música">
+    <div class="studio-header">
+      <h2 class="studio-title" data-i18n="studioTitle">Estilo &amp; Extras</h2>
+      <button type="button" class="studio-close" id="btnFecharStudio" data-i18n-aria="closeAria" aria-label="Fechar painel">&times;</button>
+    </div>
+    <div class="studio-body">
+      <!-- 0. Idioma -->
+      <div class="studio-group">
+        <div class="studio-group-label">
+          <svg aria-hidden="true"><use href="#icone-idioma"/></svg>
+          <span data-i18n="langSectionLabel">Idioma / Language</span>
+        </div>
+        <div class="segmented-ctrl" role="group" data-i18n-aria="langGroupAria" aria-label="Escolher idioma">
+          <button type="button" class="segmented-btn is-selected" data-lang-choice="pt">Português</button>
+          <button type="button" class="segmented-btn" data-lang-choice="en">English</button>
+        </div>
+        <p class="studio-help" data-i18n="langHelp">As tuas edições em português e inglês ficam guardadas em separado para nada se perder ao alternar.</p>
+      </div>
+
+      <!-- 1. Paleta -->
+      <div class="studio-group">
+        <div class="studio-group-label">
+          <svg aria-hidden="true"><use href="#icone-paleta"/></svg>
+          <span data-i18n="paletteSectionLabel">Paleta de Cores</span>
+        </div>
+        <div class="palette-grid" id="paletteGrid">
+          <button type="button" class="palette-option is-selected" data-theme-choice="bordo">
+            <span class="palette-swatches"><span style="background:#6B1321"></span><span style="background:#EED5D6"></span><span style="background:#B89352"></span></span>
+            <span class="palette-name" data-i18n="themeBordo">Bordô Clássico</span>
+          </button>
+          <button type="button" class="palette-option" data-theme-choice="blush">
+            <span class="palette-swatches"><span style="background:#8E4456"></span><span style="background:#F3D9DE"></span><span style="background:#BE8B73"></span></span>
+            <span class="palette-name" data-i18n="themeBlush">Rosa Blush</span>
+          </button>
+          <button type="button" class="palette-option" data-theme-choice="esmeralda">
+            <span class="palette-swatches"><span style="background:#164B3F"></span><span style="background:#D6E6DF"></span><span style="background:#B89352"></span></span>
+            <span class="palette-name" data-i18n="themeEsmeralda">Esmeralda &amp; Ouro</span>
+          </button>
+          <button type="button" class="palette-option" data-theme-choice="noite">
+            <span class="palette-swatches"><span style="background:#1C3152"></span><span style="background:#DAE3EF"></span><span style="background:#C09950"></span></span>
+            <span class="palette-name" data-i18n="themeNoite">Azul-Noite &amp; Ouro</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 2. Selo de cera -->
+      <div class="studio-group">
+        <div class="studio-group-label">
+          <svg aria-hidden="true"><use href="#icone-selo"/></svg>
+          <span data-i18n="sealSectionLabel">Selo de Cera do Envelope</span>
+        </div>
+        <div class="seal-studio-row">
+          <div class="seal-mini-preview" aria-hidden="true">
+            <svg id="miniSealHeart"><use href="#icone-coracao"/></svg>
+            <span id="miniSealInitials" class="seal-monogram-text hidden-el">A &amp; M</span>
+          </div>
+          <div style="flex:1">
+            <div class="segmented-ctrl" role="group" data-i18n-aria="sealTypeAria" aria-label="Tipo de selo">
+              <button type="button" class="segmented-btn is-selected" data-seal-mode="heart" data-i18n="sealHeart">Coração</button>
+              <button type="button" class="segmented-btn" data-seal-mode="initials" data-i18n="sealInitials">Iniciais</button>
+            </div>
+            <div class="studio-field hidden-el" id="sealInitialsField">
+              <label for="inputSealInitials" data-i18n="sealInitialsLabel">Letras no selo (até 5 caracteres)</label>
+              <input type="text" id="inputSealInitials" class="studio-input" maxlength="5" value="A & M" data-i18n-placeholder="sealPlaceholder" placeholder="Ex.: A & M">
+            </div>
+          </div>
+        </div>
+        <p class="studio-help" data-i18n-html="sealHelpHtml">Clica em <strong>Envelope</strong> na barra superior para ver o novo selo em tamanho real.</p>
+      </div>
+
+      <!-- 3. Foto do casal -->
+      <div class="studio-group">
+        <div class="studio-group-label">
+          <svg aria-hidden="true"><use href="#icone-foto"/></svg>
+          <span data-i18n="photoSectionLabel">Foto do Casal (Opcional)</span>
+        </div>
+        <input type="file" id="inputFoto" accept="image/*" class="hidden-el">
+        <div class="studio-btn-row" style="margin-top:0">
+          <button type="button" class="studio-btn primary" id="btnEscolherFoto">
+            <svg aria-hidden="true"><use href="#icone-foto"/></svg>
+            <span id="lblEscolherFoto">Carregar foto</span>
+          </button>
+          <button type="button" class="studio-btn danger hidden-el" id="btnRemoverFoto" data-i18n="photoRemove">Remover</button>
+        </div>
+        <div class="studio-field hidden-el" id="fotoEstiloWrap">
+          <label data-i18n="photoFrameLabel">Moldura da fotografia</label>
+          <div class="segmented-ctrl" role="group" data-i18n-aria="photoFrameAria" aria-label="Estilo da moldura da foto">
+            <button type="button" class="segmented-btn is-selected" data-photo-style="polaroid" data-i18n="photoPolaroid">Polaroid</button>
+            <button type="button" class="segmented-btn" data-photo-style="oval" data-i18n="photoOval">Moldura Oval</button>
+          </div>
+        </div>
+        <p class="studio-help" data-i18n="photoHelp">A imagem é otimizada automaticamente e embutida dentro do ficheiro HTML final (sem precisar de internet ou links externos).</p>
+      </div>
+
+      <!-- 4. Música -->
+      <div class="studio-group">
+        <div class="studio-group-label">
+          <svg aria-hidden="true"><use href="#icone-musica"/></svg>
+          <span data-i18n="musicSectionLabel">Botão "A Nossa Música" (Opcional)</span>
+        </div>
+        <div class="studio-toggle-row">
+          <span data-i18n="musicToggleLabel">Mostrar botão de música na carta</span>
+          <label class="toggle-switch">
+            <input type="checkbox" id="toggleMusica">
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div id="musicaCamposWrap" class="hidden-el">
+          <div class="studio-field" style="margin-top:4px">
+            <label for="inputMusicaUrl" data-i18n="musicUrlLabel">Link (Spotify, YouTube, Apple Music…)</label>
+            <input type="url" id="inputMusicaUrl" class="studio-input" placeholder="https://open.spotify.com/track/...">
+          </div>
+          <div class="studio-field">
+            <label for="inputMusicaLabel" data-i18n="musicBtnTextLabel">Texto do botão</label>
+            <input type="text" id="inputMusicaLabel" class="studio-input" value="Ouvir a nossa música" data-i18n-placeholder="musicBtnPlaceholder" placeholder="Ex.: Ouvir a nossa música">
+          </div>
+          <p class="studio-help" data-i18n="musicHelp">Se deixares o link vazio, o botão é automaticamente escondido no ficheiro final.</p>
+        </div>
+      </div>
+    </div>
+    <div class="studio-footer">
+      <button type="button" class="studio-btn" id="btnStudioEnvelope" data-i18n="studioPreviewEnv">Ver Envelope</button>
+      <button type="button" class="studio-btn primary" id="btnStudioConcluir" data-i18n="studioDone">Aplicar e Fechar</button>
+    </div>
+  </aside>
+
+  <!-- Conteúdo principal -->
+  <main class="page-shell">
+    <div class="control-bar-wrap" id="controlBarWrap">
+      <nav class="control-bar" data-i18n-aria="controlBarAria" aria-label="Controlos de edição do postal">
+        <div class="lang-pill" role="group" data-i18n-aria="langGroupAria" aria-label="Escolher idioma">
+          <button type="button" class="lang-pill-btn is-selected" data-lang-choice="pt">PT</button>
+          <button type="button" class="lang-pill-btn" data-lang-choice="en">EN</button>
+        </div>
+        <div class="ctrl-divider" aria-hidden="true"></div>
+        <button type="button" class="ctrl-btn" id="btnEditar" aria-pressed="false" data-i18n-title="btnEditTitle" title="Ativar ou concluir edição dos textos">
+          <svg aria-hidden="true"><use href="#icone-editar"/></svg>
+          <span id="lblEditar">Editar</span>
+        </button>
+        <button type="button" class="ctrl-btn" id="btnPersonalizar" data-i18n-title="btnStyleTitle" title="Idioma, cores, iniciais do selo, foto e música">
+          <svg aria-hidden="true"><use href="#icone-paleta"/></svg>
+          <span data-i18n="btnStyle">Estilo &amp; Extras</span>
+        </button>
+        <button type="button" class="ctrl-btn btn-save" id="btnGuardar" data-i18n-title="btnSaveTitle" title="Guardar rascunho neste navegador">
+          <svg aria-hidden="true"><use href="#icone-guardar"/></svg>
+          <span data-i18n="btnSave">Guardar</span>
+        </button>
+        <div class="ctrl-divider" aria-hidden="true"></div>
+        <button type="button" class="ctrl-btn btn-export" id="btnDescarregarFinal" data-i18n-title="btnExportTitle" title="Exportar ficheiro HTML limpo e pronto a enviar">
+          <svg aria-hidden="true"><use href="#icone-descarregar"/></svg>
+          <span data-i18n="btnExport">Descarregar Final</span>
+        </button>
+        <div class="ctrl-divider" aria-hidden="true"></div>
+        <button type="button" class="ctrl-btn" id="btnPrevisualizar" data-i18n-title="btnPreviewTitle" title="Pré-visualizar sem controlos de edição">
+          <svg aria-hidden="true"><use href="#icone-olho"/></svg>
+          <span data-i18n="btnPreview">Pré-visualizar</span>
+        </button>
+        <button type="button" class="ctrl-btn" id="btnImprimir" data-i18n-title="btnPrintTitle" title="Imprimir ou guardar como PDF">
+          <svg aria-hidden="true"><use href="#icone-imprimir"/></svg>
+          <span>PDF</span>
+        </button>
+        <button type="button" class="ctrl-btn" id="btnReverAbertura" data-i18n-title="btnEnvTitle" title="Rever animação do envelope">
+          <svg aria-hidden="true"><use href="#icone-envelope"/></svg>
+          <span data-i18n="btnEnv">Envelope</span>
+        </button>
+        <button type="button" class="ctrl-btn" id="btnRepor" data-i18n-title="btnResetTitle" data-i18n-aria="btnResetAria" title="Repor os textos e estilo originais" aria-label="Repor original">
+          <svg aria-hidden="true"><use href="#icone-repor"/></svg>
+        </button>
+      </nav>
+      <div class="edit-banner" role="status" aria-live="polite" data-i18n-html="editBannerHtml">
+        Modo de edição ativo — clica em qualquer texto para o personalizar. Quando estiver pronto, carrega em <strong>Descarregar Final</strong>.
+      </div>
+    </div>
+
+    <button type="button" class="preview-exit-btn" id="btnSairPrevisualizar" data-i18n-aria="exitPreviewBtn" aria-label="Sair da pré-visualização">
+      <svg aria-hidden="true"><use href="#icone-editar"/></svg>
+      <span data-i18n="exitPreviewBtn">Sair da pré-visualização</span>
+    </button>
+
+    <!-- Postal -->
+    <article class="postal-card" id="postalCard">
+      <div class="postal-inner-frame" aria-hidden="true"></div>
+      <svg class="corner-ornament corner-tl" aria-hidden="true"><use href="#ornamento-canto"/></svg>
+      <svg class="corner-ornament corner-tr" aria-hidden="true"><use href="#ornamento-canto"/></svg>
+      <svg class="corner-ornament corner-bl" aria-hidden="true"><use href="#ornamento-canto"/></svg>
+      <svg class="corner-ornament corner-br" aria-hidden="true"><use href="#ornamento-canto"/></svg>
+
+      <!-- 1. Capa -->
+      <header class="cover-section">
+        <div class="cover-badge">
+          <span class="cover-eyebrow" data-editable-id="capa-etiqueta" data-single-line="true" data-i18n-placeholder="phCapaEtiqueta" data-placeholder="Data ou subtítulo superior">14 de Fevereiro · Dia dos Namorados</span>
+        </div>
+        <h1 class="cover-title" data-editable-id="capa-titulo" data-single-line="true" data-i18n-placeholder="phCapaTitulo" data-placeholder="Título principal do postal">Feliz Dia dos Namorados, meu amor ❤️</h1>
+        <svg class="cover-flourish" aria-hidden="true"><use href="#florao-titulo"/></svg>
+        <p class="cover-subtitle" data-editable-id="capa-subtitulo" data-single-line="false" data-i18n-placeholder="phCapaSubtitulo" data-placeholder="Escreve uma frase especial de abertura...">Há momentos que o tempo nunca apaga — e tu és a parte mais bonita de todos eles.</p>
+      </header>
+
+      <div class="section-divider" aria-hidden="true"><svg><use href="#icone-coracao"/></svg></div>
+
+      <!-- 2. Mensagem pessoal -->
+      <section class="letter-section" data-i18n-aria="letterSectionAria" aria-label="Mensagem pessoal">
+        <h2 class="letter-greeting" data-editable-id="carta-saudacao" data-single-line="true" data-i18n-placeholder="phCartaSaudacao" data-placeholder="Saudação inicial...">Meu amor,</h2>
+        <div class="letter-body" data-editable-id="carta-corpo" data-single-line="false" data-i18n-placeholder="phCartaCorpo" data-placeholder="Escreve aqui a tua carta de amor...">
+          <p>Às vezes dou por mim a sorrir sem razão aparente, e percebo logo que estavas a passar pelos meus pensamentos. Entre a correria dos dias, as pequenas conversas e os silêncios confortáveis, transformaste o comum em extraordinário.</p>
+          <p>Adoro a forma como me ouves, a calma que o teu abraço traz e a luz que espalhas por onde passas. Contigo aprendi que amar não é apenas viver grandes ocasiões — é escolher a mesma pessoa em cada pequeno detalhe da vida.</p>
+          <p>Hoje só queria parar o relógio por um instante para te lembrar o quanto significas para mim e como sou feliz por caminhar ao teu lado.</p>
+        </div>
+      </section>
+
+      <div class="section-divider divider-for-photo is-empty" id="dividerFoto" aria-hidden="true"><svg><use href="#icone-coracao"/></svg></div>
+
+      <!-- 2B. Foto do casal -->
+      <section class="photo-section no-photo" id="fotoSecao" data-i18n-aria="photoSectionAria" aria-label="Fotografia especial">
+        <div class="photo-edit-placeholder">
+          <span data-i18n="photoPlaceholderText">Espaço opcional para uma fotografia do casal.</span>
+          <button type="button" class="studio-btn primary" id="btnPlaceholderFoto">
+            <svg aria-hidden="true"><use href="#icone-foto"/></svg>
+            <span data-i18n="photoAddBtn">Adicionar fotografia</span>
+          </button>
+        </div>
+        <div class="photo-display-wrap">
+          <figure class="photo-frame" id="photoFrame">
+            <div class="photo-img-wrap">
+              <img id="fotoPreview" data-i18n-alt="photoAlt" alt="Um dos nossos momentos favoritos">
+            </div>
+            <figcaption class="photo-caption" data-editable-id="foto-legenda" data-single-line="true" data-i18n-placeholder="phFotoLegenda" data-placeholder="Escreve uma legenda carinhosa...">Um dos meus momentos favoritos contigo</figcaption>
+          </figure>
+          <p class="photo-oval-caption" id="fotoLegendaOval" aria-hidden="true">Um dos meus momentos favoritos contigo</p>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"><svg><use href="#icone-coracao"/></svg></div>
+
+      <!-- 3. Convite especial -->
+      <section class="invite-section" data-i18n-aria="inviteSectionAria" aria-label="Convite especial">
+        <div class="invite-card">
+          <span class="invite-eyebrow" data-editable-id="convite-etiqueta" data-single-line="true" data-i18n-placeholder="phConviteEtiqueta" data-placeholder="Etiqueta do convite">Reserva a Data</span>
+          <h2 class="invite-title" data-editable-id="convite-titulo" data-single-line="true" data-i18n-placeholder="phConviteTitulo" data-placeholder="Título do convite">Um Convite Especial</h2>
+          <p class="invite-intro" data-editable-id="convite-intro" data-single-line="false" data-i18n-placeholder="phConviteIntro" data-placeholder="Frase introdutória do convite...">Preparei um momento pensado ao detalhe, só para nós dois. Aceitas este encontro?</p>
+          <div class="invite-grid">
+            <div class="invite-item">
+              <div class="invite-item-head"><svg aria-hidden="true"><use href="#icone-calendario"/></svg><span data-i18n="inviteLabelDate">Data</span></div>
+              <span class="invite-value" data-editable-id="convite-data" data-single-line="true" data-i18n-placeholder="phConviteData" data-placeholder="Ex.: Domingo, 14 de fevereiro de 2027">Domingo, 14 de fevereiro de 2027</span>
+            </div>
+            <div class="invite-item">
+              <div class="invite-item-head"><svg aria-hidden="true"><use href="#icone-relogio"/></svg><span data-i18n="inviteLabelTime">Hora</span></div>
+              <span class="invite-value" data-editable-id="convite-hora" data-single-line="true" data-i18n-placeholder="phConviteHora" data-placeholder="Ex.: 20:00">20:00</span>
+            </div>
+            <div class="invite-item full-width">
+              <div class="invite-item-head"><svg aria-hidden="true"><use href="#icone-local"/></svg><span data-i18n="inviteLabelLocation">Local</span></div>
+              <span class="invite-value" data-editable-id="convite-local" data-single-line="false" data-i18n-placeholder="phConviteLocal" data-placeholder="Nome e morada do restaurante ou sítio especial">Restaurante à luz das velas · Centro Histórico</span>
+            </div>
+            <div class="invite-item full-width">
+              <div class="invite-item-head"><svg aria-hidden="true"><use href="#icone-brilho"/></svg><span data-i18n="inviteLabelPlan">Plano do Dia</span></div>
+              <span class="invite-value" data-editable-id="convite-plano" data-single-line="false" data-i18n-placeholder="phConvitePlano" data-placeholder="Descreve o plano que preparaste...">Começamos com um passeio tranquilo ao pôr do sol, seguido de um jantar íntimo sem pressas, um brinde especial e a nossa sobremesa favorita.</span>
+            </div>
+          </div>
+          <p class="invite-note" data-editable-id="convite-nota" data-single-line="false" data-i18n-placeholder="phConviteNota" data-placeholder="Uma nota opcional (ex.: código de vestuário)...">Pequena sugestão: traz o teu sorriso mais bonito — do resto trato eu.</p>
+        </div>
+      </section>
+
+      <div class="section-divider divider-for-music is-empty" id="dividerMusica" aria-hidden="true"><svg><use href="#icone-coracao"/></svg></div>
+
+      <!-- 3B. A nossa música -->
+      <section class="music-section is-hidden-music" id="musicaSecao" data-i18n-aria="musicAria" aria-label="Banda sonora especial">
+        <div class="music-card">
+          <p class="music-note" data-editable-id="musica-nota" data-single-line="true" data-i18n-placeholder="phMusicaNota" data-placeholder="Frase sobre a canção...">A canção que me faz sempre lembrar de ti</p>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="music-btn" id="musicLinkBtn">
+            <svg aria-hidden="true"><use href="#icone-musica"/></svg>
+            <span id="musicLinkLabel">Ouvir a nossa música</span>
+          </a>
+          <span class="music-edit-hint" data-i18n-html="musicEditHintHtml">Define o link e o texto deste botão em <strong>Estilo &amp; Extras</strong>.</span>
+        </div>
+      </section>
+
+      <div class="section-divider divider-before-surprise" id="dividerSurpresa" aria-hidden="true"><svg><use href="#icone-coracao"/></svg></div>
+
+      <!-- 4. Surpresa final -->
+      <section class="surprise-section" id="surpresaSecao" data-i18n-aria="surpriseSectionAria" aria-label="Surpresa final">
+        <span class="surprise-eyebrow" data-editable-id="surpresa-etiqueta" data-single-line="true" data-i18n-placeholder="phSurpresaEtiqueta" data-placeholder="Etiqueta da surpresa">Guardado só para ti</span>
+        <p class="surprise-teaser" data-editable-id="surpresa-teaser" data-single-line="false" data-i18n-placeholder="phSurpresaTeaser" data-placeholder="Pequena frase antes do botão...">Antes de fechares esta carta, há ainda uma pequena surpresa à tua espera...</p>
+        <button type="button" class="surprise-btn" id="btnSurpresa" aria-expanded="false" aria-controls="surpresaPainel">
+          <span id="lblBotaoSurpresa">Abre a tua surpresa ❤️</span>
+        </button>
+        <p class="surprise-hint-edit" data-i18n="surpriseEditHint">(No modo de edição, a surpresa fica aberta para poderes alterá-la. Fora da edição, volta a ficar escondida atrás do botão.)</p>
+        <div class="surprise-panel" id="surpresaPainel">
+          <div class="surprise-panel-inner">
+            <div class="surprise-card">
+              <svg class="surprise-card-icon" aria-hidden="true"><use href="#icone-brilho"/></svg>
+              <h3 class="surprise-card-title" data-editable-id="surpresa-titulo" data-single-line="true" data-i18n-placeholder="phSurpresaTitulo" data-placeholder="Título da surpresa...">Uma pequena surpresa para nós</h3>
+              <div class="surprise-card-text" data-editable-id="surpresa-mensagem" data-single-line="false" data-i18n-placeholder="phSurpresaMensagem" data-placeholder="Escreve aqui a mensagem secreta...">
+                <p>Reservei uma escapadinha romântica de fim de semana só para nós dois. Sem alarmes, sem rotinas — apenas boa companhia, vistas bonitas e tempo para criar novas memórias juntos.</p>
+              </div>
+              <span class="surprise-voucher" data-editable-id="surpresa-vale" data-single-line="true" data-i18n-placeholder="phSurpresaVale" data-placeholder="Vale ou detalhe final...">Vale: Um fim de semana inesquecível a dois · Em breve</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"><svg><use href="#icone-coracao"/></svg></div>
+
+      <!-- 5. Assinatura -->
+      <footer class="signature-section">
+        <p class="signature-closing" data-editable-id="assinatura-fecho" data-single-line="true" data-i18n-placeholder="phAssinaturaFecho" data-placeholder="Frase de despedida...">Com todo o meu amor, hoje e sempre,</p>
+        <p class="signature-name" data-editable-id="assinatura-nome" data-single-line="true" data-i18n-placeholder="phAssinaturaNome" data-placeholder="O teu nome">O teu nome</p>
+        <p class="signature-ps" data-editable-id="assinatura-ps" data-single-line="false" data-i18n-placeholder="phAssinaturaPs" data-placeholder="Frase final carinhosa (P.S.)...">P.S. A vida é infinitamente mais bonita contigo por perto.</p>
+      </footer>
+    </article>
+
+    <!-- Ações do destinatário (apenas no ficheiro final exportado) -->
+    <div class="recipient-footer-actions hidden-el" id="recipientFooterActions">
+      <button type="button" class="recipient-pill-btn" id="btnRecipEnvelope">
+        <svg aria-hidden="true"><use href="#icone-envelope"/></svg>
+        <span data-i18n="recipEnvelope">Rever envelope</span>
+      </button>
+      <button type="button" class="recipient-pill-btn" id="btnRecipPDF">
+        <svg aria-hidden="true"><use href="#icone-imprimir"/></svg>
+        <span data-i18n="recipPdf">Guardar em PDF</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- Modal: Repor -->
+  <div class="modal-overlay" id="modalRepor" role="dialog" aria-modal="true" aria-labelledby="modalReporTitulo">
+    <div class="modal-box">
+      <h3 class="modal-title" id="modalReporTitulo" data-i18n="modalResetTitle">Repor postal original?</h3>
+      <p class="modal-text" data-i18n="modalResetText">Os textos personalizados, tema, iniciais do selo, foto e link de música guardados neste navegador serão repostos para os valores iniciais.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn-modal btn-modal-cancel" id="btnCancelarRepor" data-i18n="btnCancel">Cancelar</button>
+        <button type="button" class="btn-modal btn-modal-confirm" id="btnConfirmarRepor" data-i18n="btnResetConfirm">Repor original</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Imprimir / PDF -->
+  <div class="modal-overlay" id="modalImprimir" role="dialog" aria-modal="true" aria-labelledby="modalImprimirTitulo">
+    <div class="modal-box">
+      <h3 class="modal-title" id="modalImprimirTitulo" data-i18n="modalPrintTitle">Imprimir ou Guardar PDF</h3>
+      <p class="modal-text" data-i18n="modalPrintText">Escolhe exatamente o que queres incluir na versão impressa ou no PDF:</p>
+      <div class="print-options" role="radiogroup" data-i18n-aria="printOptionsAria" aria-label="Opções de impressão">
+        <label class="print-choice">
+          <input type="radio" name="printMode" value="with-surprise" checked>
+          <span>
+            <span class="print-choice-title" data-i18n="printOpt1Title">Carta completa com surpresa revelada</span>
+            <span class="print-choice-desc" data-i18n="printOpt1Desc">Inclui a capa, carta, foto, convite, assinatura e a mensagem secreta com o vale visíveis.</span>
+          </span>
+        </label>
+        <label class="print-choice">
+          <input type="radio" name="printMode" value="without-surprise">
+          <span>
+            <span class="print-choice-title" data-i18n="printOpt2Title">Carta sem surpresa (manter mistério)</span>
+            <span class="print-choice-desc" data-i18n="printOpt2Desc">Oculta a secção da surpresa — ideal para entregar em mãos antes de revelar o segredo.</span>
+          </span>
+        </label>
+        <label class="print-choice">
+          <input type="radio" name="printMode" value="only-surprise">
+          <span>
+            <span class="print-choice-title" data-i18n="printOpt3Title">Apenas o cartão / vale da surpresa</span>
+            <span class="print-choice-desc" data-i18n="printOpt3Desc">Imprime só a caixa da surpresa destacada para acompanhar um presente físico.</span>
+          </span>
+        </label>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-modal btn-modal-cancel" id="btnCancelarImprimir" data-i18n="btnCancel">Cancelar</button>
+        <button type="button" class="btn-modal btn-modal-confirm" id="btnConfirmarImprimir" data-i18n="btnPrintConfirm">Imprimir / PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Exportado -->
+  <div class="modal-overlay" id="modalExportado" role="dialog" aria-modal="true" aria-labelledby="modalExportadoTitulo">
+    <div class="modal-box">
+      <h3 class="modal-title" id="modalExportadoTitulo" data-i18n="modalExportTitle">Versão final pronta! ❤️</h3>
+      <p class="modal-text" id="modalExportadoDesc" data-i18n-html="modalExportDescHtml">O ficheiro <strong>carta-dia-dos-namorados-final.html</strong> foi descarregado já sem barra de edição, com todos os teus textos, cores, selo, foto e música fixos lá dentro.</p>
+      <div class="export-tips" data-i18n-html="modalExportTipsHtml">
+        <strong>Como enviar ao teu amor:</strong>
+        <ul>
+          <li><strong>Computador / E-mail:</strong> basta enviar o ficheiro <code>.html</code> descarregado — abre com duplo clique em qualquer navegador.</li>
+          <li><strong>Telemóvel (WhatsApp):</strong> alguns visualizadores de anexos bloqueiam animações. Para abrir como um site interativo no telemóvel, carrega o ficheiro num alojamento gratuito de páginas estáticas (ex.: <em>Netlify Drop</em>) e envia o link!</li>
+        </ul>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-modal btn-modal-confirm" id="btnFecharExportado" data-i18n="btnExportDone">Perfeito, obrigado!</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script id="appScript">
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY = 'postal_namorados_etsy_v3';
+      const LEGACY_STORAGE_KEY = 'postal_namorados_etsy_v2';
+
+      const THEME_META_COLORS = { bordo: '#2A060E', blush: '#3B1A24', esmeralda: '#071E19', noite: '#091221' };
+      const THEME_BURST_COLORS = {
+        bordo: ['#8C1D30', '#C45568', '#DEC38A', '#B89352', '#EED5D6'],
+        blush: ['#A15568', '#D38B9B', '#E6C1AE', '#BE8B73', '#F3D9DE'],
+        esmeralda: ['#1F5E50', '#4A8E7D', '#E1C88F', '#B89352', '#D6E6DF'],
+        noite: ['#27416B', '#5473A4', '#E6CB8E', '#C09950', '#DAE3EF']
+      };
+
+      const I18N = {
+        pt: {
+          htmlLang: 'pt-PT',
+          exportFilename: 'carta-dia-dos-namorados-final.html',
+          defaultMusicLabel: 'Ouvir a nossa música',
+          surpriseOpen: 'Abre a tua surpresa ❤️',
+          surpriseClose: 'Esconder surpresa',
+          envRegionAria: 'Envelope de abertura do postal',
+          langGroupAria: 'Escolher idioma',
+          envEyebrow: '14 de Fevereiro · Uma Carta Especial',
+          envHeading: 'Para ti, meu amor',
+          envPeekTitle: 'Feliz Dia dos Namorados',
+          envPeekSub: 'Feito com todo o carinho',
+          envSealAria: 'Abrir selo da carta',
+          envOpenBtn: 'Clica para abrir a carta',
+          envSkipBtn: 'Saltar animação',
+          studioAria: 'Personalizar idioma, estilo, selo, foto e música',
+          studioTitle: 'Estilo & Extras',
+          closeAria: 'Fechar painel',
+          langSectionLabel: 'Idioma / Language',
+          langHelp: 'As tuas edições em português e inglês ficam guardadas em separado para nada se perder ao alternar.',
+          paletteSectionLabel: 'Paleta de Cores',
+          themeBordo: 'Bordô Clássico',
+          themeBlush: 'Rosa Blush',
+          themeEsmeralda: 'Esmeralda & Ouro',
+          themeNoite: 'Azul-Noite & Ouro',
+          sealSectionLabel: 'Selo de Cera do Envelope',
+          sealTypeAria: 'Tipo de selo',
+          sealHeart: 'Coração',
+          sealInitials: 'Iniciais',
+          sealInitialsLabel: 'Letras no selo (até 5 caracteres)',
+          sealPlaceholder: 'Ex.: A & M',
+          sealHelpHtml: 'Clica em <strong>Envelope</strong> na barra superior para ver o novo selo em tamanho real.',
+          photoSectionLabel: 'Foto do Casal (Opcional)',
+          photoUpload: 'Carregar foto',
+          photoChange: 'Trocar foto',
+          photoRemove: 'Remover',
+          photoFrameLabel: 'Moldura da fotografia',
+          photoFrameAria: 'Estilo da moldura da foto',
+          photoPolaroid: 'Polaroid',
+          photoOval: 'Moldura Oval',
+          photoHelp: 'A imagem é otimizada automaticamente e embutida dentro do ficheiro HTML final (sem precisar de internet ou links externos).',
+          musicSectionLabel: 'Botão "A Nossa Música" (Opcional)',
+          musicToggleLabel: 'Mostrar botão de música na carta',
+          musicUrlLabel: 'Link (Spotify, YouTube, Apple Music…)',
+          musicBtnTextLabel: 'Texto do botão',
+          musicBtnPlaceholder: 'Ex.: Ouvir a nossa música',
+          musicHelp: 'Se deixares o link vazio, o botão é automaticamente escondido no ficheiro final.',
+          studioPreviewEnv: 'Ver Envelope',
+          studioDone: 'Aplicar e Fechar',
+          controlBarAria: 'Controlos de edição do postal',
+          btnEdit: 'Editar',
+          btnDone: 'Concluir',
+          btnEditTitle: 'Ativar ou concluir edição dos textos',
+          btnStyle: 'Estilo & Extras',
+          btnStyleTitle: 'Idioma, cores, iniciais do selo, foto e música',
+          btnSave: 'Guardar',
+          btnSaveTitle: 'Guardar rascunho neste navegador',
+          btnExport: 'Descarregar Final',
+          btnExportTitle: 'Exportar ficheiro HTML limpo e pronto a enviar',
+          btnPreview: 'Pré-visualizar',
+          btnPreviewTitle: 'Pré-visualizar sem controlos de edição',
+          btnPrintTitle: 'Imprimir ou guardar como PDF',
+          btnEnv: 'Envelope',
+          btnEnvTitle: 'Rever animação do envelope',
+          btnResetTitle: 'Repor os textos e estilo originais',
+          btnResetAria: 'Repor original',
+          editBannerHtml: 'Modo de edição ativo — clica em qualquer texto para o personalizar. Quando estiver pronto, carrega em <strong>Descarregar Final</strong>.',
+          exitPreviewBtn: 'Sair da pré-visualização',
+          letterSectionAria: 'Mensagem pessoal',
+          photoSectionAria: 'Fotografia especial',
+          photoPlaceholderText: 'Espaço opcional para uma fotografia do casal.',
+          photoAddBtn: 'Adicionar fotografia',
+          photoAlt: 'Um dos nossos momentos favoritos',
+          inviteSectionAria: 'Convite especial',
+          inviteLabelDate: 'Data',
+          inviteLabelTime: 'Hora',
+          inviteLabelLocation: 'Local',
+          inviteLabelPlan: 'Plano do Dia',
+          musicAria: 'Banda sonora especial',
+          musicEditHintHtml: 'Define o link e o texto deste botão em <strong>Estilo &amp; Extras</strong>.',
+          surpriseSectionAria: 'Surpresa final',
+          surpriseEditHint: '(No modo de edição, a surpresa fica aberta para poderes alterá-la. Fora da edição, volta a ficar escondida atrás do botão.)',
+          recipEnvelope: 'Rever envelope',
+          recipPdf: 'Guardar em PDF',
+          modalResetTitle: 'Repor postal original?',
+          modalResetText: 'Os textos personalizados, tema, iniciais do selo, foto e link de música guardados neste navegador serão repostos para os valores iniciais.',
+          btnCancel: 'Cancelar',
+          btnResetConfirm: 'Repor original',
+          modalPrintTitle: 'Imprimir ou Guardar PDF',
+          modalPrintText: 'Escolhe exatamente o que queres incluir na versão impressa ou no PDF:',
+          printOptionsAria: 'Opções de impressão',
+          printOpt1Title: 'Carta completa com surpresa revelada',
+          printOpt1Desc: 'Inclui a capa, carta, foto, convite, assinatura e a mensagem secreta com o vale visíveis.',
+          printOpt2Title: 'Carta sem surpresa (manter mistério)',
+          printOpt2Desc: 'Oculta a secção da surpresa — ideal para entregar em mãos antes de revelar o segredo.',
+          printOpt3Title: 'Apenas o cartão / vale da surpresa',
+          printOpt3Desc: 'Imprime só a caixa da surpresa destacada para acompanhar um presente físico.',
+          btnPrintConfirm: 'Imprimir / PDF',
+          modalExportTitle: 'Versão final pronta! ❤️',
+          modalExportDescHtml: 'O ficheiro <strong>carta-dia-dos-namorados-final.html</strong> foi descarregado já sem barra de edição, com todos os teus textos, cores, selo, foto e música fixos lá dentro.',
+          modalExportTipsHtml: '<strong>Como enviar ao teu amor:</strong><ul><li><strong>Computador / E-mail:</strong> basta enviar o ficheiro <code>.html</code> descarregado — abre com duplo clique em qualquer navegador.</li><li><strong>Telemóvel (WhatsApp):</strong> alguns visualizadores de anexos bloqueiam animações. Para abrir como um site interativo no telemóvel, carrega o ficheiro num alojamento gratuito de páginas estáticas (ex.: <em>Netlify Drop</em>) e envia o link!</li></ul>',
+          btnExportDone: 'Perfeito, obrigado!',
+          toastSaved: 'Rascunho guardado neste navegador! Para enviar, usa "Descarregar Final".',
+          toastStorageFull: 'Espaço local cheio (tenta uma foto mais leve) — mas já podes usar "Descarregar Final"!',
+          toastReset: 'Postal reposto para os valores originais.',
+          toastEditDone: 'Clica em "Guardar" (rascunho) ou "Descarregar Final" para partilhar.',
+          toastPreview: 'Pré-visualização ativa — prime Esc para voltar.',
+          toastPhotoLoading: 'A otimizar a fotografia...',
+          toastPhotoAdded: 'Fotografia adicionada! Ficará embutida no ficheiro final.',
+          toastPhotoError: 'Não foi possível carregar essa imagem. Tenta outro formato (JPG/PNG).',
+          toastPhotoRemoved: 'Fotografia removida.',
+          toastLangSwitched: 'Idioma alterado para Português.',
+          phCapaEtiqueta: 'Data ou subtítulo superior',
+          phCapaTitulo: 'Título principal do postal',
+          phCapaSubtitulo: 'Escreve uma frase especial de abertura...',
+          phCartaSaudacao: 'Saudação inicial...',
+          phCartaCorpo: 'Escreve aqui a tua carta de amor...',
+          phFotoLegenda: 'Escreve uma legenda carinhosa...',
+          phConviteEtiqueta: 'Etiqueta do convite',
+          phConviteTitulo: 'Título do convite',
+          phConviteIntro: 'Frase introdutória do convite...',
+          phConviteData: 'Ex.: Domingo, 14 de fevereiro de 2027',
+          phConviteHora: 'Ex.: 20:00',
+          phConviteLocal: 'Nome e morada do restaurante ou sítio especial',
+          phConvitePlano: 'Descreve o plano que preparaste...',
+          phConviteNota: 'Uma nota opcional (ex.: código de vestuário)...',
+          phMusicaNota: 'Frase sobre a canção...',
+          phSurpresaEtiqueta: 'Etiqueta da surpresa',
+          phSurpresaTeaser: 'Pequena frase antes do botão...',
+          phSurpresaTitulo: 'Título da surpresa...',
+          phSurpresaMensagem: 'Escreve aqui a mensagem secreta...',
+          phSurpresaVale: 'Vale ou detalhe final...',
+          phAssinaturaFecho: 'Frase de despedida...',
+          phAssinaturaNome: 'O teu nome',
+          phAssinaturaPs: 'Frase final carinhosa (P.S.)...',
+          texts: {
+            'capa-etiqueta': '14 de Fevereiro · Dia dos Namorados',
+            'capa-titulo': 'Feliz Dia dos Namorados, meu amor ❤️',
+            'capa-subtitulo': 'Há momentos que o tempo nunca apaga — e tu és a parte mais bonita de todos eles.',
+            'carta-saudacao': 'Meu amor,',
+            'carta-corpo': '<p>Às vezes dou por mim a sorrir sem razão aparente, e percebo logo que estavas a passar pelos meus pensamentos. Entre a correria dos dias, as pequenas conversas e os silêncios confortáveis, transformaste o comum em extraordinário.</p><p>Adoro a forma como me ouves, a calma que o teu abraço traz e a luz que espalhas por onde passas. Contigo aprendi que amar não é apenas viver grandes ocasiões — é escolher a mesma pessoa em cada pequeno detalhe da vida.</p><p>Hoje só queria parar o relógio por um instante para te lembrar o quanto significas para mim e como sou feliz por caminhar ao teu lado.</p>',
+            'foto-legenda': 'Um dos meus momentos favoritos contigo',
+            'convite-etiqueta': 'Reserva a Data',
+            'convite-titulo': 'Um Convite Especial',
+            'convite-intro': 'Preparei um momento pensado ao detalhe, só para nós dois. Aceitas este encontro?',
+            'convite-data': 'Domingo, 14 de fevereiro de 2027',
+            'convite-hora': '20:00',
+            'convite-local': 'Restaurante à luz das velas · Centro Histórico',
+            'convite-plano': 'Começamos com um passeio tranquilo ao pôr do sol, seguido de um jantar íntimo sem pressas, um brinde especial e a nossa sobremesa favorita.',
+            'convite-nota': 'Pequena sugestão: traz o teu sorriso mais bonito — do resto trato eu.',
+            'musica-nota': 'A canção que me faz sempre lembrar de ti',
+            'surpresa-etiqueta': 'Guardado só para ti',
+            'surpresa-teaser': 'Antes de fechares esta carta, há ainda uma pequena surpresa à tua espera...',
+            'surpresa-titulo': 'Uma pequena surpresa para nós',
+            'surpresa-mensagem': '<p>Reservei uma escapadinha romântica de fim de semana só para nós dois. Sem alarmes, sem rotinas — apenas boa companhia, vistas bonitas e tempo para criar novas memórias juntos.</p>',
+            'surpresa-vale': 'Vale: Um fim de semana inesquecível a dois · Em breve',
+            'assinatura-fecho': 'Com todo o meu amor, hoje e sempre,',
+            'assinatura-nome': 'O teu nome',
+            'assinatura-ps': 'P.S. A vida é infinitamente mais bonita contigo por perto.'
+          }
+        },
+        en: {
+          htmlLang: 'en',
+          exportFilename: 'valentines-day-card-final.html',
+          defaultMusicLabel: 'Listen to our song',
+          surpriseOpen: 'Open your surprise ❤️',
+          surpriseClose: 'Hide surprise',
+          envRegionAria: 'Opening envelope for the card',
+          langGroupAria: 'Choose language',
+          envEyebrow: 'February 14 · A Special Letter',
+          envHeading: 'For you, my love',
+          envPeekTitle: "Happy Valentine's Day",
+          envPeekSub: 'Made with all my love',
+          envSealAria: 'Break the wax seal to open the letter',
+          envOpenBtn: 'Click to open the letter',
+          envSkipBtn: 'Skip animation',
+          studioAria: 'Customize language, style, seal, photo and song',
+          studioTitle: 'Style & Extras',
+          closeAria: 'Close panel',
+          langSectionLabel: 'Language / Idioma',
+          langHelp: 'Your edits in English and Portuguese are stored separately so nothing is lost when switching.',
+          paletteSectionLabel: 'Color Palette',
+          themeBordo: 'Classic Burgundy',
+          themeBlush: 'Blush Rose',
+          themeEsmeralda: 'Emerald & Gold',
+          themeNoite: 'Midnight & Gold',
+          sealSectionLabel: 'Envelope Wax Seal',
+          sealTypeAria: 'Seal style',
+          sealHeart: 'Heart',
+          sealInitials: 'Initials',
+          sealInitialsLabel: 'Letters on the seal (up to 5 characters)',
+          sealPlaceholder: 'e.g. A & M',
+          sealHelpHtml: 'Click <strong>Envelope</strong> in the top bar to preview your new seal full-size.',
+          photoSectionLabel: 'Couple Photo (Optional)',
+          photoUpload: 'Upload photo',
+          photoChange: 'Change photo',
+          photoRemove: 'Remove',
+          photoFrameLabel: 'Photo frame style',
+          photoFrameAria: 'Photo frame style',
+          photoPolaroid: 'Polaroid',
+          photoOval: 'Oval Frame',
+          photoHelp: 'Your image is automatically optimized and embedded inside the final HTML file (no internet or external links required).',
+          musicSectionLabel: '"Our Song" Button (Optional)',
+          musicToggleLabel: 'Show music button inside the card',
+          musicUrlLabel: 'Link (Spotify, YouTube, Apple Music…)',
+          musicBtnTextLabel: 'Button label',
+          musicBtnPlaceholder: 'e.g. Listen to our song',
+          musicHelp: 'If the link is left blank, the button is automatically hidden in the final file.',
+          studioPreviewEnv: 'View Envelope',
+          studioDone: 'Apply & Close',
+          controlBarAria: 'Card editing controls',
+          btnEdit: 'Edit',
+          btnDone: 'Done',
+          btnEditTitle: 'Start or finish editing texts',
+          btnStyle: 'Style & Extras',
+          btnStyleTitle: 'Language, colors, wax seal initials, photo and song',
+          btnSave: 'Save',
+          btnSaveTitle: 'Save draft in this browser',
+          btnExport: 'Download Final',
+          btnExportTitle: 'Export clean HTML file ready to share',
+          btnPreview: 'Preview',
+          btnPreviewTitle: 'Preview without editing controls',
+          btnPrintTitle: 'Print or save as PDF',
+          btnEnv: 'Envelope',
+          btnEnvTitle: 'Replay envelope animation',
+          btnResetTitle: 'Reset texts and style to defaults',
+          btnResetAria: 'Reset defaults',
+          editBannerHtml: 'Edit mode active — click any text to personalize it. When ready, press <strong>Download Final</strong>.',
+          exitPreviewBtn: 'Exit preview',
+          letterSectionAria: 'Personal message',
+          photoSectionAria: 'Special photograph',
+          photoPlaceholderText: 'Optional space for a couple photo.',
+          photoAddBtn: 'Add photo',
+          photoAlt: 'One of our favorite moments',
+          inviteSectionAria: 'Special invitation',
+          inviteLabelDate: 'Date',
+          inviteLabelTime: 'Time',
+          inviteLabelLocation: 'Location',
+          inviteLabelPlan: "Day's Plan",
+          musicAria: 'Special soundtrack',
+          musicEditHintHtml: 'Set the link and label for this button in <strong>Style &amp; Extras</strong>.',
+          surpriseSectionAria: 'Final surprise',
+          surpriseEditHint: '(In edit mode, the surprise stays open so you can customize it. Outside edit mode, it stays hidden behind the button.)',
+          recipEnvelope: 'Replay envelope',
+          recipPdf: 'Save as PDF',
+          modalResetTitle: 'Reset to original card?',
+          modalResetText: 'Any custom texts, theme, wax seal initials, photo, and music link saved in this browser will be reset to their original defaults.',
+          btnCancel: 'Cancel',
+          btnResetConfirm: 'Reset original',
+          modalPrintTitle: 'Print or Save as PDF',
+          modalPrintText: 'Choose exactly what to include in the printed or PDF version:',
+          printOptionsAria: 'Print options',
+          printOpt1Title: 'Full card with surprise revealed',
+          printOpt1Desc: 'Includes cover, letter, photo, invitation, signature, and the visible secret message and voucher.',
+          printOpt2Title: 'Card without surprise (keep the secret)',
+          printOpt2Desc: 'Hides the surprise section — ideal to hand over before revealing the gift.',
+          printOpt3Title: 'Surprise card / voucher only',
+          printOpt3Desc: 'Prints only the highlighted surprise box to pair with a physical gift.',
+          btnPrintConfirm: 'Print / PDF',
+          modalExportTitle: 'Final version ready! ❤️',
+          modalExportDescHtml: 'The file <strong>valentines-day-card-final.html</strong> has been downloaded without any editing bar, with all your texts, colors, seal, photo, and song embedded inside.',
+          modalExportTipsHtml: '<strong>How to send it to your love:</strong><ul><li><strong>Computer / Email:</strong> simply send the downloaded <code>.html</code> file — it opens with a double-click in any browser.</li><li><strong>Phone (WhatsApp):</strong> some attachment viewers block animations. To open it as an interactive webpage on mobile, upload the file to a free static host (e.g. <em>Netlify Drop</em>) and share the link!</li></ul>',
+          btnExportDone: 'Perfect, thank you!',
+          toastSaved: 'Draft saved in this browser! To share it, click "Download Final".',
+          toastStorageFull: 'Local storage is full (try a lighter photo) — you can still use "Download Final"!',
+          toastReset: 'Card reset to its original defaults.',
+          toastEditDone: 'Click "Save" (draft) or "Download Final" to share.',
+          toastPreview: 'Preview mode active — press Esc to go back.',
+          toastPhotoLoading: 'Optimizing photo...',
+          toastPhotoAdded: 'Photo added! It will be embedded inside the final file.',
+          toastPhotoError: 'Could not load that image. Please try another format (JPG/PNG).',
+          toastPhotoRemoved: 'Photo removed.',
+          toastLangSwitched: 'Language switched to English.',
+          phCapaEtiqueta: 'Date or top subtitle',
+          phCapaTitulo: 'Main card title',
+          phCapaSubtitulo: 'Write a sweet opening line...',
+          phCartaSaudacao: 'Opening greeting...',
+          phCartaCorpo: 'Write your love letter here...',
+          phFotoLegenda: 'Write a sweet caption...',
+          phConviteEtiqueta: 'Invitation eyebrow',
+          phConviteTitulo: 'Invitation title',
+          phConviteIntro: 'Short invitation intro...',
+          phConviteData: 'e.g. Sunday, February 14, 2027',
+          phConviteHora: 'e.g. 8:00 PM',
+          phConviteLocal: 'Name and address of the restaurant or special place',
+          phConvitePlano: 'Describe the plan you prepared...',
+          phConviteNota: 'Optional note (e.g. dress code)...',
+          phMusicaNota: 'Line about your song...',
+          phSurpresaEtiqueta: 'Surprise eyebrow',
+          phSurpresaTeaser: 'Short teaser before the button...',
+          phSurpresaTitulo: 'Surprise title...',
+          phSurpresaMensagem: 'Write your secret message here...',
+          phSurpresaVale: 'Voucher or closing detail...',
+          phAssinaturaFecho: 'Closing line...',
+          phAssinaturaNome: 'Your name',
+          phAssinaturaPs: 'Sweet closing note (P.S.)...',
+          texts: {
+            'capa-etiqueta': "February 14 · Valentine's Day",
+            'capa-titulo': "Happy Valentine's Day, my love ❤️",
+            'capa-subtitulo': 'Some moments never fade with time — and you are the most beautiful part of all of them.',
+            'carta-saudacao': 'My love,',
+            'carta-corpo': "<p>Sometimes I catch myself smiling for no reason at all, and I immediately realize you were crossing my mind. Between the rush of busy days, quiet conversations, and comfortable silences, you have turned the ordinary into something extraordinary.</p><p>I love the way you listen to me, the calm your embrace brings, and the light you carry wherever you go. With you, I learned that love isn't just about grand occasions — it's choosing the same person in every small detail of life.</p><p>Today I just wanted to pause the clock for a moment to remind you how much you mean to me and how lucky I am to walk beside you.</p>",
+            'foto-legenda': 'One of my favorite moments with you',
+            'convite-etiqueta': 'Save the Date',
+            'convite-titulo': 'A Special Invitation',
+            'convite-intro': 'I have planned a special moment down to the last detail, just for the two of us. Will you be my date?',
+            'convite-data': 'Sunday, February 14, 2027',
+            'convite-hora': '8:00 PM',
+            'convite-local': 'Candlelight restaurant · Historic Center',
+            'convite-plano': "We'll start with a relaxed sunset stroll, followed by an unhurried intimate dinner, a special toast, and our favorite dessert.",
+            'convite-nota': "A little tip: just bring your brightest smile — I'll take care of the rest.",
+            'musica-nota': 'The song that always reminds me of you',
+            'surpresa-etiqueta': 'Saved just for you',
+            'surpresa-teaser': 'Before you close this letter, there is still a little surprise waiting for you...',
+            'surpresa-titulo': 'A little surprise for us',
+            'surpresa-mensagem': '<p>I booked a romantic weekend getaway just for the two of us. No alarms, no routines — just good company, beautiful views, and time to make new memories together.</p>',
+            'surpresa-vale': 'Voucher: An unforgettable weekend for two · Coming soon',
+            'assinatura-fecho': 'With all my love, today and always,',
+            'assinatura-nome': 'Your name',
+            'assinatura-ps': 'P.S. Life is infinitely more beautiful with you by my side.'
+          }
+        }
+      };
+
+      const htmlEl = document.documentElement;
+      const body = document.body;
+      const metaThemeColor = document.getElementById('metaThemeColor');
+      const envelopeOverlay = document.getElementById('envelopeOverlay');
+      const envelopeLangWrap = document.getElementById('envelopeLangWrap');
+      const envelopeStage = document.getElementById('envelopeStage');
+      const waxSeal = document.getElementById('waxSeal');
+      const waxSealHeart = document.getElementById('waxSealHeart');
+      const waxSealInitials = document.getElementById('waxSealInitials');
+      const btnOpenEnvelope = document.getElementById('btnOpenEnvelope');
+      const btnSkipIntro = document.getElementById('btnSkipIntro');
+      const postalCard = document.getElementById('postalCard');
+
+      const btnEditar = document.getElementById('btnEditar');
+      const lblEditar = document.getElementById('lblEditar');
+      const btnPersonalizar = document.getElementById('btnPersonalizar');
+      const btnGuardar = document.getElementById('btnGuardar');
+      const btnDescarregarFinal = document.getElementById('btnDescarregarFinal');
+      const btnPrevisualizar = document.getElementById('btnPrevisualizar');
+      const btnSairPrevisualizar = document.getElementById('btnSairPrevisualizar');
+      const btnImprimir = document.getElementById('btnImprimir');
+      const btnReverAbertura = document.getElementById('btnReverAbertura');
+      const btnRepor = document.getElementById('btnRepor');
+
+      const studioBackdrop = document.getElementById('studioBackdrop');
+      const studioDrawer = document.getElementById('studioDrawer');
+      const btnFecharStudio = document.getElementById('btnFecharStudio');
+      const btnStudioConcluir = document.getElementById('btnStudioConcluir');
+      const btnStudioEnvelope = document.getElementById('btnStudioEnvelope');
+
+      const langButtons = Array.from(document.querySelectorAll('[data-lang-choice]'));
+      const paletteButtons = Array.from(document.querySelectorAll('[data-theme-choice]'));
+      const sealModeButtons = Array.from(document.querySelectorAll('[data-seal-mode]'));
+      const sealInitialsField = document.getElementById('sealInitialsField');
+      const inputSealInitials = document.getElementById('inputSealInitials');
+      const miniSealHeart = document.getElementById('miniSealHeart');
+      const miniSealInitials = document.getElementById('miniSealInitials');
+
+      const inputFoto = document.getElementById('inputFoto');
+      const btnEscolherFoto = document.getElementById('btnEscolherFoto');
+      const btnPlaceholderFoto = document.getElementById('btnPlaceholderFoto');
+      const lblEscolherFoto = document.getElementById('lblEscolherFoto');
+      const btnRemoverFoto = document.getElementById('btnRemoverFoto');
+      const fotoEstiloWrap = document.getElementById('fotoEstiloWrap');
+      const photoStyleButtons = Array.from(document.querySelectorAll('[data-photo-style]'));
+      const fotoSecao = document.getElementById('fotoSecao');
+      const dividerFoto = document.getElementById('dividerFoto');
+      const photoFrame = document.getElementById('photoFrame');
+      const fotoPreview = document.getElementById('fotoPreview');
+      const fotoLegendaOval = document.getElementById('fotoLegendaOval');
+
+      const toggleMusica = document.getElementById('toggleMusica');
+      const musicaCamposWrap = document.getElementById('musicaCamposWrap');
+      const inputMusicaUrl = document.getElementById('inputMusicaUrl');
+      const inputMusicaLabel = document.getElementById('inputMusicaLabel');
+      const musicaSecao = document.getElementById('musicaSecao');
+      const dividerMusica = document.getElementById('dividerMusica');
+      const musicLinkBtn = document.getElementById('musicLinkBtn');
+      const musicLinkLabel = document.getElementById('musicLinkLabel');
+
+      const btnSurpresa = document.getElementById('btnSurpresa');
+      const lblBotaoSurpresa = document.getElementById('lblBotaoSurpresa');
+      const surpresaPainel = document.getElementById('surpresaPainel');
+
+      const modalRepor = document.getElementById('modalRepor');
+      const btnCancelarRepor = document.getElementById('btnCancelarRepor');
+      const btnConfirmarRepor = document.getElementById('btnConfirmarRepor');
+      const modalImprimir = document.getElementById('modalImprimir');
+      const btnCancelarImprimir = document.getElementById('btnCancelarImprimir');
+      const btnConfirmarImprimir = document.getElementById('btnConfirmarImprimir');
+      const modalExportado = document.getElementById('modalExportado');
+      const btnFecharExportado = document.getElementById('btnFecharExportado');
+      const toast = document.getElementById('toast');
+      const ambientHearts = document.getElementById('ambientHearts');
+      const burstLayer = document.getElementById('burstLayer');
+
+      const editables = Array.from(document.querySelectorAll('[data-editable-id]'));
+      const fotoLegendaEditable = document.querySelector('[data-editable-id="foto-legenda"]');
+
+      const DEFAULT_CONFIG = {
+        lang: 'pt',
+        theme: 'bordo',
+        sealMode: 'heart',
+        sealInitials: 'A & M',
+        photoData: '',
+        photoStyle: 'polaroid',
+        musicEnabled: false,
+        musicUrl: '',
+        musicLabel: I18N.pt.defaultMusicLabel
+      };
+
+      let config = Object.assign({}, DEFAULT_CONFIG);
+      let textsByLang = {
+        pt: Object.assign({}, I18N.pt.texts),
+        en: Object.assign({}, I18N.en.texts)
+      };
+
+      let isEditing = false;
+      let isPreview = false;
+      let isEnvelopeOpening = false;
+      let hasUnsavedChanges = false;
+      let surpriseWasOpenBeforeEdit = false;
+      let printStateBackup = null;
+      let toastTimer = null;
+      let envelopeTimers = [];
+
+      function t(key) {
+        const dict = I18N[config.lang] || I18N.pt;
+        return dict[key] !== undefined ? dict[key] : I18N.pt[key];
+      }
+
+      function mostrarToast(mensagem) {
+        clearTimeout(toastTimer);
+        toast.textContent = mensagem;
+        toast.classList.add('is-shown');
+        toastTimer = setTimeout(() => toast.classList.remove('is-shown'), 3200);
+      }
+
+      function sanitizarHTML(html) {
+        const template = document.createElement('template');
+        template.innerHTML = html;
+        const permitidas = new Set(['BR', 'P', 'DIV', 'STRONG', 'B', 'EM', 'I']);
+        function limparNo(no) {
+          Array.from(no.childNodes).forEach((filho) => {
+            if (filho.nodeType === Node.ELEMENT_NODE) {
+              if (!permitidas.has(filho.tagName)) {
+                const fragmento = document.createDocumentFragment();
+                while (filho.firstChild) fragmento.appendChild(filho.firstChild);
+                filho.replaceWith(fragmento);
+                limparNo(no);
+                return;
+              }
+              Array.from(filho.attributes).forEach((attr) => filho.removeAttribute(attr.name));
+              limparNo(filho);
+            }
+          });
+        }
+        limparNo(template.content);
+        return template.innerHTML;
+      }
+
+      function normalizarUrlSegura(raw) {
+        const limpa = String(raw || '').trim();
+        if (!limpa) return '';
+        let candidata = /^[a-zA-Z][a-zA-Z\d+.-]*:/.test(limpa) ? limpa : 'https://' + limpa;
+        try {
+          const parsed = new URL(candidata);
+          return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.href : '';
+        } catch (err) { return ''; }
+      }
+
+      function marcarAlteracoes(alterado) {
+        hasUnsavedChanges = alterado;
+        btnGuardar.classList.toggle('has-unsaved', alterado);
+      }
+
+      function recolherTextosDoDOM() {
+        const textos = {};
+        editables.forEach((el) => {
+          const id = el.getAttribute('data-editable-id');
+          const isSingle = el.getAttribute('data-single-line') === 'true';
+          textos[id] = isSingle ? el.textContent : sanitizarHTML(el.innerHTML);
+        });
+        return textos;
+      }
+
+      function aplicarTextosNoDOM(lang) {
+        const alvo = I18N[lang] ? lang : 'pt';
+        const dados = textsByLang[alvo] || I18N[alvo].texts;
+        editables.forEach((el) => {
+          const id = el.getAttribute('data-editable-id');
+          const isSingle = el.getAttribute('data-single-line') === 'true';
+          const val = Object.prototype.hasOwnProperty.call(dados, id) ? dados[id] : I18N[alvo].texts[id];
+          if (isSingle) el.textContent = String(val);
+          else el.innerHTML = sanitizarHTML(String(val));
+        });
+        const titleEl = document.querySelector('[data-editable-id="capa-titulo"]');
+        if (titleEl && titleEl.textContent.trim()) document.title = titleEl.textContent.trim();
+        sincronizarLegendaOval();
+      }
+
+      function aplicarTextosInterface(lang) {
+        const dict = I18N[lang] || I18N.pt;
+        htmlEl.setAttribute('lang', dict.htmlLang);
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key] !== undefined) el.textContent = dict[key];
+        });
+        document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+          const key = el.getAttribute('data-i18n-html');
+          if (dict[key] !== undefined) el.innerHTML = dict[key];
+        });
+        document.querySelectorAll('[data-i18n-title]').forEach((el) => {
+          const key = el.getAttribute('data-i18n-title');
+          if (dict[key] !== undefined) el.setAttribute('title', dict[key]);
+        });
+        document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+          const key = el.getAttribute('data-i18n-aria');
+          if (dict[key] !== undefined) el.setAttribute('aria-label', dict[key]);
+        });
+        document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+          const key = el.getAttribute('data-i18n-alt');
+          if (dict[key] !== undefined) el.setAttribute('alt', dict[key]);
+        });
+        document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+          const key = el.getAttribute('data-i18n-placeholder');
+          if (dict[key] !== undefined) {
+            if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') el.setAttribute('placeholder', dict[key]);
+            else el.setAttribute('data-placeholder', dict[key]);
+          }
+        });
+        langButtons.forEach((btn) => {
+          btn.classList.toggle('is-selected', btn.getAttribute('data-lang-choice') === lang);
+        });
+        lblEditar.textContent = isEditing ? dict.btnDone : dict.btnEdit;
+        const aberta = surpresaPainel.classList.contains('is-revealed');
+        lblBotaoSurpresa.textContent = aberta ? dict.surpriseClose : dict.surpriseOpen;
+        const temFoto = Boolean(config.photoData && config.photoData.startsWith('data:image/'));
+        lblEscolherFoto.textContent = temFoto ? dict.photoChange : dict.photoUpload;
+      }
+
+      function mudarIdioma(novoLang, comNotificacao) {
+        const alvo = I18N[novoLang] ? novoLang : 'pt';
+        const anterior = config.lang;
+        if (anterior === alvo && !comNotificacao) {
+          aplicarTextosInterface(alvo);
+          aplicarTextosNoDOM(alvo);
+          return;
+        }
+        textsByLang[anterior] = recolherTextosDoDOM();
+        if (!config.musicLabel || config.musicLabel.trim() === I18N[anterior].defaultMusicLabel) {
+          config.musicLabel = I18N[alvo].defaultMusicLabel;
+        }
+        config.lang = alvo;
+        aplicarTextosNoDOM(alvo);
+        aplicarTextosInterface(alvo);
+        aplicarMusica();
+        marcarAlteracoes(true);
+        if (comNotificacao) mostrarToast(I18N[alvo].toastLangSwitched);
+      }
+
+      function lerStorage(key) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : null;
+        } catch (err) { return null; }
+      }
+
+      function guardarAlteracoes() {
+        textsByLang[config.lang] = recolherTextosDoDOM();
+        const payload = { textsByLang, config: Object.assign({}, config) };
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+          marcarAlteracoes(false);
+          mostrarToast(t('toastSaved'));
+        } catch (err) {
+          mostrarToast(t('toastStorageFull'));
+        }
+      }
+
+      function carregarAlteracoesGuardadas() {
+        const dados = lerStorage(STORAGE_KEY);
+        if (dados && typeof dados === 'object') {
+          if (dados.textsByLang && typeof dados.textsByLang === 'object') {
+            ['pt', 'en'].forEach((l) => {
+              if (dados.textsByLang[l] && typeof dados.textsByLang[l] === 'object') {
+                textsByLang[l] = Object.assign({}, I18N[l].texts, dados.textsByLang[l]);
+              }
+            });
+          }
+          if (dados.config && typeof dados.config === 'object') {
+            config = Object.assign({}, DEFAULT_CONFIG, dados.config);
+            if (!I18N[config.lang]) config.lang = 'pt';
+          }
+          return;
+        }
+        const legado = lerStorage(LEGACY_STORAGE_KEY);
+        if (legado && typeof legado === 'object') {
+          if (legado.texts && typeof legado.texts === 'object') {
+            textsByLang.pt = Object.assign({}, I18N.pt.texts, legado.texts);
+          }
+          if (legado.config && typeof legado.config === 'object') {
+            config = Object.assign({}, DEFAULT_CONFIG, legado.config, { lang: 'pt' });
+          }
+        }
+      }
+
+      function aplicarTema(tema) {
+        const valido = THEME_META_COLORS[tema] ? tema : 'bordo';
+        config.theme = valido;
+        htmlEl.setAttribute('data-theme', valido);
+        if (metaThemeColor) metaThemeColor.setAttribute('content', THEME_META_COLORS[valido]);
+        paletteButtons.forEach((btn) => btn.classList.toggle('is-selected', btn.getAttribute('data-theme-choice') === valido));
+      }
+
+      function aplicarSelo() {
+        const isInitials = config.sealMode === 'initials';
+        const texto = (config.sealInitials || 'A & M').trim().slice(0, 5) || 'A & M';
+        sealModeButtons.forEach((btn) => btn.classList.toggle('is-selected', btn.getAttribute('data-seal-mode') === config.sealMode));
+        sealInitialsField.classList.toggle('hidden-el', !isInitials);
+        if (inputSealInitials.value !== config.sealInitials) inputSealInitials.value = config.sealInitials;
+        waxSealHeart.classList.toggle('hidden-el', isInitials);
+        waxSealInitials.classList.toggle('hidden-el', !isInitials);
+        waxSealInitials.textContent = texto;
+        waxSealInitials.classList.toggle('is-compact', texto.length >= 4);
+        miniSealHeart.classList.toggle('hidden-el', isInitials);
+        miniSealInitials.classList.toggle('hidden-el', !isInitials);
+        miniSealInitials.textContent = texto;
+        miniSealInitials.classList.toggle('is-compact', texto.length >= 4);
+      }
+
+      function sincronizarLegendaOval() {
+        if (fotoLegendaEditable && fotoLegendaOval) fotoLegendaOval.textContent = fotoLegendaEditable.textContent;
+      }
+
+      function aplicarFoto() {
+        const temFoto = Boolean(config.photoData && config.photoData.startsWith('data:image/'));
+        fotoSecao.classList.toggle('no-photo', !temFoto);
+        dividerFoto.classList.toggle('is-empty', !temFoto);
+        if (temFoto) {
+          fotoPreview.src = config.photoData;
+          lblEscolherFoto.textContent = t('photoChange');
+          btnRemoverFoto.classList.remove('hidden-el');
+          fotoEstiloWrap.classList.remove('hidden-el');
+        } else {
+          fotoPreview.removeAttribute('src');
+          lblEscolherFoto.textContent = t('photoUpload');
+          btnRemoverFoto.classList.add('hidden-el');
+          fotoEstiloWrap.classList.add('hidden-el');
+        }
+        photoFrame.classList.toggle('style-oval', config.photoStyle === 'oval');
+        photoStyleButtons.forEach((btn) => btn.classList.toggle('is-selected', btn.getAttribute('data-photo-style') === config.photoStyle));
+        sincronizarLegendaOval();
+      }
+
+      function comprimirFotoParaBase64(ficheiro) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onerror = () => reject(new Error('read'));
+          reader.onload = (e) => {
+            const img = new Image();
+            img.onerror = () => reject(new Error('image'));
+            img.onload = () => {
+              const MAX_DIM = 960;
+              let w = img.naturalWidth, h = img.naturalHeight;
+              if (w > MAX_DIM || h > MAX_DIM) {
+                const ratio = Math.min(MAX_DIM / w, MAX_DIM / h);
+                w = Math.round(w * ratio); h = Math.round(h * ratio);
+              }
+              const canvas = document.createElement('canvas');
+              canvas.width = w; canvas.height = h;
+              const ctx = canvas.getContext('2d');
+              ctx.fillStyle = '#FFFBF7';
+              ctx.fillRect(0, 0, w, h);
+              ctx.drawImage(img, 0, 0, w, h);
+              try { resolve(canvas.toDataURL('image/jpeg', 0.82)); } catch (err) { reject(err); }
+            };
+            img.src = e.target.result;
+          };
+          reader.readAsDataURL(ficheiro);
+        });
+      }
+
+      function aplicarMusica() {
+        const ativa = Boolean(config.musicEnabled);
+        toggleMusica.checked = ativa;
+        musicaCamposWrap.classList.toggle('hidden-el', !ativa);
+        if (inputMusicaUrl.value !== config.musicUrl) inputMusicaUrl.value = config.musicUrl;
+        if (inputMusicaLabel.value !== config.musicLabel) inputMusicaLabel.value = config.musicLabel;
+        const safeUrl = normalizarUrlSegura(config.musicUrl);
+        const labelLimpa = (config.musicLabel || t('defaultMusicLabel')).trim() || t('defaultMusicLabel');
+        musicLinkLabel.textContent = labelLimpa;
+        if (ativa && safeUrl) {
+          musicLinkBtn.setAttribute('href', safeUrl);
+          musicaSecao.classList.remove('is-hidden-music');
+          dividerMusica.classList.remove('is-empty');
+        } else {
+          musicLinkBtn.setAttribute('href', '#');
+          musicaSecao.classList.add('is-hidden-music');
+          dividerMusica.classList.add('is-empty');
+        }
+      }
+
+      function aplicarTodaConfiguracao() {
+        aplicarTema(config.theme);
+        aplicarSelo();
+        aplicarTextosNoDOM(config.lang);
+        aplicarTextosInterface(config.lang);
+        aplicarFoto();
+        aplicarMusica();
+      }
+
+      function reporOriginal() {
+        const idiomaAtual = config.lang;
+        textsByLang = { pt: Object.assign({}, I18N.pt.texts), en: Object.assign({}, I18N.en.texts) };
+        config = Object.assign({}, DEFAULT_CONFIG, { lang: idiomaAtual, musicLabel: I18N[idiomaAtual].defaultMusicLabel });
+        aplicarTodaConfiguracao();
+        try { localStorage.removeItem(STORAGE_KEY); } catch (err) { /* ignore */ }
+        marcarAlteracoes(false);
+        fecharModal(modalRepor);
+        mostrarToast(t('toastReset'));
+      }
+
+      function abrirStudio() { studioBackdrop.classList.add('is-open'); studioDrawer.classList.add('is-open'); }
+      function fecharStudio() { studioBackdrop.classList.remove('is-open'); studioDrawer.classList.remove('is-open'); }
+
+      function criarCoracoesAmbientes() {
+        ambientHearts.innerHTML = '';
+        for (let i = 0; i < 14; i++) {
+          const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+          use.setAttribute('href', '#icone-coracao');
+          svg.appendChild(use);
+          const tamanho = 10 + Math.random() * 14;
+          svg.classList.add('floating-heart');
+          if (Math.random() > 0.65) svg.classList.add('gold');
+          svg.style.width = tamanho + 'px'; svg.style.height = tamanho + 'px';
+          svg.style.left = (4 + Math.random() * 92) + '%';
+          svg.style.animationDuration = (15 + Math.random() * 14) + 's';
+          svg.style.animationDelay = (-Math.random() * 22) + 's';
+          svg.style.setProperty('--opacidade-max', (0.09 + Math.random() * 0.14).toFixed(2));
+          svg.style.setProperty('--desvio-x', ((Math.random() > 0.5 ? 1 : -1) * (12 + Math.random() * 26)) + 'px');
+          ambientHearts.appendChild(svg);
+        }
+      }
+
+      function lancarParticulasCoracao(origemX, origemY, quantidade) {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const cores = THEME_BURST_COLORS[config.theme] || THEME_BURST_COLORS.bordo;
+        for (let i = 0; i < quantidade; i++) {
+          const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+          use.setAttribute('href', '#icone-coracao');
+          svg.appendChild(use);
+          const angulo = (Math.PI * 2 * i) / quantidade + (Math.random() - 0.5) * 0.4;
+          const distancia = 58 + Math.random() * 105;
+          const tamanho = 10 + Math.random() * 11;
+          svg.classList.add('burst-particle');
+          svg.style.left = origemX + 'px'; svg.style.top = origemY + 'px';
+          svg.style.width = tamanho + 'px'; svg.style.height = tamanho + 'px';
+          svg.style.color = cores[Math.floor(Math.random() * cores.length)];
+          svg.style.setProperty('--tx', (Math.cos(angulo) * distancia).toFixed(1) + 'px');
+          svg.style.setProperty('--ty', (Math.sin(angulo) * distancia - 42).toFixed(1) + 'px');
+          svg.style.setProperty('--rot', ((Math.random() - 0.5) * 70).toFixed(0) + 'deg');
+          svg.style.setProperty('--escala', (0.85 + Math.random() * 0.65).toFixed(2));
+          svg.style.setProperty('--duracao', (0.95 + Math.random() * 0.6).toFixed(2) + 's');
+          burstLayer.appendChild(svg);
+          setTimeout(() => svg.remove(), 1700);
+        }
+      }
+
+      function limparTimersEnvelope() { envelopeTimers.forEach(clearTimeout); envelopeTimers = []; }
+      function revelarPostal() { body.classList.remove('envelope-active'); postalCard.classList.add('is-visible'); }
+      function abrirEnvelope() {
+        if (isEnvelopeOpening) return;
+        isEnvelopeOpening = true; limparTimersEnvelope();
+        const rect = waxSeal.getBoundingClientRect();
+        lancarParticulasCoracao(rect.left + rect.width / 2, rect.top + rect.height / 2, 16);
+        envelopeOverlay.classList.add('is-opening');
+        envelopeTimers.push(setTimeout(() => { envelopeOverlay.classList.add('is-fading'); revelarPostal(); }, 1280));
+        envelopeTimers.push(setTimeout(() => { envelopeOverlay.classList.add('is-hidden'); isEnvelopeOpening = false; }, 2120));
+      }
+      function saltarIntroducao() {
+        if (envelopeOverlay.classList.contains('is-hidden')) return;
+        limparTimersEnvelope(); isEnvelopeOpening = true;
+        envelopeOverlay.classList.add('is-fading'); revelarPostal();
+        envelopeTimers.push(setTimeout(() => { envelopeOverlay.classList.add('is-hidden'); isEnvelopeOpening = false; }, 480));
+      }
+      function reverAbertura() {
+        fecharStudio(); limparTimersEnvelope();
+        if (isEditing) alternarModoEdicao(false);
+        if (isPreview) alternarPrevisualizacao(false);
+        isEnvelopeOpening = false; window.scrollTo({ top: 0, behavior: 'auto' });
+        envelopeOverlay.classList.remove('is-hidden', 'is-opening', 'is-fading');
+        postalCard.classList.remove('is-visible'); body.classList.add('envelope-active');
+        void envelopeOverlay.offsetWidth;
+      }
+
+      function alternarModoEdicao(forcarEstado) {
+        isEditing = typeof forcarEstado === 'boolean' ? forcarEstado : !isEditing;
+        if (isEditing && isPreview) alternarPrevisualizacao(false);
+        body.classList.toggle('is-editing', isEditing);
+        btnEditar.classList.toggle('is-active', isEditing);
+        btnEditar.setAttribute('aria-pressed', String(isEditing));
+        lblEditar.textContent = isEditing ? t('btnDone') : t('btnEdit');
+        editables.forEach((el) => { el.setAttribute('contenteditable', isEditing ? 'true' : 'false'); el.setAttribute('spellcheck', 'true'); });
+        if (isEditing) {
+          surpriseWasOpenBeforeEdit = surpresaPainel.classList.contains('is-revealed');
+          definirSurpresaAberta(true, false);
+        } else {
+          if (!surpriseWasOpenBeforeEdit) definirSurpresaAberta(false, false);
+          if (hasUnsavedChanges) mostrarToast(t('toastEditDone'));
+        }
+      }
+
+      function tratarColagemLimpa(evento) {
+        if (!isEditing) return;
+        evento.preventDefault();
+        const texto = (evento.clipboardData || window.clipboardData).getData('text/plain');
+        const isSingle = evento.currentTarget.getAttribute('data-single-line') === 'true';
+        const sel = window.getSelection();
+        if (!sel || !sel.rangeCount) return;
+        const range = sel.getRangeAt(0); range.deleteContents();
+        const fragmento = document.createDocumentFragment();
+        if (isSingle) fragmento.appendChild(document.createTextNode(texto.replace(/\r?\n/g, ' ')));
+        else texto.split(/\r?\n/).forEach((linha, idx) => { if (idx > 0) fragmento.appendChild(document.createElement('br')); fragmento.appendChild(document.createTextNode(linha)); });
+        range.insertNode(fragmento); range.collapse(false); sel.removeAllRanges(); sel.addRange(range);
+        marcarAlteracoes(true);
+        if (evento.currentTarget === fotoLegendaEditable) sincronizarLegendaOval();
+      }
+
+      function tratarTeclaEmCampoSimples(evento) {
+        if (isEditing && evento.key === 'Enter' && evento.currentTarget.getAttribute('data-single-line') === 'true') {
+          evento.preventDefault(); evento.currentTarget.blur();
+        }
+      }
+
+      function definirSurpresaAberta(aberta, comParticulas) {
+        surpresaPainel.classList.toggle('is-revealed', aberta);
+        btnSurpresa.setAttribute('aria-expanded', String(aberta));
+        lblBotaoSurpresa.textContent = aberta ? t('surpriseClose') : t('surpriseOpen');
+        if (aberta && comParticulas) {
+          const rect = btnSurpresa.getBoundingClientRect();
+          lancarParticulasCoracao(rect.left + rect.width / 2, rect.top + rect.height / 2, 20);
+        }
+      }
+
+      function alternarPrevisualizacao(forcarEstado) {
+        isPreview = typeof forcarEstado === 'boolean' ? forcarEstado : !isPreview;
+        if (isPreview) {
+          fecharStudio();
+          if (isEditing) alternarModoEdicao(false);
+          definirSurpresaAberta(false, false);
+          mostrarToast(t('toastPreview'));
+        }
+        body.classList.toggle('is-preview', isPreview);
+      }
+
+      function abrirModal(modal) { modal.classList.add('is-open'); }
+      function fecharModal(modal) { modal.classList.remove('is-open'); }
+      function limparEstadoImpressao() {
+        body.classList.remove('print-with-surprise', 'print-without-surprise', 'print-only-surprise');
+        if (printStateBackup !== null) { definirSurpresaAberta(printStateBackup, false); printStateBackup = null; }
+      }
+      function executarImpressao(modo) {
+        fecharModal(modalImprimir);
+        if (isEditing) alternarModoEdicao(false);
+        printStateBackup = surpresaPainel.classList.contains('is-revealed');
+        body.classList.remove('print-with-surprise', 'print-without-surprise', 'print-only-surprise');
+        if (modo === 'with-surprise') { body.classList.add('print-with-surprise'); definirSurpresaAberta(true, false); }
+        else if (modo === 'only-surprise') { body.classList.add('print-only-surprise'); definirSurpresaAberta(true, false); }
+        else { body.classList.add('print-without-surprise'); definirSurpresaAberta(false, false); }
+        requestAnimationFrame(() => setTimeout(() => { window.print(); setTimeout(limparEstadoImpressao, 600); }, 80));
+      }
+      window.addEventListener('afterprint', limparEstadoImpressao);
+
+      function construirScriptDestinatario(temaAtual, langAtual) {
+        const dict = I18N[langAtual] || I18N.pt;
+        const jsonCores = JSON.stringify(THEME_BURST_COLORS[temaAtual] || THEME_BURST_COLORS.bordo);
+        return [
+          '(function () {',
+          '  "use strict";',
+          '  const TEXTO_ABRIR = ' + JSON.stringify(dict.surpriseOpen) + ';',
+          '  const TEXTO_ESCONDER = ' + JSON.stringify(dict.surpriseClose) + ';',
+          '  const CORES_BURST = ' + jsonCores + ';',
+          '  const body = document.body;',
+          '  const envelopeOverlay = document.getElementById("envelopeOverlay");',
+          '  const envelopeStage = document.getElementById("envelopeStage");',
+          '  const waxSeal = document.getElementById("waxSeal");',
+          '  const btnOpenEnvelope = document.getElementById("btnOpenEnvelope");',
+          '  const btnSkipIntro = document.getElementById("btnSkipIntro");',
+          '  const postalCard = document.getElementById("postalCard");',
+          '  const ambientHearts = document.getElementById("ambientHearts");',
+          '  const burstLayer = document.getElementById("burstLayer");',
+          '  const btnSurpresa = document.getElementById("btnSurpresa");',
+          '  const lblBotaoSurpresa = document.getElementById("lblBotaoSurpresa");',
+          '  const surpresaPainel = document.getElementById("surpresaPainel");',
+          '  const btnRecipEnvelope = document.getElementById("btnRecipEnvelope");',
+          '  const btnRecipPDF = document.getElementById("btnRecipPDF");',
+          '  const modalImprimir = document.getElementById("modalImprimir");',
+          '  const btnCancelarImprimir = document.getElementById("btnCancelarImprimir");',
+          '  const btnConfirmarImprimir = document.getElementById("btnConfirmarImprimir");',
+          '  let isEnvelopeOpening = false, envelopeTimers = [], printBackup = null;',
+          '  function criarCoracoes() {',
+          '    if (!ambientHearts) return;',
+          '    for (let i = 0; i < 14; i++) {',
+          '      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");',
+          '      const use = document.createElementNS("http://www.w3.org/2000/svg", "use");',
+          '      use.setAttribute("href", "#icone-coracao"); svg.appendChild(use);',
+          '      const s = 10 + Math.random() * 14;',
+          '      svg.classList.add("floating-heart"); if (Math.random() > 0.65) svg.classList.add("gold");',
+          '      svg.style.width = s + "px"; svg.style.height = s + "px"; svg.style.left = (4 + Math.random() * 92) + "%";',
+          '      svg.style.animationDuration = (15 + Math.random() * 14) + "s"; svg.style.animationDelay = (-Math.random() * 22) + "s";',
+          '      svg.style.setProperty("--opacidade-max", (0.09 + Math.random() * 0.14).toFixed(2));',
+          '      svg.style.setProperty("--desvio-x", ((Math.random() > 0.5 ? 1 : -1) * (12 + Math.random() * 26)) + "px");',
+          '      ambientHearts.appendChild(svg);',
+          '    }',
+          '  }',
+          '  function particulas(x, y, qtd) {',
+          '    if (!burstLayer || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) return;',
+          '    for (let i = 0; i < qtd; i++) {',
+          '      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");',
+          '      const use = document.createElementNS("http://www.w3.org/2000/svg", "use");',
+          '      use.setAttribute("href", "#icone-coracao"); svg.appendChild(use);',
+          '      const a = (Math.PI * 2 * i) / qtd + (Math.random() - 0.5) * 0.4, d = 58 + Math.random() * 105, sz = 10 + Math.random() * 11;',
+          '      svg.classList.add("burst-particle"); svg.style.left = x + "px"; svg.style.top = y + "px";',
+          '      svg.style.width = sz + "px"; svg.style.height = sz + "px"; svg.style.color = CORES_BURST[Math.floor(Math.random() * CORES_BURST.length)];',
+          '      svg.style.setProperty("--tx", (Math.cos(a) * d).toFixed(1) + "px"); svg.style.setProperty("--ty", (Math.sin(a) * d - 42).toFixed(1) + "px");',
+          '      svg.style.setProperty("--rot", ((Math.random() - 0.5) * 70).toFixed(0) + "deg");',
+          '      svg.style.setProperty("--escala", (0.85 + Math.random() * 0.65).toFixed(2)); svg.style.setProperty("--duracao", (0.95 + Math.random() * 0.6).toFixed(2) + "s");',
+          '      burstLayer.appendChild(svg); setTimeout(function () { svg.remove(); }, 1700);',
+          '    }',
+          '  }',
+          '  function limparTimers() { envelopeTimers.forEach(clearTimeout); envelopeTimers = []; }',
+          '  function revelar() { body.classList.remove("envelope-active"); postalCard.classList.add("is-visible"); }',
+          '  function abrirEnvelope() {',
+          '    if (isEnvelopeOpening) return; isEnvelopeOpening = true; limparTimers();',
+          '    const r = waxSeal.getBoundingClientRect(); particulas(r.left + r.width / 2, r.top + r.height / 2, 16);',
+          '    envelopeOverlay.classList.add("is-opening");',
+          '    envelopeTimers.push(setTimeout(function () { envelopeOverlay.classList.add("is-fading"); revelar(); }, 1280));',
+          '    envelopeTimers.push(setTimeout(function () { envelopeOverlay.classList.add("is-hidden"); isEnvelopeOpening = false; }, 2120));',
+          '  }',
+          '  function saltar() {',
+          '    if (envelopeOverlay.classList.contains("is-hidden")) return; limparTimers(); isEnvelopeOpening = true;',
+          '    envelopeOverlay.classList.add("is-fading"); revelar();',
+          '    envelopeTimers.push(setTimeout(function () { envelopeOverlay.classList.add("is-hidden"); isEnvelopeOpening = false; }, 480));',
+          '  }',
+          '  function rever() {',
+          '    limparTimers(); isEnvelopeOpening = false; window.scrollTo({ top: 0, behavior: "auto" });',
+          '    envelopeOverlay.classList.remove("is-hidden", "is-opening", "is-fading"); postalCard.classList.remove("is-visible");',
+          '    body.classList.add("envelope-active"); void envelopeOverlay.offsetWidth;',
+          '  }',
+          '  function setSurpresa(aberta, comParticulas) {',
+          '    if (!surpresaPainel || !btnSurpresa) return;',
+          '    surpresaPainel.classList.toggle("is-revealed", aberta); btnSurpresa.setAttribute("aria-expanded", String(aberta));',
+          '    if (lblBotaoSurpresa) lblBotaoSurpresa.textContent = aberta ? TEXTO_ESCONDER : TEXTO_ABRIR;',
+          '    if (aberta && comParticulas) { const r = btnSurpresa.getBoundingClientRect(); particulas(r.left + r.width / 2, r.top + r.height / 2, 20); }',
+          '  }',
+          '  function limparImpressao() {',
+          '    body.classList.remove("print-with-surprise", "print-without-surprise", "print-only-surprise");',
+          '    if (printBackup !== null) { setSurpresa(printBackup, false); printBackup = null; }',
+          '  }',
+          '  if (envelopeStage) envelopeStage.addEventListener("click", abrirEnvelope);',
+          '  if (btnOpenEnvelope) btnOpenEnvelope.addEventListener("click", abrirEnvelope);',
+          '  if (btnSkipIntro) btnSkipIntro.addEventListener("click", saltar);',
+          '  if (btnRecipEnvelope) btnRecipEnvelope.addEventListener("click", rever);',
+          '  if (btnSurpresa) btnSurpresa.addEventListener("click", function () { const a = surpresaPainel.classList.contains("is-revealed"); setSurpresa(!a, !a); });',
+          '  if (btnRecipPDF && modalImprimir) btnRecipPDF.addEventListener("click", function () { modalImprimir.classList.add("is-open"); });',
+          '  if (btnCancelarImprimir && modalImprimir) btnCancelarImprimir.addEventListener("click", function () { modalImprimir.classList.remove("is-open"); });',
+          '  if (btnConfirmarImprimir && modalImprimir) btnConfirmarImprimir.addEventListener("click", function () {',
+          '    const chosen = modalImprimir.querySelector("input[name=printMode]:checked");',
+          '    const modo = chosen ? chosen.value : "with-surprise";',
+          '    modalImprimir.classList.remove("is-open"); printBackup = surpresaPainel.classList.contains("is-revealed");',
+          '    body.classList.remove("print-with-surprise", "print-without-surprise", "print-only-surprise");',
+          '    if (modo === "with-surprise") { body.classList.add("print-with-surprise"); setSurpresa(true, false); }',
+          '    else if (modo === "only-surprise") { body.classList.add("print-only-surprise"); setSurpresa(true, false); }',
+          '    else { body.classList.add("print-without-surprise"); setSurpresa(false, false); }',
+          '    requestAnimationFrame(function () { setTimeout(function () { window.print(); setTimeout(limparImpressao, 600); }, 80); });',
+          '  });',
+          '  if (modalImprimir) modalImprimir.addEventListener("click", function (e) { if (e.target === modalImprimir) modalImprimir.classList.remove("is-open"); });',
+          '  window.addEventListener("afterprint", limparImpressao);',
+          '  document.addEventListener("keydown", function (e) {',
+          '    if (e.key === "Escape") {',
+          '      if (modalImprimir && modalImprimir.classList.contains("is-open")) modalImprimir.classList.remove("is-open");',
+          '      else if (envelopeOverlay && !envelopeOverlay.classList.contains("is-hidden")) saltar();',
+          '    }',
+          '  });',
+          '  criarCoracoes();',
+          '})();'
+        ].join('\n');
+      }
+
+      function exportarVersaoFinal() {
+        fecharStudio();
+        if (isEditing) alternarModoEdicao(false);
+        if (isPreview) alternarPrevisualizacao(false);
+        sincronizarLegendaOval();
+
+        const dict = I18N[config.lang] || I18N.pt;
+        const clone = htmlEl.cloneNode(true);
+        clone.setAttribute('lang', dict.htmlLang);
+        clone.setAttribute('data-theme', config.theme);
+
+        const cloneBody = clone.querySelector('body');
+        cloneBody.className = 'envelope-active is-exported-final';
+
+        const coverTitleEl = clone.querySelector('[data-editable-id="capa-titulo"]');
+        const titleTag = clone.querySelector('title');
+        if (titleTag && coverTitleEl && coverTitleEl.textContent.trim()) titleTag.textContent = coverTitleEl.textContent.trim();
+
+        const cloneOverlay = clone.querySelector('#envelopeOverlay');
+        if (cloneOverlay) cloneOverlay.className = 'envelope-overlay';
+        const cloneCard = clone.querySelector('#postalCard');
+        if (cloneCard) cloneCard.className = 'postal-card';
+        const cloneSurprisePanel = clone.querySelector('#surpresaPainel');
+        if (cloneSurprisePanel) cloneSurprisePanel.className = 'surprise-panel';
+        const cloneSurpriseBtn = clone.querySelector('#btnSurpresa');
+        if (cloneSurpriseBtn) cloneSurpriseBtn.setAttribute('aria-expanded', 'false');
+        const cloneSurpriseLbl = clone.querySelector('#lblBotaoSurpresa');
+        if (cloneSurpriseLbl) cloneSurpriseLbl.textContent = dict.surpriseOpen;
+
+        const cloneAmbient = clone.querySelector('#ambientHearts'); if (cloneAmbient) cloneAmbient.innerHTML = '';
+        const cloneBurst = clone.querySelector('#burstLayer'); if (cloneBurst) cloneBurst.innerHTML = '';
+
+        const temFoto = Boolean(config.photoData && config.photoData.startsWith('data:image/'));
+        if (!temFoto) {
+          const cf = clone.querySelector('#fotoSecao'), cd = clone.querySelector('#dividerFoto');
+          if (cf) cf.remove(); if (cd) cd.remove();
+        } else {
+          const cPlaceholder = clone.querySelector('.photo-edit-placeholder'); if (cPlaceholder) cPlaceholder.remove();
+          const cCap = clone.querySelector('[data-editable-id="foto-legenda"]');
+          const cCapOval = clone.querySelector('#fotoLegendaOval');
+          if (cCap && !cCap.textContent.trim()) { cCap.remove(); if (cCapOval) cCapOval.remove(); }
+        }
+
+        const safeMusicUrl = normalizarUrlSegura(config.musicUrl);
+        if (!config.musicEnabled || !safeMusicUrl) {
+          const cm = clone.querySelector('#musicaSecao'), cmd = clone.querySelector('#dividerMusica');
+          if (cm) cm.remove(); if (cmd) cmd.remove();
+        } else {
+          const cLink = clone.querySelector('#musicLinkBtn'); if (cLink) cLink.setAttribute('href', safeMusicUrl);
+          const cHint = clone.querySelector('.music-edit-hint'); if (cHint) cHint.remove();
+        }
+
+        ['#envelopeLangWrap', '#controlBarWrap', '#btnSairPrevisualizar', '#studioBackdrop', '#studioDrawer', '#modalRepor', '#modalExportado', '#toast', '.surprise-hint-edit'].forEach((sel) => {
+          const node = clone.querySelector(sel); if (node) node.remove();
+        });
+
+        const cloneRecipActions = clone.querySelector('#recipientFooterActions');
+        if (cloneRecipActions) cloneRecipActions.classList.remove('hidden-el');
+
+        clone.querySelectorAll('[data-editable-id]').forEach((el) => {
+          ['contenteditable', 'spellcheck', 'data-placeholder', 'data-single-line', 'data-editable-id', 'data-i18n-placeholder'].forEach((a) => el.removeAttribute(a));
+        });
+        clone.querySelectorAll('[data-i18n], [data-i18n-html], [data-i18n-title], [data-i18n-aria], [data-i18n-alt], [data-i18n-placeholder]').forEach((el) => {
+          ['data-i18n', 'data-i18n-html', 'data-i18n-title', 'data-i18n-aria', 'data-i18n-alt', 'data-i18n-placeholder'].forEach((a) => el.removeAttribute(a));
+        });
+
+        const cloneScript = clone.querySelector('#appScript');
+        if (cloneScript) cloneScript.textContent = construirScriptDestinatario(config.theme, config.lang);
+
+        const finalHTML = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([finalHTML], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url; link.download = dict.exportFilename;
+        document.body.appendChild(link); link.click(); link.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 4000);
+        abrirModal(modalExportado);
+      }
+
+      /* Eventos */
+      envelopeLangWrap.addEventListener('click', (e) => e.stopPropagation());
+      langButtons.forEach((btn) => btn.addEventListener('click', () => mudarIdioma(btn.getAttribute('data-lang-choice'), true)));
+
+      envelopeStage.addEventListener('click', abrirEnvelope);
+      btnOpenEnvelope.addEventListener('click', abrirEnvelope);
+      btnSkipIntro.addEventListener('click', saltarIntroducao);
+      btnReverAbertura.addEventListener('click', reverAbertura);
+
+      btnEditar.addEventListener('click', () => alternarModoEdicao());
+      btnPersonalizar.addEventListener('click', abrirStudio);
+      btnFecharStudio.addEventListener('click', fecharStudio);
+      btnStudioConcluir.addEventListener('click', fecharStudio);
+      studioBackdrop.addEventListener('click', fecharStudio);
+      btnStudioEnvelope.addEventListener('click', reverAbertura);
+
+      btnGuardar.addEventListener('click', guardarAlteracoes);
+      btnDescarregarFinal.addEventListener('click', exportarVersaoFinal);
+      btnPrevisualizar.addEventListener('click', () => alternarPrevisualizacao(true));
+      btnSairPrevisualizar.addEventListener('click', () => alternarPrevisualizacao(false));
+      btnImprimir.addEventListener('click', () => abrirModal(modalImprimir));
+      btnRepor.addEventListener('click', () => abrirModal(modalRepor));
+
+      paletteButtons.forEach((btn) => btn.addEventListener('click', () => { aplicarTema(btn.getAttribute('data-theme-choice')); marcarAlteracoes(true); }));
+      sealModeButtons.forEach((btn) => btn.addEventListener('click', () => { config.sealMode = btn.getAttribute('data-seal-mode'); aplicarSelo(); marcarAlteracoes(true); }));
+      inputSealInitials.addEventListener('input', () => { config.sealInitials = inputSealInitials.value.slice(0, 5); aplicarSelo(); marcarAlteracoes(true); });
+
+      const abrirSeletorFoto = () => inputFoto.click();
+      btnEscolherFoto.addEventListener('click', abrirSeletorFoto);
+      btnPlaceholderFoto.addEventListener('click', abrirSeletorFoto);
+      inputFoto.addEventListener('change', async (e) => {
+        const ficheiro = e.target.files && e.target.files[0];
+        if (!ficheiro) return;
+        try {
+          mostrarToast(t('toastPhotoLoading'));
+          config.photoData = await comprimirFotoParaBase64(ficheiro);
+          aplicarFoto(); marcarAlteracoes(true); mostrarToast(t('toastPhotoAdded'));
+        } catch (err) {
+          mostrarToast(t('toastPhotoError'));
+        } finally { inputFoto.value = ''; }
+      });
+      btnRemoverFoto.addEventListener('click', () => { config.photoData = ''; aplicarFoto(); marcarAlteracoes(true); mostrarToast(t('toastPhotoRemoved')); });
+      photoStyleButtons.forEach((btn) => btn.addEventListener('click', () => { config.photoStyle = btn.getAttribute('data-photo-style'); aplicarFoto(); marcarAlteracoes(true); }));
+
+      toggleMusica.addEventListener('change', () => { config.musicEnabled = toggleMusica.checked; aplicarMusica(); marcarAlteracoes(true); });
+      inputMusicaUrl.addEventListener('input', () => { config.musicUrl = inputMusicaUrl.value; aplicarMusica(); marcarAlteracoes(true); });
+      inputMusicaLabel.addEventListener('input', () => { config.musicLabel = inputMusicaLabel.value; aplicarMusica(); marcarAlteracoes(true); });
+      musicLinkBtn.addEventListener('click', (e) => {
+        const href = musicLinkBtn.getAttribute('href');
+        if (isEditing || !href || href === '#') { e.preventDefault(); if (!isEditing) abrirStudio(); }
+      });
+
+      btnSurpresa.addEventListener('click', () => { const aberta = surpresaPainel.classList.contains('is-revealed'); definirSurpresaAberta(!aberta, !aberta); });
+      btnCancelarRepor.addEventListener('click', () => fecharModal(modalRepor));
+      btnConfirmarRepor.addEventListener('click', reporOriginal);
+      modalRepor.addEventListener('click', (e) => { if (e.target === modalRepor) fecharModal(modalRepor); });
+      btnCancelarImprimir.addEventListener('click', () => fecharModal(modalImprimir));
+      btnConfirmarImprimir.addEventListener('click', () => {
+        const chosen = modalImprimir.querySelector('input[name="printMode"]:checked');
+        executarImpressao(chosen ? chosen.value : 'with-surprise');
+      });
+      modalImprimir.addEventListener('click', (e) => { if (e.target === modalImprimir) fecharModal(modalImprimir); });
+      btnFecharExportado.addEventListener('click', () => fecharModal(modalExportado));
+      modalExportado.addEventListener('click', (e) => { if (e.target === modalExportado) fecharModal(modalExportado); });
+
+      editables.forEach((el) => {
+        el.addEventListener('input', () => { marcarAlteracoes(true); if (el === fotoLegendaEditable) sincronizarLegendaOval(); });
+        el.addEventListener('paste', tratarColagemLimpa);
+        el.addEventListener('keydown', tratarTeclaEmCampoSimples);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (modalExportado.classList.contains('is-open')) fecharModal(modalExportado);
+          else if (modalImprimir.classList.contains('is-open')) fecharModal(modalImprimir);
+          else if (modalRepor.classList.contains('is-open')) fecharModal(modalRepor);
+          else if (studioDrawer.classList.contains('is-open')) fecharStudio();
+          else if (isPreview) alternarPrevisualizacao(false);
+          else if (!envelopeOverlay.classList.contains('is-hidden')) saltarIntroducao();
+        }
+      });
+
+      window.addEventListener('beforeunload', (e) => { if (hasUnsavedChanges) { e.preventDefault(); e.returnValue = ''; } });
+
+      carregarAlteracoesGuardadas();
+      aplicarTodaConfiguracao();
+      criarCoracoesAmbientes();
+    })();
+  </script>
+</body>
+</html>
